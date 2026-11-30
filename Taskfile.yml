@@ -148,6 +148,19 @@ tasks:
     cmds:
       - bash tools/install_apk.sh {{.CLI_ARGS}}
 
+  web-build:
+    desc: 웹(HTML5) 빌드 — build/web/index.html (GitHub Pages 에 올리는 것과 같은 산출물)
+    cmds:
+      - "{{.GODOT}} --headless --path . --import"
+      - mkdir -p build/web
+      - "{{.GODOT}} --headless --path . --export-release \"Web\" build/web/index.html"
+
+  web-smoke:
+    desc: "웹 빌드 스모크 — 브라우저로 부팅·매치 진입 확인 (먼저 task web-build; PYTHON=playwright 가 깔린 python)"
+    cmds:
+      - "{{.PYTHON | default \"python3\"}} tools/web_smoke.py --stage boot"
+      - "{{.PYTHON | default \"python3\"}} tools/web_smoke.py --stage match"
+
   clean:
     desc: 임포트 캐시(.godot/) 삭제 — 다음 실행 때 다시 만들어진다
     prompt: ".godot/ 를 삭제할까요?"

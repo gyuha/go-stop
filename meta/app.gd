@@ -101,6 +101,7 @@ func _show(screen_name: String) -> Control:
 	if bankrupt_popup != null:
 		move_child(bankrupt_popup, -1)
 	current_name = screen_name
+	print("screen: %s" % screen_name)  # 웹 스모크(tools/web_smoke.py)가 화면 전환을 읽는다
 	if analytics != null:
 		analytics.log_event("screen_view", {"screen_name": screen_name, "screen_class": "App"})
 	if screen_name != "match":
