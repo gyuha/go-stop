@@ -1,0 +1,1146 @@
+{
+  "schema_version": 1,
+  "design_size": [
+    1137,
+    2048
+  ],
+  "safe_content_x": [
+    110,
+    1027
+  ],
+  "safe_content_top": 120,
+  "body_occlusion_y": 1000,
+  "clip_bbox": [
+    0,
+    0,
+    1137,
+    1000
+  ],
+  "notes": "alpha threshold 8 measures visible content; source pixels untouched. Uniform scale constrained by visible width; head-centered x clamped per character. Bottom clip sits inside opaque panel, not at shoulder.",
+  "placements": {
+    "bae_gentleman/normal": {
+      "image": "res://assets/avatars/bae_gentleman.png",
+      "alpha_bbox_xywh": [
+        321,
+        10,
+        730,
+        1235
+      ],
+      "head_bbox_xywh": [
+        356.14,
+        20.06,
+        280.9,
+        305.98
+      ],
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_boundary_cuts": {},
+      "alpha_threshold": 8,
+      "nominal_scale": 1.4595941616233536,
+      "scale": 1.25616438,
+      "position": [
+        -293.228767,
+        297.620753
+      ],
+      "content_screen_bbox": [
+        110.0,
+        310.182397,
+        917.0,
+        1551.363014
+      ],
+      "nominal_head_target_width": 410,
+      "actual_head_width": 352.856575,
+      "body_bottom_hidden": true,
+      "side_content_inside_safe_bounds": true
+    },
+    "bae_gentleman/player_lose": {
+      "image": "res://assets/avatars/results/bae_gentleman/player_lose.png",
+      "alpha_bbox_xywh": [
+        296,
+        8,
+        605,
+        1232
+      ],
+      "head_bbox_xywh": [
+        574.399,
+        95.745,
+        117.268,
+        117.268
+      ],
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_boundary_cuts": {},
+      "alpha_threshold": 8,
+      "nominal_scale": 2.558242657843572,
+      "scale": 1.51570248,
+      "position": [
+        -338.647934,
+        281.007367
+      ],
+      "content_screen_bbox": [
+        110.0,
+        293.132987,
+        917.0,
+        1867.345455
+      ],
+      "nominal_head_target_width": 300,
+      "actual_head_width": 177.743398,
+      "body_bottom_hidden": true,
+      "side_content_inside_safe_bounds": true
+    },
+    "bok_sun/normal": {
+      "image": "res://assets/avatars/bok_sun.png",
+      "alpha_bbox_xywh": [
+        231,
+        5,
+        874,
+        1223
+      ],
+      "head_bbox_xywh": [
+        426.36,
+        50.16,
+        401.28,
+        401.28
+      ],
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_boundary_cuts": {},
+      "alpha_threshold": 8,
+      "nominal_scale": 1.0217304625199364,
+      "scale": 1.02173046,
+      "position": [
+        -102.012161,
+        258.75
+      ],
+      "content_screen_bbox": [
+        134.007576,
+        263.858652,
+        892.992424,
+        1249.576356
+      ],
+      "nominal_head_target_width": 410,
+      "actual_head_width": 410.0,
+      "body_bottom_hidden": true,
+      "side_content_inside_safe_bounds": true
+    },
+    "bok_sun/player_lose": {
+      "image": "res://assets/avatars/results/bok_sun/player_lose.png",
+      "alpha_bbox_xywh": [
+        314,
+        20,
+        621,
+        1215
+      ],
+      "head_bbox_xywh": [
+        545.868,
+        152.386,
+        168.063,
+        168.063
+      ],
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_boundary_cuts": {},
+      "alpha_threshold": 8,
+      "nominal_scale": 1.7850448938790813,
+      "scale": 1.47665056,
+      "position": [
+        -353.668277,
+        165.893965
+      ],
+      "content_screen_bbox": [
+        110.0,
+        195.426977,
+        917.0,
+        1794.130435
+      ],
+      "nominal_head_target_width": 300,
+      "actual_head_width": 248.170324,
+      "body_bottom_hidden": true,
+      "side_content_inside_safe_bounds": true
+    },
+    "choi_master/normal": {
+      "image": "res://assets/avatars/choi_master.png",
+      "alpha_bbox_xywh": [
+        366,
+        2,
+        560,
+        1242
+      ],
+      "head_bbox_xywh": [
+        431.38,
+        10.03,
+        275.88,
+        346.1
+      ],
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_boundary_cuts": {},
+      "alpha_threshold": 8,
+      "nominal_scale": 1.4861534000289982,
+      "scale": 1.4861534,
+      "position": [
+        -349.178048,
+        242.915036
+      ],
+      "content_screen_bbox": [
+        194.754096,
+        245.887342,
+        832.245904,
+        1845.802523
+      ],
+      "nominal_head_target_width": 410,
+      "actual_head_width": 410.0,
+      "body_bottom_hidden": true,
+      "side_content_inside_safe_bounds": true
+    },
+    "choi_master/player_lose": {
+      "image": "res://assets/avatars/results/choi_master/player_lose.png",
+      "alpha_bbox_xywh": [
+        348,
+        13,
+        581,
+        1226
+      ],
+      "head_bbox_xywh": [
+        491.805,
+        163.391,
+        115.026,
+        115.026
+      ],
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_boundary_cuts": {},
+      "alpha_threshold": 8,
+      "nominal_scale": 2.6081059934275728,
+      "scale": 1.57831325,
+      "position": [
+        -439.253012,
+        166.344289
+      ],
+      "content_screen_bbox": [
+        110.0,
+        186.862361,
+        917.0,
+        1935.012048
+      ],
+      "nominal_head_target_width": 300,
+      "actual_head_width": 181.54706,
+      "body_bottom_hidden": true,
+      "side_content_inside_safe_bounds": true
+    },
+    "hong_player/normal": {
+      "image": "res://assets/avatars/hong_player.png",
+      "alpha_bbox_xywh": [
+        114,
+        13,
+        1078,
+        1230
+      ],
+      "head_bbox_xywh": [
+        386.23,
+        15.05,
+        496.58,
+        436.39
+      ],
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_boundary_cuts": {},
+      "alpha_threshold": 8,
+      "nominal_scale": 0.8256474284103267,
+      "scale": 0.82564743,
+      "position": [
+        42.828265,
+        322.421866
+      ],
+      "content_screen_bbox": [
+        136.952072,
+        333.155282,
+        890.047928,
+        1015.546337
+      ],
+      "nominal_head_target_width": 410,
+      "actual_head_width": 410.0,
+      "body_bottom_hidden": true,
+      "side_content_inside_safe_bounds": true
+    },
+    "hong_player/player_lose": {
+      "image": "res://assets/avatars/results/hong_player/player_lose.png",
+      "alpha_bbox_xywh": [
+        310,
+        16,
+        731,
+        1213
+      ],
+      "head_bbox_xywh": [
+        558.25,
+        274.846,
+        167.07,
+        167.07
+      ],
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_boundary_cuts": {},
+      "alpha_threshold": 8,
+      "nominal_scale": 1.795654516071108,
+      "scale": 1.25444596,
+      "position": [
+        -278.878249,
+        99.928865
+      ],
+      "content_screen_bbox": [
+        110.0,
+        120.0,
+        917.0,
+        1521.642955
+      ],
+      "nominal_head_target_width": 300,
+      "actual_head_width": 209.580287,
+      "body_bottom_hidden": true,
+      "side_content_inside_safe_bounds": true
+    },
+    "jang_detective/normal": {
+      "image": "res://assets/avatars/jang_detective.png",
+      "alpha_bbox_xywh": [
+        100,
+        7,
+        1084,
+        1215
+      ],
+      "head_bbox_xywh": [
+        391.25,
+        15.05,
+        416.33,
+        416.33
+      ],
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_boundary_cuts": {},
+      "alpha_threshold": 8,
+      "nominal_scale": 0.9847957149376697,
+      "scale": 0.84594096,
+      "position": [
+        25.405904,
+        326.173289
+      ],
+      "content_screen_bbox": [
+        110.0,
+        332.094875,
+        917.0,
+        1027.818266
+      ],
+      "nominal_head_target_width": 410,
+      "actual_head_width": 352.1906,
+      "body_bottom_hidden": true,
+      "side_content_inside_safe_bounds": true
+    },
+    "jang_detective/player_lose": {
+      "image": "res://assets/avatars/results/jang_detective/player_lose.png",
+      "alpha_bbox_xywh": [
+        97,
+        11,
+        1091,
+        1213
+      ],
+      "head_bbox_xywh": [
+        478.161,
+        191.247,
+        202.973,
+        202.973
+      ],
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_boundary_cuts": {},
+      "alpha_threshold": 8,
+      "nominal_scale": 1.4780290974661654,
+      "scale": 0.84051329,
+      "position": [
+        28.470211,
+        268.953603
+      ],
+      "content_screen_bbox": [
+        110.0,
+        278.199249,
+        917.0,
+        1019.542621
+      ],
+      "nominal_head_target_width": 300,
+      "actual_head_width": 170.601504,
+      "body_bottom_hidden": true,
+      "side_content_inside_safe_bounds": true
+    },
+    "jin_chef/normal": {
+      "image": "res://assets/avatars/jin_chef.png",
+      "alpha_bbox_xywh": [
+        200,
+        0,
+        931,
+        1244
+      ],
+      "head_bbox_xywh": [
+        456.46,
+        5.02,
+        295.94,
+        381.22
+      ],
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_boundary_cuts": {
+        "top": [
+          691,
+          701
+        ]
+      },
+      "alpha_threshold": 8,
+      "nominal_scale": 1.385415962695141,
+      "scale": 0.98496241,
+      "position": [
+        -86.992481,
+        322.311805
+      ],
+      "content_screen_bbox": [
+        110.0,
+        322.311805,
+        917.0,
+        1225.293233
+      ],
+      "nominal_head_target_width": 410,
+      "actual_head_width": 291.489774,
+      "body_bottom_hidden": true,
+      "side_content_inside_safe_bounds": true
+    },
+    "jin_chef/player_lose": {
+      "image": "res://assets/avatars/results/jin_chef/player_lose.png",
+      "alpha_bbox_xywh": [
+        267,
+        4,
+        807,
+        1231
+      ],
+      "head_bbox_xywh": [
+        533.439,
+        167.014,
+        138.131,
+        138.131
+      ],
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_boundary_cuts": {},
+      "alpha_threshold": 8,
+      "nominal_scale": 2.171851358493025,
+      "scale": 1.13630731,
+      "position": [
+        -193.394052,
+        246.741138
+      ],
+      "content_screen_bbox": [
+        110.0,
+        251.286367,
+        917.0,
+        1398.7943
+      ],
+      "nominal_head_target_width": 300,
+      "actual_head_width": 156.959265,
+      "body_bottom_hidden": true,
+      "side_content_inside_safe_bounds": true
+    },
+    "kang_coach/normal": {
+      "image": "res://assets/avatars/kang_coach.png",
+      "alpha_bbox_xywh": [
+        214,
+        6,
+        910,
+        1231
+      ],
+      "head_bbox_xywh": [
+        466.49,
+        20.06,
+        310.99,
+        366.17
+      ],
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_boundary_cuts": {},
+      "alpha_threshold": 8,
+      "nominal_scale": 1.318370365606611,
+      "scale": 1.00769231,
+      "position": [
+        -105.646154,
+        310.292346
+      ],
+      "content_screen_bbox": [
+        110.0,
+        316.3385,
+        917.0,
+        1240.469231
+      ],
+      "nominal_head_target_width": 410,
+      "actual_head_width": 313.382231,
+      "body_bottom_hidden": true,
+      "side_content_inside_safe_bounds": true
+    },
+    "kang_coach/player_lose": {
+      "image": "res://assets/avatars/results/kang_coach/player_lose.png",
+      "alpha_bbox_xywh": [
+        304,
+        18,
+        675,
+        1211
+      ],
+      "head_bbox_xywh": [
+        592.372,
+        83.998,
+        129.81,
+        129.81
+      ],
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_boundary_cuts": {},
+      "alpha_threshold": 8,
+      "nominal_scale": 2.3110700254217704,
+      "scale": 1.35851852,
+      "position": [
+        -302.98963,
+        312.712517
+      ],
+      "content_screen_bbox": [
+        110.0,
+        337.16585,
+        917.0,
+        1645.165926
+      ],
+      "nominal_head_target_width": 300,
+      "actual_head_width": 176.349289,
+      "body_bottom_hidden": true,
+      "side_content_inside_safe_bounds": true
+    },
+    "lee_professor/normal": {
+      "image": "res://assets/avatars/lee_professor.png",
+      "alpha_bbox_xywh": [
+        143,
+        17,
+        1000,
+        1220
+      ],
+      "head_bbox_xywh": [
+        346.1,
+        10.03,
+        436.39,
+        466.49
+      ],
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_boundary_cuts": {},
+      "alpha_threshold": 8,
+      "nominal_scale": 0.9395265702697129,
+      "scale": 0.917,
+      "position": [
+        -21.131,
+        291.916825
+      ],
+      "content_screen_bbox": [
+        110.0,
+        307.505825,
+        917.0,
+        1118.74
+      ],
+      "nominal_head_target_width": 410,
+      "actual_head_width": 400.16963,
+      "body_bottom_hidden": true,
+      "side_content_inside_safe_bounds": true
+    },
+    "lee_professor/player_lose": {
+      "image": "res://assets/avatars/results/lee_professor/player_lose.png",
+      "alpha_bbox_xywh": [
+        145,
+        37,
+        1010,
+        1200
+      ],
+      "head_bbox_xywh": [
+        491.603,
+        148.577,
+        291.345,
+        291.345
+      ],
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_boundary_cuts": {},
+      "alpha_threshold": 8,
+      "nominal_scale": 1.029707048344746,
+      "scale": 0.90792079,
+      "position": [
+        -21.648515,
+        247.844761
+      ],
+      "content_screen_bbox": [
+        110.0,
+        281.43783,
+        917.0,
+        1089.50495
+      ],
+      "nominal_head_target_width": 300,
+      "actual_head_width": 264.518183,
+      "body_bottom_hidden": true,
+      "side_content_inside_safe_bounds": true
+    },
+    "min_jun/normal": {
+      "image": "res://assets/avatars/min_jun.png",
+      "alpha_bbox_xywh": [
+        228,
+        3,
+        839,
+        1238
+      ],
+      "head_bbox_xywh": [
+        556.78,
+        15.05,
+        446.42,
+        361.15
+      ],
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_boundary_cuts": {},
+      "alpha_threshold": 8,
+      "nominal_scale": 0.9184176336185654,
+      "scale": 0.91841763,
+      "position": [
+        -99.39922,
+        335.33455
+      ],
+      "content_screen_bbox": [
+        110.0,
+        338.089803,
+        770.552395,
+        1137.00103
+      ],
+      "nominal_head_target_width": 410,
+      "actual_head_width": 410.0,
+      "body_bottom_hidden": true,
+      "side_content_inside_safe_bounds": true
+    },
+    "min_jun/player_lose": {
+      "image": "res://assets/avatars/results/min_jun/player_lose.png",
+      "alpha_bbox_xywh": [
+        273,
+        6,
+        738,
+        1234
+      ],
+      "head_bbox_xywh": [
+        655.989,
+        126.925,
+        186.12,
+        186.12
+      ],
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_boundary_cuts": {},
+      "alpha_threshold": 8,
+      "nominal_scale": 1.6118633139909735,
+      "scale": 1.24254743,
+      "position": [
+        -229.215447,
+        241.658205
+      ],
+      "content_screen_bbox": [
+        110.0,
+        249.113489,
+        917.0,
+        1533.303523
+      ],
+      "nominal_head_target_width": 300,
+      "actual_head_width": 231.262927,
+      "body_bottom_hidden": true,
+      "side_content_inside_safe_bounds": true
+    },
+    "na_rocker/normal": {
+      "image": "res://assets/avatars/na_rocker.png",
+      "alpha_bbox_xywh": [
+        270,
+        13,
+        827,
+        1226
+      ],
+      "head_bbox_xywh": [
+        401.28,
+        30.1,
+        336.07,
+        391.25
+      ],
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_boundary_cuts": {},
+      "alpha_threshold": 8,
+      "nominal_scale": 1.2199839319189454,
+      "scale": 1.10882709,
+      "position": [
+        -189.383313,
+        264.710006
+      ],
+      "content_screen_bbox": [
+        110.0,
+        279.124758,
+        917.0,
+        1359.422007
+      ],
+      "nominal_head_target_width": 410,
+      "actual_head_width": 372.643519,
+      "body_bottom_hidden": true,
+      "side_content_inside_safe_bounds": true
+    },
+    "na_rocker/player_lose": {
+      "image": "res://assets/avatars/results/na_rocker/player_lose.png",
+      "alpha_bbox_xywh": [
+        185,
+        24,
+        904,
+        1206
+      ],
+      "head_bbox_xywh": [
+        537.253,
+        202.053,
+        179.822,
+        179.822
+      ],
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_boundary_cuts": {},
+      "alpha_threshold": 8,
+      "nominal_scale": 1.6683164462635272,
+      "scale": 1.01438053,
+      "position": [
+        -77.660398,
+        218.837403
+      ],
+      "content_screen_bbox": [
+        110.0,
+        243.182535,
+        917.0,
+        1223.34292
+      ],
+      "nominal_head_target_width": 300,
+      "actual_head_width": 182.407936,
+      "body_bottom_hidden": true,
+      "side_content_inside_safe_bounds": true
+    },
+    "oh_driver/normal": {
+      "image": "res://assets/avatars/oh_driver.png",
+      "alpha_bbox_xywh": [
+        190,
+        6,
+        1005,
+        1234
+      ],
+      "head_bbox_xywh": [
+        606.94,
+        30.1,
+        371.18,
+        451.44
+      ],
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_boundary_cuts": {},
+      "alpha_threshold": 8,
+      "nominal_scale": 1.104585376367261,
+      "scale": 0.91243781,
+      "position": [
+        -63.363184,
+        281.580159
+      ],
+      "content_screen_bbox": [
+        110.0,
+        287.054786,
+        917.0,
+        1125.948259
+      ],
+      "nominal_head_target_width": 410,
+      "actual_head_width": 338.678667,
+      "body_bottom_hidden": true,
+      "side_content_inside_safe_bounds": true
+    },
+    "oh_driver/player_lose": {
+      "image": "res://assets/avatars/results/oh_driver/player_lose.png",
+      "alpha_bbox_xywh": [
+        170,
+        19,
+        943,
+        1165
+      ],
+      "head_bbox_xywh": [
+        592.355,
+        125.535,
+        229.059,
+        229.059
+      ],
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_boundary_cuts": {},
+      "alpha_threshold": 8,
+      "nominal_scale": 1.3097062328919624,
+      "scale": 0.97242842,
+      "position": [
+        -55.312831,
+        281.554458
+      ],
+      "content_screen_bbox": [
+        110.0,
+        300.030598,
+        917.0,
+        1132.879109
+      ],
+      "nominal_head_target_width": 300,
+      "actual_head_width": 222.743481,
+      "body_bottom_hidden": true,
+      "side_content_inside_safe_bounds": true
+    },
+    "park_boss/normal": {
+      "image": "res://assets/avatars/park_boss.png",
+      "alpha_bbox_xywh": [
+        289,
+        5,
+        714,
+        1243
+      ],
+      "head_bbox_xywh": [
+        416.33,
+        15.05,
+        290.93,
+        351.12
+      ],
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_boundary_cuts": {},
+      "alpha_threshold": 8,
+      "nominal_scale": 1.409273708452205,
+      "scale": 1.28431373,
+      "position": [
+        -261.166667,
+        270.196961
+      ],
+      "content_screen_bbox": [
+        110.0,
+        276.618529,
+        917.0,
+        1596.401961
+      ],
+      "nominal_head_target_width": 410,
+      "actual_head_width": 373.645392,
+      "body_bottom_hidden": true,
+      "side_content_inside_safe_bounds": true
+    },
+    "park_boss/player_lose": {
+      "image": "res://assets/avatars/results/park_boss/player_lose.png",
+      "alpha_bbox_xywh": [
+        290,
+        8,
+        738,
+        1226
+      ],
+      "head_bbox_xywh": [
+        495.484,
+        88.911,
+        131.989,
+        131.989
+      ],
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_boundary_cuts": {},
+      "alpha_threshold": 8,
+      "nominal_scale": 2.27291668245081,
+      "scale": 1.24254743,
+      "position": [
+        -250.338753,
+        322.52257
+      ],
+      "content_screen_bbox": [
+        110.0,
+        332.462949,
+        917.0,
+        1523.363144
+      ],
+      "nominal_head_target_width": 300,
+      "actual_head_width": 164.002592,
+      "body_bottom_hidden": true,
+      "side_content_inside_safe_bounds": true
+    },
+    "sun_hee/normal": {
+      "image": "res://assets/avatars/sun_hee.png",
+      "alpha_bbox_xywh": [
+        119,
+        17,
+        1061,
+        1204
+      ],
+      "head_bbox_xywh": [
+        526.68,
+        35.11,
+        371.18,
+        416.33
+      ],
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_boundary_cuts": {},
+      "alpha_threshold": 8,
+      "nominal_scale": 1.104585376367261,
+      "scale": 0.86427898,
+      "position": [
+        7.150801,
+        304.742531
+      ],
+      "content_screen_bbox": [
+        110.0,
+        319.435273,
+        917.0,
+        1040.591894
+      ],
+      "nominal_head_target_width": 410,
+      "actual_head_width": 320.803073,
+      "body_bottom_hidden": true,
+      "side_content_inside_safe_bounds": true
+    },
+    "sun_hee/player_lose": {
+      "image": "res://assets/avatars/results/sun_hee/player_lose.png",
+      "alpha_bbox_xywh": [
+        130,
+        18,
+        1044,
+        1215
+      ],
+      "head_bbox_xywh": [
+        617.158,
+        199.423,
+        193.972,
+        193.972
+      ],
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_boundary_cuts": {},
+      "alpha_threshold": 8,
+      "nominal_scale": 1.546614975357268,
+      "scale": 0.87835249,
+      "position": [
+        -4.185824,
+        254.648417
+      ],
+      "content_screen_bbox": [
+        110.0,
+        270.458761,
+        917.0,
+        1067.198276
+      ],
+      "nominal_head_target_width": 300,
+      "actual_head_width": 170.375789,
+      "body_bottom_hidden": true,
+      "side_content_inside_safe_bounds": true
+    },
+    "wang_queen/normal": {
+      "image": "res://assets/avatars/wang_queen.png",
+      "alpha_bbox_xywh": [
+        212,
+        0,
+        950,
+        1254
+      ],
+      "head_bbox_xywh": [
+        326.04,
+        15.05,
+        511.63,
+        436.39
+      ],
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_boundary_cuts": {
+        "bottom": [
+          571,
+          592
+        ],
+        "top": [
+          558,
+          580
+        ]
+      },
+      "alpha_threshold": 8,
+      "nominal_scale": 0.8013603580712625,
+      "scale": 0.80136036,
+      "position": [
+        95.819264,
+        328.086703
+      ],
+      "content_screen_bbox": [
+        265.70766,
+        328.086703,
+        761.29234,
+        1004.905889
+      ],
+      "nominal_head_target_width": 410,
+      "actual_head_width": 410.0,
+      "body_bottom_hidden": true,
+      "side_content_inside_safe_bounds": true
+    },
+    "wang_queen/player_lose": {
+      "image": "res://assets/avatars/results/wang_queen/player_lose.png",
+      "alpha_bbox_xywh": [
+        201,
+        10,
+        937,
+        1227
+      ],
+      "head_bbox_xywh": [
+        465.909,
+        215.448,
+        234.366,
+        234.366
+      ],
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_boundary_cuts": {},
+      "alpha_threshold": 8,
+      "nominal_scale": 1.2800491538875092,
+      "scale": 0.97865528,
+      "position": [
+        -86.709712,
+        189.468915
+      ],
+      "content_screen_bbox": [
+        110.0,
+        199.255467,
+        917.0,
+        1200.810032
+      ],
+      "nominal_head_target_width": 300,
+      "actual_head_width": 229.363524,
+      "body_bottom_hidden": true,
+      "side_content_inside_safe_bounds": true
+    },
+    "yoon_madam/normal": {
+      "image": "res://assets/avatars/yoon_madam.png",
+      "alpha_bbox_xywh": [
+        444,
+        7,
+        445,
+        1240
+      ],
+      "head_bbox_xywh": [
+        481.54,
+        20.06,
+        275.88,
+        295.94
+      ],
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_boundary_cuts": {},
+      "alpha_threshold": 8,
+      "nominal_scale": 1.4861534000289982,
+      "scale": 1.4861534,
+      "position": [
+        -352.142308,
+        265.281644
+      ],
+      "content_screen_bbox": [
+        307.709801,
+        275.684718,
+        661.338263,
+        1842.830216
+      ],
+      "nominal_head_target_width": 410,
+      "actual_head_width": 410.0,
+      "body_bottom_hidden": true,
+      "side_content_inside_safe_bounds": true
+    },
+    "yoon_madam/player_lose": {
+      "image": "res://assets/avatars/results/yoon_madam/player_lose.png",
+      "alpha_bbox_xywh": [
+        350,
+        10,
+        655,
+        1225
+      ],
+      "head_bbox_xywh": [
+        506.475,
+        92.68,
+        133.42,
+        133.42
+      ],
+      "source_size": [
+        1254,
+        1254
+      ],
+      "source_boundary_cuts": {},
+      "alpha_threshold": 8,
+      "nominal_scale": 2.248538450007495,
+      "scale": 1.4,
+      "position": [
+        -380.0,
+        291.854
+      ],
+      "content_screen_bbox": [
+        110.0,
+        305.854,
+        917.0,
+        1715.0
+      ],
+      "nominal_head_target_width": 300,
+      "actual_head_width": 186.788,
+      "body_bottom_hidden": true,
+      "side_content_inside_safe_bounds": true
+    }
+  }
+}

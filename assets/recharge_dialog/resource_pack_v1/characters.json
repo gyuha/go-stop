@@ -1,0 +1,424 @@
+{
+	"characters": [
+		{
+			"alpha_bbox_xywh": [
+				97,
+				0,
+				1139,
+				1254
+			],
+			"calibration": "manually inspected original contact sheet; head including hair, uniform scale only",
+			"head_bbox_xywh": [
+				326.04,
+				15.05,
+				511.63,
+				436.39
+			],
+			"id": "wang_queen",
+			"image": "characters/wang_queen.png",
+			"name": "왕언니",
+			"preview_position": [
+				83.8324890136719,
+				264.998718261719
+			],
+			"preview_scale": 0.664542735961535,
+			"size": [
+				1254,
+				1254
+			],
+			"source": "res://assets/avatars/wang_queen.png"
+		},
+		{
+			"alpha_bbox_xywh": [
+				33,
+				0,
+				1191,
+				1254
+			],
+			"calibration": "manually inspected original contact sheet; head including hair, uniform scale only",
+			"head_bbox_xywh": [
+				416.33,
+				15.05,
+				290.93,
+				351.12
+			],
+			"id": "park_boss",
+			"image": "characters/park_boss.png",
+			"name": "박 사장",
+			"preview_position": [
+				-186.050720214844,
+				197.240570068359
+			],
+			"preview_scale": 1.1686660021311,
+			"size": [
+				1254,
+				1254
+			],
+			"source": "res://assets/avatars/park_boss.png"
+		},
+		{
+			"alpha_bbox_xywh": [
+				39,
+				7,
+				1183,
+				1247
+			],
+			"calibration": "manually inspected original contact sheet; head including hair, uniform scale only",
+			"head_bbox_xywh": [
+				386.23,
+				15.05,
+				496.58,
+				436.39
+			],
+			"id": "hong_player",
+			"image": "characters/hong_player.png",
+			"name": "홍 여사",
+			"preview_position": [
+				36.0548095703125,
+				260.301086425781
+			],
+			"preview_scale": 0.684683233315881,
+			"size": [
+				1254,
+				1254
+			],
+			"source": "res://assets/avatars/hong_player.png"
+		},
+		{
+			"alpha_bbox_xywh": [
+				33,
+				0,
+				1189,
+				1254
+			],
+			"calibration": "manually inspected original contact sheet; head including hair, uniform scale only",
+			"head_bbox_xywh": [
+				431.38,
+				10.03,
+				275.88,
+				346.1
+			],
+			"id": "choi_master",
+			"image": "characters/choi_master.png",
+			"name": "최 도사",
+			"preview_position": [
+				-231.141296386719,
+				194.368576049805
+			],
+			"preview_scale": 1.23241989270697,
+			"size": [
+				1254,
+				1254
+			],
+			"source": "res://assets/avatars/choi_master.png"
+		},
+		{
+			"alpha_bbox_xywh": [
+				0,
+				0,
+				1227,
+				1234
+			],
+			"calibration": "manually inspected original contact sheet; head including hair, uniform scale only",
+			"head_bbox_xywh": [
+				426.36,
+				50.16,
+				401.28,
+				401.28
+			],
+			"id": "bok_sun",
+			"image": "characters/bok_sun.png",
+			"name": "복순 이모",
+			"preview_position": [
+				-60.75,
+				207.5
+			],
+			"preview_scale": 0.847288676236045,
+			"size": [
+				1254,
+				1254
+			],
+			"source": "res://assets/avatars/bok_sun.png"
+		},
+		{
+			"alpha_bbox_xywh": [
+				0,
+				0,
+				1127,
+				1240
+			],
+			"calibration": "manually inspected original contact sheet; head including hair, uniform scale only",
+			"head_bbox_xywh": [
+				466.49,
+				20.06,
+				310.99,
+				366.17
+			],
+			"id": "kang_coach",
+			"image": "characters/kang_coach.png",
+			"name": "강 코치",
+			"preview_position": [
+				-209.505432128906,
+				197.905075073242
+			],
+			"preview_scale": 1.09328274221036,
+			"size": [
+				1254,
+				1254
+			],
+			"source": "res://assets/avatars/kang_coach.png"
+		},
+		{
+			"alpha_bbox_xywh": [
+				65,
+				0,
+				1153,
+				1254
+			],
+			"calibration": "manually inspected original contact sheet; head including hair, uniform scale only",
+			"head_bbox_xywh": [
+				481.54,
+				20.06,
+				275.88,
+				295.94
+			],
+			"id": "yoon_madam",
+			"image": "characters/yoon_madam.png",
+			"name": "윤 마담",
+			"preview_position": [
+				-292.959411621094,
+				212.916488647461
+			],
+			"preview_scale": 1.23241989270697,
+			"size": [
+				1254,
+				1254
+			],
+			"source": "res://assets/avatars/yoon_madam.png"
+		},
+		{
+			"alpha_bbox_xywh": [
+				0,
+				0,
+				1228,
+				1254
+			],
+			"calibration": "manually inspected original contact sheet; head including hair, uniform scale only",
+			"head_bbox_xywh": [
+				556.78,
+				15.05,
+				446.42,
+				361.15
+			],
+			"id": "min_jun",
+			"image": "characters/min_jun.png",
+			"name": "민준",
+			"preview_position": [
+				-123.5517578125,
+				271.009155273438
+			],
+			"preview_scale": 0.761614623000762,
+			"size": [
+				1254,
+				1254
+			],
+			"source": "res://assets/avatars/min_jun.png"
+		},
+		{
+			"alpha_bbox_xywh": [
+				17,
+				0,
+				1173,
+				1246
+			],
+			"calibration": "manually inspected original contact sheet; head including hair, uniform scale only",
+			"head_bbox_xywh": [
+				391.25,
+				15.05,
+				416.33,
+				416.33
+			],
+			"id": "jang_detective",
+			"image": "characters/jang_detective.png",
+			"name": "장 형사",
+			"preview_position": [
+				-19.0181579589844,
+				237.709274291992
+			],
+			"preview_scale": 0.816659861167824,
+			"size": [
+				1254,
+				1254
+			],
+			"source": "res://assets/avatars/jang_detective.png"
+		},
+		{
+			"alpha_bbox_xywh": [
+				105,
+				15,
+				1119,
+				1216
+			],
+			"calibration": "manually inspected original contact sheet; head including hair, uniform scale only",
+			"head_bbox_xywh": [
+				526.68,
+				35.11,
+				371.18,
+				416.33
+			],
+			"id": "sun_hee",
+			"image": "characters/sun_hee.png",
+			"name": "선희",
+			"preview_position": [
+				-181.937622070312,
+				197.160690307617
+			],
+			"preview_scale": 0.915997629182607,
+			"size": [
+				1254,
+				1254
+			],
+			"source": "res://assets/avatars/sun_hee.png"
+		},
+		{
+			"alpha_bbox_xywh": [
+				0,
+				0,
+				1200,
+				1254
+			],
+			"calibration": "manually inspected original contact sheet; head including hair, uniform scale only",
+			"head_bbox_xywh": [
+				606.94,
+				30.1,
+				371.18,
+				451.44
+			],
+			"id": "oh_driver",
+			"image": "characters/oh_driver.png",
+			"name": "오 기사",
+			"preview_position": [
+				-255.455627441406,
+				185.669479370117
+			],
+			"preview_scale": 0.915997629182607,
+			"size": [
+				1254,
+				1254
+			],
+			"source": "res://assets/avatars/oh_driver.png"
+		},
+		{
+			"alpha_bbox_xywh": [
+				37,
+				0,
+				1199,
+				1254
+			],
+			"calibration": "manually inspected original contact sheet; head including hair, uniform scale only",
+			"head_bbox_xywh": [
+				456.46,
+				5.02,
+				295.94,
+				381.22
+			],
+			"id": "jin_chef",
+			"image": "characters/jin_chef.png",
+			"name": "진 셰프",
+			"preview_position": [
+				-223.91845703125,
+				195.244293212891
+			],
+			"preview_scale": 1.14888153003987,
+			"size": [
+				1254,
+				1254
+			],
+			"source": "res://assets/avatars/jin_chef.png"
+		},
+		{
+			"alpha_bbox_xywh": [
+				91,
+				0,
+				1119,
+				1254
+			],
+			"calibration": "manually inspected original contact sheet; head including hair, uniform scale only",
+			"head_bbox_xywh": [
+				356.14,
+				20.06,
+				280.9,
+				305.98
+			],
+			"id": "bae_gentleman",
+			"image": "characters/bae_gentleman.png",
+			"name": "배 신사",
+			"preview_position": [
+				-130.570129394531,
+				210.541107177734
+			],
+			"preview_scale": 1.21039515841937,
+			"size": [
+				1254,
+				1254
+			],
+			"source": "res://assets/avatars/bae_gentleman.png"
+		},
+		{
+			"alpha_bbox_xywh": [
+				89,
+				10,
+				1149,
+				1231
+			],
+			"calibration": "manually inspected original contact sheet; head including hair, uniform scale only",
+			"head_bbox_xywh": [
+				401.28,
+				30.1,
+				336.07,
+				391.25
+			],
+			"id": "na_rocker",
+			"image": "characters/na_rocker.png",
+			"name": "나 로커",
+			"preview_position": [
+				-105.472534179688,
+				191.635375976562
+			],
+			"preview_scale": 1.01169399232303,
+			"size": [
+				1254,
+				1254
+			],
+			"source": "res://assets/avatars/na_rocker.png"
+		},
+		{
+			"alpha_bbox_xywh": [
+				0,
+				14,
+				1145,
+				1225
+			],
+			"calibration": "manually inspected original contact sheet; head including hair, uniform scale only",
+			"head_bbox_xywh": [
+				346.1,
+				10.03,
+				436.39,
+				466.49
+			],
+			"id": "lee_professor",
+			"image": "characters/lee_professor.png",
+			"name": "이 교수",
+			"preview_position": [
+				30.8467102050781,
+				230.459686279297
+			],
+			"preview_scale": 0.779119594857811,
+			"size": [
+				1254,
+				1254
+			],
+			"source": "res://assets/avatars/lee_professor.png"
+		}
+	]
+}

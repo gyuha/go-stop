@@ -1,0 +1,96 @@
+{
+  "ids": [
+    1,
+    6,
+    17,
+    22,
+    29,
+    37,
+    43,
+    45
+  ],
+  "source_hashes": {
+    "01.png": "f271715995c048c82029b67bc4b27e5817e5d128d101293436e22011f1911adf",
+    "06.png": "9c61a21e87aefed3e8ca810b13ebcf609fc9f91f5e618e5682f71a59b273b710",
+    "17.png": "167e9b6e2c3ee8d3b1f85b400fb08a8799b0fbb90812b63e3a7d2f14ccff3ec8",
+    "22.png": "f13fbaaa67ad0e206f787d06a10cd4530e1f6095ec531cb4631dce977a44b186",
+    "29.png": "3e833f8fb81ba1275a9c8ff456e747b1aff510a9792995377f5ca508bc49fbc9",
+    "37.png": "da67988eef500f6170330a96591729b133b520720269e87c758c27dd4bcdee02",
+    "43.png": "b28dd71352113ac1f9bbcba27e7b822e2853fa05eb70748b0fa2b6948b020cba",
+    "45.png": "8e264d355a7d3a97b8d33db2f97e7a5d9dfa2281cbc1be49c6801d2bb1afec1a"
+  },
+  "mapping": [
+    {
+      "file": "01.png",
+      "id": 0,
+      "label": "1월 소나무 · 광"
+    },
+    {
+      "file": "06.png",
+      "id": 5,
+      "label": "2월 매화 · 홍단"
+    },
+    {
+      "file": "17.png",
+      "id": 16,
+      "label": "5월 붓꽃 · 열끗"
+    },
+    {
+      "file": "22.png",
+      "id": 21,
+      "label": "6월 모란 · 청단"
+    },
+    {
+      "file": "29.png",
+      "id": 28,
+      "label": "8월 억새 · 광"
+    },
+    {
+      "file": "37.png",
+      "id": 36,
+      "label": "10월 단풍 · 열끗"
+    },
+    {
+      "file": "43.png",
+      "id": 42,
+      "label": "11월 오동 · 피"
+    },
+    {
+      "file": "45.png",
+      "id": 44,
+      "label": "12월 버들 · 비광"
+    }
+  ],
+  "themes": [
+    "동글 꽃놀이",
+    "한지 채색",
+    "꽃패 친구들"
+  ],
+  "theme_files": [
+    "01-flower-play.png",
+    "02-hanji.png",
+    "04-flower-friends.png"
+  ],
+  "card_export": [
+    306,
+    474
+  ],
+  "source_size": [
+    102,
+    158
+  ],
+  "display_sizes": [
+    [
+      102,
+      158
+    ],
+    [
+      82,
+      126
+    ],
+    [
+      63,
+      98
+    ]
+  ]
+}

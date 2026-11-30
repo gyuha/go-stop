@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "perspective": "human_player",
+  "states": {
+    "player_win": "Human player wins; show opponent defeat pose.",
+    "player_lose": "Human player loses; show opponent victory pose."
+  },
+  "draw_policy": "No draw pose in this pack. Use original neutral avatar or hide outcome-specific pose.",
+  "characters": [
+    {
+      "id": "jang_detective",
+      "name": "장 형사",
+      "level": 11,
+      "images": {
+        "player_win": {
+          "file": "jang_detective/player_win.png",
+          "width": 1254,
+          "height": 1254,
+          "sha256": "133c82bba2a641b02c93a106e55d4d7f5c24182247f27d25ef4b9b11f0e55111",
+          "character_emotion": "defeat"
+        },
+        "player_lose": {
+          "file": "jang_detective/player_lose.png",
+          "width": 1254,
+          "height": 1254,
+          "sha256": "ccf19d063f33827cc749ab1445066f91c03ebba3cc8ed4e0b1c8ee392dc17bae",
+          "character_emotion": "victory"
+        }
+      }
+    },
+    {
+      "id": "hong_player",
+      "name": "홍 여사",
+      "level": 12,
+      "images": {
+        "player_win": {
+          "file": "hong_player/player_win.png",
+          "width": 1254,
+          "height": 1254,
+          "sha256": "3c888b1f1c5aa50bbda8a1647f7b0526db1ec1a969705d62fb36d4a9c8804f32",
+          "character_emotion": "defeat"
+        },
+        "player_lose": {
+          "file": "hong_player/player_lose.png",
+          "width": 1254,
+          "height": 1254,
+          "sha256": "31bc8fbda9886b572870475e82c691d8bf2bcf54064b615ec1aced61bc787846",
+          "character_emotion": "victory"
+        }
+      }
+    },
+    {
+      "id": "yoon_madam",
+      "name": "윤 마담",
+      "level": 13,
+      "images": {
+        "player_win": {
+          "file": "yoon_madam/player_win.png",
+          "width": 1254,
+          "height": 1254,
+          "sha256": "19da2d24eb5fbf3a7dd3b3d36bd44fa2a619c7df1f6b3fb8c0cdd90a8dac211d",
+          "character_emotion": "defeat"
+        },
+        "player_lose": {
+          "file": "yoon_madam/player_lose.png",
+          "width": 1254,
+          "height": 1254,
+          "sha256": "f58dce8c3e3dca983a7c8f731da6a1711d5e1b5ebbbedf52a9b8348c023ab94f",
+          "character_emotion": "victory"
+        }
+      }
+    },
+    {
+      "id": "choi_master",
+      "name": "최 도사",
+      "level": 14,
+      "images": {
+        "player_win": {
+          "file": "choi_master/player_win.png",
+          "width": 1254,
+          "height": 1254,
+          "sha256": "d553813d3b775c0727555b7de9fcac14e2041ef1fad4762cd691538f6537dc78",
+          "character_emotion": "defeat"
+        },
+        "player_lose": {
+          "file": "choi_master/player_lose.png",
+          "width": 1254,
+          "height": 1254,
+          "sha256": "4d425934057359808c3ac01398e881a4b794d1ad5c6fdef0331aadd8853e2565",
+          "character_emotion": "victory"
+        }
+      }
+    },
+    {
+      "id": "wang_queen",
+      "name": "왕언니",
+      "level": 15,
+      "images": {
+        "player_win": {
+          "file": "wang_queen/player_win.png",
+          "width": 1254,
+          "height": 1254,
+          "sha256": "94ce87db17ba466c03fc0c0a533ee23ec54232f607fe7adf8fd8740b56522065",
+          "character_emotion": "defeat"
+        },
+        "player_lose": {
+          "file": "wang_queen/player_lose.png",
+          "width": 1254,
+          "height": 1254,
+          "sha256": "632343371ef9dc5946b3986c84fb894c69ce776fbd3ec32d57c2f729328b60f4",
+          "character_emotion": "victory"
+        }
+      }
+    }
+  ]
+}

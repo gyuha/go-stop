@@ -1,0 +1,677 @@
+{
+  "name": "Matgo Brush Scoring Events",
+  "version": 1,
+  "style": "호쾌한 붓맛",
+  "format": "RGBA PNG with true alpha",
+  "matching_sets": [
+    "Matgo Brush Go",
+    "Matgo Brush Stop revision 2"
+  ],
+  "coordinate_system": "top-left origin; xyxy bounds are right/bottom exclusive",
+  "canvas_size": [
+    1024,
+    1024
+  ],
+  "visible_baseline_y": 928,
+  "anchor_normalized": [
+    0.5,
+    0.5
+  ],
+  "paint_bottom_anchor_normalized": [
+    0.5,
+    0.90625
+  ],
+  "reference_visible_height": 832,
+  "normalization": "Generated alpha preserved through proportional LANCZOS crop/resampling and transparent padding. No color-keying, morphology, nonuniform stretch, or glyph repainting. Existing 고 is byte-identical to the accepted GO resource.",
+  "glyphs": [
+    {
+      "id": "go",
+      "glyph": "고",
+      "unicode": "U+ACE0",
+      "file": "event_character_go.png",
+      "canvas_size": [
+        1024,
+        1024
+      ],
+      "visible_bounds_xyxy": [
+        58,
+        95,
+        966,
+        928
+      ],
+      "alpha_bounds_xyxy": [
+        51,
+        92,
+        967,
+        929
+      ],
+      "visible_width": 908,
+      "visible_height": 833,
+      "transparent_canvas_fraction": 0.60561,
+      "fully_transparent_edges": true,
+      "sha256": "e43660960644a19a0fc3537bda9ac84f30a45a7b1cb0ea9ad637d0db728928b2",
+      "optical_scale": 0.9988
+    },
+    {
+      "id": "do",
+      "glyph": "도",
+      "unicode": "U+B3C4",
+      "file": "event_character_do.png",
+      "canvas_size": [
+        1024,
+        1024
+      ],
+      "visible_bounds_xyxy": [
+        31,
+        122,
+        992,
+        928
+      ],
+      "alpha_bounds_xyxy": [
+        28,
+        121,
+        993,
+        932
+      ],
+      "visible_width": 961,
+      "visible_height": 806,
+      "transparent_canvas_fraction": 0.64772,
+      "fully_transparent_edges": true,
+      "sha256": "1b4f60d8cd2bfd3308886917de5cad055d0f92f67a04d2733a1bc9db4ac068eb",
+      "optical_scale": 1.032258
+    },
+    {
+      "id": "ri",
+      "glyph": "리",
+      "unicode": "U+B9AC",
+      "file": "event_character_ri.png",
+      "canvas_size": [
+        1024,
+        1024
+      ],
+      "visible_bounds_xyxy": [
+        62,
+        96,
+        962,
+        928
+      ],
+      "alpha_bounds_xyxy": [
+        55,
+        89,
+        967,
+        934
+      ],
+      "visible_width": 900,
+      "visible_height": 832,
+      "transparent_canvas_fraction": 0.59126,
+      "fully_transparent_edges": true,
+      "sha256": "67717a4c744df8480ae0785b54da3ea447997d278e9a12150789184f8a087510",
+      "optical_scale": 1.0
+    },
+    {
+      "id": "cho",
+      "glyph": "초",
+      "unicode": "U+CD08",
+      "file": "event_character_cho.png",
+      "canvas_size": [
+        1024,
+        1024
+      ],
+      "visible_bounds_xyxy": [
+        107,
+        96,
+        917,
+        928
+      ],
+      "alpha_bounds_xyxy": [
+        106,
+        94,
+        920,
+        931
+      ],
+      "visible_width": 810,
+      "visible_height": 832,
+      "transparent_canvas_fraction": 0.65129,
+      "fully_transparent_edges": true,
+      "sha256": "8246d347e6eec4797dc4528df273c19ff573d4f044ecf892916a656d615530e9",
+      "optical_scale": 1.0
+    },
+    {
+      "id": "dan",
+      "glyph": "단",
+      "unicode": "U+B2E8",
+      "file": "event_character_dan.png",
+      "canvas_size": [
+        1024,
+        1024
+      ],
+      "visible_bounds_xyxy": [
+        94,
+        96,
+        929,
+        928
+      ],
+      "alpha_bounds_xyxy": [
+        91,
+        94,
+        930,
+        931
+      ],
+      "visible_width": 835,
+      "visible_height": 832,
+      "transparent_canvas_fraction": 0.63752,
+      "fully_transparent_edges": true,
+      "sha256": "67494b2baaeec5cdc422e00d92291a908f75b6547bf2e3fd04ef5b59809f2d1c",
+      "optical_scale": 1.0
+    },
+    {
+      "id": "hong",
+      "glyph": "홍",
+      "unicode": "U+D64D",
+      "file": "event_character_hong.png",
+      "canvas_size": [
+        1024,
+        1024
+      ],
+      "visible_bounds_xyxy": [
+        181,
+        96,
+        842,
+        928
+      ],
+      "alpha_bounds_xyxy": [
+        177,
+        93,
+        845,
+        931
+      ],
+      "visible_width": 661,
+      "visible_height": 832,
+      "transparent_canvas_fraction": 0.72711,
+      "fully_transparent_edges": true,
+      "sha256": "cfe7762c0866a9aca8b7a5ffb1067252eac1ba3604fec2d9156eba502705307f",
+      "optical_scale": 1.0
+    },
+    {
+      "id": "cheong",
+      "glyph": "청",
+      "unicode": "U+CCAD",
+      "file": "event_character_cheong.png",
+      "canvas_size": [
+        1024,
+        1024
+      ],
+      "visible_bounds_xyxy": [
+        148,
+        96,
+        876,
+        928
+      ],
+      "alpha_bounds_xyxy": [
+        146,
+        96,
+        880,
+        930
+      ],
+      "visible_width": 728,
+      "visible_height": 832,
+      "transparent_canvas_fraction": 0.68747,
+      "fully_transparent_edges": true,
+      "sha256": "9cc7ea4efd8ccab5b73cfd0a504ae0ebaf61b4626a0a81c9e7fba517fe553de6",
+      "optical_scale": 1.0
+    },
+    {
+      "id": "sam",
+      "glyph": "삼",
+      "unicode": "U+C0BC",
+      "file": "event_character_sam.png",
+      "canvas_size": [
+        1024,
+        1024
+      ],
+      "visible_bounds_xyxy": [
+        84,
+        96,
+        939,
+        928
+      ],
+      "alpha_bounds_xyxy": [
+        79,
+        91,
+        941,
+        933
+      ],
+      "visible_width": 855,
+      "visible_height": 832,
+      "transparent_canvas_fraction": 0.70123,
+      "fully_transparent_edges": true,
+      "sha256": "d775720b8f1b36d1b26537bb8d5e95b9d7559b905b905790d23bf1b9c789852a",
+      "optical_scale": 1.0
+    },
+    {
+      "id": "gwang",
+      "glyph": "광",
+      "unicode": "U+AD11",
+      "file": "event_character_gwang.png",
+      "canvas_size": [
+        1024,
+        1024
+      ],
+      "visible_bounds_xyxy": [
+        80,
+        96,
+        944,
+        928
+      ],
+      "alpha_bounds_xyxy": [
+        74,
+        94,
+        947,
+        934
+      ],
+      "visible_width": 864,
+      "visible_height": 832,
+      "transparent_canvas_fraction": 0.66337,
+      "fully_transparent_edges": true,
+      "sha256": "c7fa91997a5062d5737c6c44c9fb0aa4a3ccc23b68eae9b2d8782638e7a97541",
+      "optical_scale": 1.0
+    },
+    {
+      "id": "bi",
+      "glyph": "비",
+      "unicode": "U+BE44",
+      "file": "event_character_bi.png",
+      "canvas_size": [
+        1024,
+        1024
+      ],
+      "visible_bounds_xyxy": [
+        127,
+        96,
+        897,
+        928
+      ],
+      "alpha_bounds_xyxy": [
+        126,
+        92,
+        899,
+        933
+      ],
+      "visible_width": 770,
+      "visible_height": 832,
+      "transparent_canvas_fraction": 0.67864,
+      "fully_transparent_edges": true,
+      "sha256": "a541e8e640236e49d1e090f8eb770995abe4f2185f15883a41944f675e01f26c",
+      "optical_scale": 1.0
+    },
+    {
+      "id": "sa",
+      "glyph": "사",
+      "unicode": "U+C0AC",
+      "file": "event_character_sa.png",
+      "canvas_size": [
+        1024,
+        1024
+      ],
+      "visible_bounds_xyxy": [
+        32,
+        124,
+        992,
+        928
+      ],
+      "alpha_bounds_xyxy": [
+        29,
+        119,
+        992,
+        931
+      ],
+      "visible_width": 960,
+      "visible_height": 804,
+      "transparent_canvas_fraction": 0.72831,
+      "fully_transparent_edges": true,
+      "sha256": "599a87edbb910c99f8d472f3e061550019c8e4fbc632e869711ffe17c4557637",
+      "optical_scale": 1.034826
+    },
+    {
+      "id": "o",
+      "glyph": "오",
+      "unicode": "U+C624",
+      "file": "event_character_o.png",
+      "canvas_size": [
+        1024,
+        1024
+      ],
+      "visible_bounds_xyxy": [
+        58,
+        97,
+        966,
+        928
+      ],
+      "alpha_bounds_xyxy": [
+        51,
+        91,
+        970,
+        935
+      ],
+      "visible_width": 908,
+      "visible_height": 831,
+      "transparent_canvas_fraction": 0.64681,
+      "fully_transparent_edges": true,
+      "sha256": "9950c9399a8690feb3e976a47f7d74fd7c1504a1ea085ce35cdcaf3a70c3d1be",
+      "optical_scale": 1.001203
+    }
+  ],
+  "events": [
+    {
+      "id": "godori",
+      "text": "고도리",
+      "glyph_ids": [
+        "go",
+        "do",
+        "ri"
+      ],
+      "glyph_files": [
+        "event_character_go.png",
+        "event_character_do.png",
+        "event_character_ri.png"
+      ],
+      "static_label_file": "event_label_godori.png",
+      "static_label_stats": {
+        "canvas_size": [
+          960,
+          312
+        ],
+        "visible_bounds_xyxy": [
+          29,
+          26,
+          932,
+          284
+        ],
+        "alpha_bounds_xyxy": [
+          29,
+          25,
+          932,
+          284
+        ],
+        "visible_width": 903,
+        "visible_height": 258,
+        "transparent_canvas_fraction": 0.60641,
+        "fully_transparent_edges": true,
+        "sha256": "56e852154ca31bcddee680c5084fa6f4ad0029c0d96514637e754d2779afe176"
+      },
+      "animation_unit": "one Hangul syllable per image node"
+    },
+    {
+      "id": "chodan",
+      "text": "초단",
+      "glyph_ids": [
+        "cho",
+        "dan"
+      ],
+      "glyph_files": [
+        "event_character_cho.png",
+        "event_character_dan.png"
+      ],
+      "static_label_file": "event_label_chodan.png",
+      "static_label_stats": {
+        "canvas_size": [
+          581,
+          312
+        ],
+        "visible_bounds_xyxy": [
+          28,
+          26,
+          553,
+          284
+        ],
+        "alpha_bounds_xyxy": [
+          28,
+          26,
+          553,
+          284
+        ],
+        "visible_width": 525,
+        "visible_height": 258,
+        "transparent_canvas_fraction": 0.60777,
+        "fully_transparent_edges": true,
+        "sha256": "67dbd2ee3c309192f04f367677376447cab72b400aaf59adf0223120934329dd"
+      },
+      "animation_unit": "one Hangul syllable per image node"
+    },
+    {
+      "id": "hongdan",
+      "text": "홍단",
+      "glyph_ids": [
+        "hong",
+        "dan"
+      ],
+      "glyph_files": [
+        "event_character_hong.png",
+        "event_character_dan.png"
+      ],
+      "static_label_file": "event_label_hongdan.png",
+      "static_label_stats": {
+        "canvas_size": [
+          537,
+          312
+        ],
+        "visible_bounds_xyxy": [
+          28,
+          26,
+          509,
+          284
+        ],
+        "alpha_bounds_xyxy": [
+          28,
+          26,
+          509,
+          284
+        ],
+        "visible_width": 481,
+        "visible_height": 258,
+        "transparent_canvas_fraction": 0.61882,
+        "fully_transparent_edges": true,
+        "sha256": "dd8d9ba976e0eeedd5d055aa5f3f0d783d4a877a659d34a55d663f99bcea44b9"
+      },
+      "animation_unit": "one Hangul syllable per image node"
+    },
+    {
+      "id": "cheongdan",
+      "text": "청단",
+      "glyph_ids": [
+        "cheong",
+        "dan"
+      ],
+      "glyph_files": [
+        "event_character_cheong.png",
+        "event_character_dan.png"
+      ],
+      "static_label_file": "event_label_cheongdan.png",
+      "static_label_stats": {
+        "canvas_size": [
+          557,
+          312
+        ],
+        "visible_bounds_xyxy": [
+          28,
+          26,
+          529,
+          284
+        ],
+        "alpha_bounds_xyxy": [
+          28,
+          26,
+          529,
+          284
+        ],
+        "visible_width": 501,
+        "visible_height": 258,
+        "transparent_canvas_fraction": 0.61019,
+        "fully_transparent_edges": true,
+        "sha256": "4e121617ddef481fc65b15c5b97b3d91cee0f9213e16d549a0a68bff2a95fd16"
+      },
+      "animation_unit": "one Hangul syllable per image node"
+    },
+    {
+      "id": "samgwang",
+      "text": "삼광",
+      "glyph_ids": [
+        "sam",
+        "gwang"
+      ],
+      "glyph_files": [
+        "event_character_sam.png",
+        "event_character_gwang.png"
+      ],
+      "static_label_file": "event_label_samgwang.png",
+      "static_label_stats": {
+        "canvas_size": [
+          607,
+          312
+        ],
+        "visible_bounds_xyxy": [
+          28,
+          25,
+          579,
+          284
+        ],
+        "alpha_bounds_xyxy": [
+          28,
+          25,
+          579,
+          284
+        ],
+        "visible_width": 551,
+        "visible_height": 259,
+        "transparent_canvas_fraction": 0.66169,
+        "fully_transparent_edges": true,
+        "sha256": "d13cd0f4c01b86d3efeb1aeac0f66191635352d64d012c525b8a2d35478d12b9"
+      },
+      "animation_unit": "one Hangul syllable per image node"
+    },
+    {
+      "id": "bisamgwang",
+      "text": "비삼광",
+      "glyph_ids": [
+        "bi",
+        "sam",
+        "gwang"
+      ],
+      "glyph_files": [
+        "event_character_bi.png",
+        "event_character_sam.png",
+        "event_character_gwang.png"
+      ],
+      "static_label_file": "event_label_bisamgwang.png",
+      "static_label_stats": {
+        "canvas_size": [
+          862,
+          312
+        ],
+        "visible_bounds_xyxy": [
+          28,
+          25,
+          834,
+          284
+        ],
+        "alpha_bounds_xyxy": [
+          28,
+          25,
+          834,
+          284
+        ],
+        "visible_width": 806,
+        "visible_height": 259,
+        "transparent_canvas_fraction": 0.64148,
+        "fully_transparent_edges": true,
+        "sha256": "8ad1ddc15d84e8d630e5f487e9b687b05de5fbcd91f0ad6f9b1a422f9efe82ce"
+      },
+      "animation_unit": "one Hangul syllable per image node"
+    },
+    {
+      "id": "sagwang",
+      "text": "사광",
+      "glyph_ids": [
+        "sa",
+        "gwang"
+      ],
+      "glyph_files": [
+        "event_character_sa.png",
+        "event_character_gwang.png"
+      ],
+      "static_label_file": "event_label_sagwang.png",
+      "static_label_stats": {
+        "canvas_size": [
+          649,
+          312
+        ],
+        "visible_bounds_xyxy": [
+          29,
+          26,
+          621,
+          283
+        ],
+        "alpha_bounds_xyxy": [
+          28,
+          25,
+          621,
+          284
+        ],
+        "visible_width": 592,
+        "visible_height": 257,
+        "transparent_canvas_fraction": 0.68646,
+        "fully_transparent_edges": true,
+        "sha256": "1b2644afa696225d813d6158b5d8b7996c2b49928f7db01fd7902a1ebac24213"
+      },
+      "animation_unit": "one Hangul syllable per image node"
+    },
+    {
+      "id": "ogwang",
+      "text": "오광",
+      "glyph_ids": [
+        "o",
+        "gwang"
+      ],
+      "glyph_files": [
+        "event_character_o.png",
+        "event_character_gwang.png"
+      ],
+      "static_label_file": "event_label_ogwang.png",
+      "static_label_stats": {
+        "canvas_size": [
+          625,
+          312
+        ],
+        "visible_bounds_xyxy": [
+          29,
+          25,
+          597,
+          283
+        ],
+        "alpha_bounds_xyxy": [
+          28,
+          25,
+          597,
+          283
+        ],
+        "visible_width": 568,
+        "visible_height": 258,
+        "transparent_canvas_fraction": 0.64348,
+        "fully_transparent_edges": true,
+        "sha256": "163a440028e3a4944b9e9f1a4646afdea1f44282ba33974d0db53beda5acc545"
+      },
+      "animation_unit": "one Hangul syllable per image node"
+    }
+  ],
+  "layout": {
+    "placement": "Above the relevant captured-card group, anchored to its center; never screen-centered",
+    "preferred_visible_height_points": 40,
+    "compact_visible_height_points": 32,
+    "large_visible_height_points": 48,
+    "visible_gap_over_height": 0.0673076923076923,
+    "shared_baseline": true,
+    "optical_scale_formula": "832 / glyph.visible_height. Multiply each 1024-pixel canvas by optical_scale * desired_visible_height / 832. Bottom-align all visible bounds.",
+    "node_origin_formula": "Place first visible left at 0. For each glyph, canvas origin x = next_visible_left - visible_bounds.left * scale; y = -visible_bounds.bottom * scale. Then advance by visible_width * scale + desired_visible_height * 56/832. Center total visible width on captured-card group.",
+    "animation": "Keep one independent image node per syllable. Layout using final scale first; pop each node around its own paint-bottom anchor without recomputing spacing during animation. Timing and audio are owned by game code."
+  }
+}

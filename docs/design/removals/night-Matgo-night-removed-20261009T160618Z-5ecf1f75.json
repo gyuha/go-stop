@@ -1,0 +1,1951 @@
+{
+  "trash_directory": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75",
+  "project": "/Users/gyuha/workspace/matgo",
+  "removed": [
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/01.png-844d28aa71a1340c86556d66f8ef551c.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/01.png-844d28aa71a1340c86556d66f8ef551c.ctex",
+      "sha256": "2ccd67b36f58571d32170a1ebebe43bf4ffe756ec3176461a8db5e3ef41f8b4d"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/01.png-844d28aa71a1340c86556d66f8ef551c.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/01.png-844d28aa71a1340c86556d66f8ef551c.md5",
+      "sha256": "0e8c2ea0cc132371468b4204df6a9faee63e2d1cfa6b0f0d21b124f4d25a7889"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/01.png-84866411c94ae6d6cdf1ed03b7193807.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/01.png-84866411c94ae6d6cdf1ed03b7193807.ctex",
+      "sha256": "798673352883b6772db453cbdfb61c506df33dd7abc6755931f21f9cac6759d6"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/01.png-84866411c94ae6d6cdf1ed03b7193807.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/01.png-84866411c94ae6d6cdf1ed03b7193807.md5",
+      "sha256": "4850b125520029220a38a9d77bc152305dcb62fe0fab6c8be17f691910bd92d7"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/02.png-f015d1a1d4326a72335c0710ed622aa0.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/02.png-f015d1a1d4326a72335c0710ed622aa0.ctex",
+      "sha256": "9992b4374d8655148f0d4274e440a6496e48b4e68e87585c0513c5506b4ddf70"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/02.png-f015d1a1d4326a72335c0710ed622aa0.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/02.png-f015d1a1d4326a72335c0710ed622aa0.md5",
+      "sha256": "43ab2186362b4618eb48cab38dbc53f33d5307390bad6bf54a2ac8cd2c2ab9f8"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/03-night-generated.png-fa8152849f05aef74e619148ca4036f5.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/03-night-generated.png-fa8152849f05aef74e619148ca4036f5.ctex",
+      "sha256": "c4bd2b18579cbc66514309d14cf103409c5d825c0b53448f5fc036310a02147d"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/03-night-generated.png-fa8152849f05aef74e619148ca4036f5.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/03-night-generated.png-fa8152849f05aef74e619148ca4036f5.md5",
+      "sha256": "f653f0ee39e4961df5350562653ca6c1e84318cab853df30906026b63a8dafca"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/03-night.png-ac463580aa9a8d6d9e72718ae18d0bdf.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/03-night.png-ac463580aa9a8d6d9e72718ae18d0bdf.ctex",
+      "sha256": "bde213238eb4f61aa15c864ac4f23688b41a458ac67dc0b59aa84deec7e4033c"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/03-night.png-ac463580aa9a8d6d9e72718ae18d0bdf.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/03-night.png-ac463580aa9a8d6d9e72718ae18d0bdf.md5",
+      "sha256": "7d2d8a8aa6a285d493294e081d31488868884b81cc38bf7d86e6842b3f2c0257"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/03.png-e8d67fcf09c012308c2e6c7f4ca49b5f.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/03.png-e8d67fcf09c012308c2e6c7f4ca49b5f.ctex",
+      "sha256": "5829e011ca244a56abadd6130492c8299dca82b8d5026eb897d75ed1be476641"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/03.png-e8d67fcf09c012308c2e6c7f4ca49b5f.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/03.png-e8d67fcf09c012308c2e6c7f4ca49b5f.md5",
+      "sha256": "31b7364b3863ef802ff577a511227b14a90be459a93f385f071bf948652e9f0f"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/04.png-de61353375008312212d7f4fca69f2e7.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/04.png-de61353375008312212d7f4fca69f2e7.ctex",
+      "sha256": "c1e9d220b3c4c18bd1d445cc41ed6097c1c0f67f6ff51e657c709252048368af"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/04.png-de61353375008312212d7f4fca69f2e7.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/04.png-de61353375008312212d7f4fca69f2e7.md5",
+      "sha256": "c88e78c7ec9d3969c9573de1657b9440b637c0ee3c59dcd1e96efd56f1664921"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/05.png-6737d3e170eea6fc0ef873227191b253.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/05.png-6737d3e170eea6fc0ef873227191b253.ctex",
+      "sha256": "4c953c24dcf5e5d3ed518ea603c4b7277e7c7170356b27ec87036e0c3e569268"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/05.png-6737d3e170eea6fc0ef873227191b253.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/05.png-6737d3e170eea6fc0ef873227191b253.md5",
+      "sha256": "04718fb7bc2e0538f892bc766cb96e061d9124c970e1e3a47faaf9596c970e92"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/06.png-45dcf4d06a5a8b955de4ca1307ccb874.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/06.png-45dcf4d06a5a8b955de4ca1307ccb874.ctex",
+      "sha256": "badb5e841e1579612eb1c7c50a01f1ad62d5eb6a71a19953e0ff8bd3139dc9e3"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/06.png-45dcf4d06a5a8b955de4ca1307ccb874.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/06.png-45dcf4d06a5a8b955de4ca1307ccb874.md5",
+      "sha256": "d78d0cb8fdae6bfcc38d2610abda99d32690b8d7d6688276ed5c315078644968"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/06.png-60a6a592ac27e5e7ee71a83ea43ec659.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/06.png-60a6a592ac27e5e7ee71a83ea43ec659.ctex",
+      "sha256": "4e18a8f0a4f311484e3209212f693c447b14b320d5d99703bdd0b6fd0b507585"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/06.png-60a6a592ac27e5e7ee71a83ea43ec659.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/06.png-60a6a592ac27e5e7ee71a83ea43ec659.md5",
+      "sha256": "3a322068138d93958d93e9ce63ce05073fff09297d1dd0e8c3476858f6ace022"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/07.png-949cb50b5a6534d088ab0aecb7063dce.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/07.png-949cb50b5a6534d088ab0aecb7063dce.ctex",
+      "sha256": "6b0b7461122b8e8a9b091177b96854bd2de3ba11698abf51e7d6288bb151ee09"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/07.png-949cb50b5a6534d088ab0aecb7063dce.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/07.png-949cb50b5a6534d088ab0aecb7063dce.md5",
+      "sha256": "4141a76ae79869da5809c8585c8457b51562a1c61b1493dc53766f247e7b5b87"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/08.png-ca2d73810b176109f0693125d0f94f9e.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/08.png-ca2d73810b176109f0693125d0f94f9e.ctex",
+      "sha256": "8443e8d1a3b67e92b51d102a67293f25788de5bea36bb1b3e9964c0768cf0cb7"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/08.png-ca2d73810b176109f0693125d0f94f9e.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/08.png-ca2d73810b176109f0693125d0f94f9e.md5",
+      "sha256": "1db1e04c7fe5a5eaba7086a2d8e6daa46b043a43dd30d89f8057f7747a7a3c17"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/09.png-3e154b0f3dba30fa6e50f0adb0ccf6e0.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/09.png-3e154b0f3dba30fa6e50f0adb0ccf6e0.ctex",
+      "sha256": "b98560a4021bb3e22926cb35a8e35574a33786143f6bb11b02fa4b9d5d6313ff"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/09.png-3e154b0f3dba30fa6e50f0adb0ccf6e0.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/09.png-3e154b0f3dba30fa6e50f0adb0ccf6e0.md5",
+      "sha256": "ba48f6fa008dd4ed1b84a7c0539f8d8a0cd48b9604837d6356b27945094a6261"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/10.png-39602b1802e6b67c065a8a5775d30b29.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/10.png-39602b1802e6b67c065a8a5775d30b29.ctex",
+      "sha256": "a15edf1ef410fdf6ba1e2137d2e5a6af323dd4a98f15112e789f2fd573372677"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/10.png-39602b1802e6b67c065a8a5775d30b29.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/10.png-39602b1802e6b67c065a8a5775d30b29.md5",
+      "sha256": "71201fd73a731b4bfe9681ec16df53734ad86c6a7f086fa35d7fdc1313a7f494"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/11.png-e6f10f0384956d22a8a79acdbc23e2fb.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/11.png-e6f10f0384956d22a8a79acdbc23e2fb.ctex",
+      "sha256": "09f01af6ed6a032b2b7c919bcb233c12751cd547ba1bdbe5a58aa28ae0ce2f92"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/11.png-e6f10f0384956d22a8a79acdbc23e2fb.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/11.png-e6f10f0384956d22a8a79acdbc23e2fb.md5",
+      "sha256": "7c1663306aefb9a17de880f794b1fa9a2879f6ce068e5792d529f7099d1a5c05"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/12.png-5be26a11d06bc4a7637de2cd0af479f1.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/12.png-5be26a11d06bc4a7637de2cd0af479f1.ctex",
+      "sha256": "60f4543f5ae8619651737745b190e31588a450630699b4a9690c2a234664af58"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/12.png-5be26a11d06bc4a7637de2cd0af479f1.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/12.png-5be26a11d06bc4a7637de2cd0af479f1.md5",
+      "sha256": "37d9bb6b03cae0897cda7e01f233d015cbddb7176e57b58bd659c42cd70cf514"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/13.png-bf0d2652ecbed17c79575eb1510e6837.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/13.png-bf0d2652ecbed17c79575eb1510e6837.ctex",
+      "sha256": "ebe94cd3ec8d80a9517177695f3974538e25c4804347e3686e47f65faaffc31d"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/13.png-bf0d2652ecbed17c79575eb1510e6837.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/13.png-bf0d2652ecbed17c79575eb1510e6837.md5",
+      "sha256": "dda4ae44d2e8b24f502e5530ab5401caa4bb0aff8be5ab6b4905b105fb2ac98e"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/14.png-1b50e13b5767f4ba79dc48709d24b4bd.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/14.png-1b50e13b5767f4ba79dc48709d24b4bd.ctex",
+      "sha256": "3c029cd97706c90dfbca7ff7dabfdbb5e8e707b07181f7d58c2a701d7d00385d"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/14.png-1b50e13b5767f4ba79dc48709d24b4bd.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/14.png-1b50e13b5767f4ba79dc48709d24b4bd.md5",
+      "sha256": "79bebbfdc103829598b28ff50a144168c4821a2a7e24205a4b97e4e743b14a8f"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/15.png-96b4c9e864f2d6b73f146727e4f05fb7.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/15.png-96b4c9e864f2d6b73f146727e4f05fb7.ctex",
+      "sha256": "35f5057021d41bdccca84d40639c228d908de7258a04fd496ea9329ba1521010"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/15.png-96b4c9e864f2d6b73f146727e4f05fb7.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/15.png-96b4c9e864f2d6b73f146727e4f05fb7.md5",
+      "sha256": "f57ffdc5cd1beb966d00c99f9702d7bec018748af43ca9100e2a12765b4b7fa1"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/16.png-5bcdec48dfd7eb41189d8536311aa5bf.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/16.png-5bcdec48dfd7eb41189d8536311aa5bf.ctex",
+      "sha256": "80eaa504e0ae4a0d1806143f3e83dadfa6674e97d83e2193e724ba1ef6b2baae"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/16.png-5bcdec48dfd7eb41189d8536311aa5bf.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/16.png-5bcdec48dfd7eb41189d8536311aa5bf.md5",
+      "sha256": "d6a8bbe0a224367ab84e0db83e8638ee53766a7826ed75400e539ab780d6d6db"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/17.png-39e1242f030697e7705f790b5c319128.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/17.png-39e1242f030697e7705f790b5c319128.ctex",
+      "sha256": "43c7cbbe3eb934672288004c5144552edc422ca00b282c9aa14457868d6e8cde"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/17.png-39e1242f030697e7705f790b5c319128.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/17.png-39e1242f030697e7705f790b5c319128.md5",
+      "sha256": "5eda7f702203baa4bc73cc2d3046e647bc04d42aefb1f0947be77d5d7478b0e4"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/17.png-7224f0059c8f0d0d80585cad273d11b4.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/17.png-7224f0059c8f0d0d80585cad273d11b4.ctex",
+      "sha256": "7c4934b9e5a1e0414c0a4d58931359daf8dcd254c00e6123e1e5b7ad5fe3af73"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/17.png-7224f0059c8f0d0d80585cad273d11b4.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/17.png-7224f0059c8f0d0d80585cad273d11b4.md5",
+      "sha256": "51811fa3c054382aa67578a6a54d88e35f59106e1ab04efef0a0f089289c2856"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/18.png-3650a39e7131598e28e5e3c2f455b4ea.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/18.png-3650a39e7131598e28e5e3c2f455b4ea.ctex",
+      "sha256": "d7366688925f6faa02d1f4432b37469c217dd680789d192c2072226d4d421d23"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/18.png-3650a39e7131598e28e5e3c2f455b4ea.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/18.png-3650a39e7131598e28e5e3c2f455b4ea.md5",
+      "sha256": "9b6d23ad155c12f5bd0fd7f96f35e32a2c257f6f3132167ae1d83e0edd14ef0f"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/19.png-7371ced727ce5e75cd933817c18e6743.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/19.png-7371ced727ce5e75cd933817c18e6743.ctex",
+      "sha256": "4cb3daa8c8084fd7036e04b963d79f13741fd2f61b64794b9c29b23c078e3b01"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/19.png-7371ced727ce5e75cd933817c18e6743.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/19.png-7371ced727ce5e75cd933817c18e6743.md5",
+      "sha256": "b390216a8e1a00b16aaf93c171700239d6f35d212e447486bb3d6488686811bd"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/20.png-31b9e3f699056ebbff0722652f05dd65.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/20.png-31b9e3f699056ebbff0722652f05dd65.ctex",
+      "sha256": "aa5f1cce04452a98bb466ac97b56d3e9b6d9cfc7781306c94a07d15b9e55db30"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/20.png-31b9e3f699056ebbff0722652f05dd65.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/20.png-31b9e3f699056ebbff0722652f05dd65.md5",
+      "sha256": "9beb2d91bda79b179daa46f2d15fb1d3dd4142a310c64391bb745e76f523a61e"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/21.png-a3939545f55d4835332b4361c6f4cc53.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/21.png-a3939545f55d4835332b4361c6f4cc53.ctex",
+      "sha256": "631a713306a4efdb082a0d15908e3088f2a958e9e2e38c441adb0df39a28fd7d"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/21.png-a3939545f55d4835332b4361c6f4cc53.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/21.png-a3939545f55d4835332b4361c6f4cc53.md5",
+      "sha256": "31013f267f7e64eccbea103d8c3e421522e79843f95e13cb15c43bbc1f428b23"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/22.png-75ab40c79eaa936628aca3dbf0f9980d.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/22.png-75ab40c79eaa936628aca3dbf0f9980d.ctex",
+      "sha256": "956345591270f96a2552381b3dbe60c6cebd91a38e6e0623c405e902090cec42"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/22.png-75ab40c79eaa936628aca3dbf0f9980d.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/22.png-75ab40c79eaa936628aca3dbf0f9980d.md5",
+      "sha256": "bd48359e21bfb24080326d134d8556b30fddce02487b6fa366dddae50a2be19f"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/22.png-bfb5d2043058ac386c505c4a09a4425b.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/22.png-bfb5d2043058ac386c505c4a09a4425b.ctex",
+      "sha256": "19abcd579036533d3d5eb975283800e85ed4d69c12076e3e8c7e5222f18b9f3b"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/22.png-bfb5d2043058ac386c505c4a09a4425b.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/22.png-bfb5d2043058ac386c505c4a09a4425b.md5",
+      "sha256": "283b959dd5d3134d9ca61311a025e663f0252d71026ac55e695f3ce58099f219"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/23.png-f42d44f9de92056b6d0a2d2f98fbe3f2.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/23.png-f42d44f9de92056b6d0a2d2f98fbe3f2.ctex",
+      "sha256": "885dc7d51a6ff69a307e2cb0da89d1adafc950116745aaa6c0ec5d62defcb21f"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/23.png-f42d44f9de92056b6d0a2d2f98fbe3f2.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/23.png-f42d44f9de92056b6d0a2d2f98fbe3f2.md5",
+      "sha256": "c04848bbf0a3d00c954f569f36f26dc9261e7557451385539c80e56eebbc3a3f"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/24.png-20d9df92b8166c6808b73a8342aac19c.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/24.png-20d9df92b8166c6808b73a8342aac19c.ctex",
+      "sha256": "dddd3bd6b7d0de7d51fead6c7a7a813e4405536d025bc41cb639f565f798b425"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/24.png-20d9df92b8166c6808b73a8342aac19c.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/24.png-20d9df92b8166c6808b73a8342aac19c.md5",
+      "sha256": "bc96ecf163a25f3e55a4f77c850e9d88e0086c3e8ef5ececa3d5bd1a55c06871"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/25.png-a6b819b0e73977dd56fc722e2dba125b.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/25.png-a6b819b0e73977dd56fc722e2dba125b.ctex",
+      "sha256": "df202c7517c087caa91c178103fccd544541b6e4071d4e6f7cc0e66d419dda32"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/25.png-a6b819b0e73977dd56fc722e2dba125b.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/25.png-a6b819b0e73977dd56fc722e2dba125b.md5",
+      "sha256": "6c182f4e5ecb9bb9043437ac16332a90fb5b078836281824591ca9460091f1a1"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/26.png-ff1d7ababece89b63e4eb436be2f60d0.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/26.png-ff1d7ababece89b63e4eb436be2f60d0.ctex",
+      "sha256": "14df533e797985eaf6c66d08bd9c6de06c67c6b551b6b5daaa7cbe1bb69e4f65"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/26.png-ff1d7ababece89b63e4eb436be2f60d0.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/26.png-ff1d7ababece89b63e4eb436be2f60d0.md5",
+      "sha256": "b623ffd8b075355faed81a7172c4c228c5916373046f003f4180749aabccca70"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/27.png-a0cbdbd9f6a346fc2b00ecbd2cb72e41.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/27.png-a0cbdbd9f6a346fc2b00ecbd2cb72e41.ctex",
+      "sha256": "b3e44a613fb1f0823cfd744d61be830779a6c1b7e6b718ee89c861eebae6b492"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/27.png-a0cbdbd9f6a346fc2b00ecbd2cb72e41.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/27.png-a0cbdbd9f6a346fc2b00ecbd2cb72e41.md5",
+      "sha256": "243ff495da3f3b6ab07c781739a5ae346b12027ab3820101657d0851fd7619e7"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/28.png-a79560e899b1024c3fcab7e2688949af.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/28.png-a79560e899b1024c3fcab7e2688949af.ctex",
+      "sha256": "293b88505311e701bfa2e3f86043c28d7cefe240c38a096bbf6c8bbb02729a3a"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/28.png-a79560e899b1024c3fcab7e2688949af.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/28.png-a79560e899b1024c3fcab7e2688949af.md5",
+      "sha256": "fde8d8c6b0919196555b58a98a88cc0f0d18a70ff8a8769ae729e34444da8cca"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/29.png-5f441f2335c6dddbe65739f6f9111610.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/29.png-5f441f2335c6dddbe65739f6f9111610.ctex",
+      "sha256": "7b072ae756cad2907b508f63063ec606ec67e0a3553a5cb4041c7b8f06e78bd9"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/29.png-5f441f2335c6dddbe65739f6f9111610.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/29.png-5f441f2335c6dddbe65739f6f9111610.md5",
+      "sha256": "f8521a8bc28dfba5f79c5620bcd95f9bd3c0d47d16380e466fff2d756f76c30e"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/29.png-748597417701210db2a0a2667fe8db51.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/29.png-748597417701210db2a0a2667fe8db51.ctex",
+      "sha256": "d1b9c8e88a30fd74729f6755299ab3de56b02742377c515898ad7411efa5907a"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/29.png-748597417701210db2a0a2667fe8db51.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/29.png-748597417701210db2a0a2667fe8db51.md5",
+      "sha256": "d21e7a0af4422079e311e38e51d8eba96b6b827ae63701266100d6f5fc23ca38"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/30.png-378888db10e98170e7649280714c5441.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/30.png-378888db10e98170e7649280714c5441.ctex",
+      "sha256": "3c331a61609b78fa68e63d94cd05ab9e9e815054e07ef40e7d649cf6f5ec27e9"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/30.png-378888db10e98170e7649280714c5441.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/30.png-378888db10e98170e7649280714c5441.md5",
+      "sha256": "15df18ab1dc6172f3713b4f3a9d9b58b7c67a689043f37f4c53389a7dbd4b980"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/31.png-22c6096d39de529d450f30f6d692a85b.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/31.png-22c6096d39de529d450f30f6d692a85b.ctex",
+      "sha256": "c6a7a292803fbf3ff140bd631dcccd19438b34d359f9636899264a99596a72a7"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/31.png-22c6096d39de529d450f30f6d692a85b.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/31.png-22c6096d39de529d450f30f6d692a85b.md5",
+      "sha256": "1f3889cdb3a69acdf3e24be7d3e15ab51041c3a5b766450e2f5ac50240fdced5"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/32.png-a6d8a11f6dc0573ec3187ad5a56e1d4d.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/32.png-a6d8a11f6dc0573ec3187ad5a56e1d4d.ctex",
+      "sha256": "45b03a3379892e2b1f986c1406bd633f2a888a49f691d480e5357e07b314cc3e"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/32.png-a6d8a11f6dc0573ec3187ad5a56e1d4d.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/32.png-a6d8a11f6dc0573ec3187ad5a56e1d4d.md5",
+      "sha256": "4bfede59b3d50d6799d31e32dc0e9d3d7835875b5541ad9b53fde17b71aa20a1"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/33.png-1dac58fcd1b7521e82c07d17da2edca2.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/33.png-1dac58fcd1b7521e82c07d17da2edca2.ctex",
+      "sha256": "7f1a9372f06043de553966b0a23ddcffe4e60f186ff69db39536be3a0ea5391a"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/33.png-1dac58fcd1b7521e82c07d17da2edca2.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/33.png-1dac58fcd1b7521e82c07d17da2edca2.md5",
+      "sha256": "62c03a614b2a96eb377c0f6ee9dc1295487ff1099f57b478df2a3907510feb52"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/34.png-bc4e9e900bb2424cd762fd4604f3f5fe.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/34.png-bc4e9e900bb2424cd762fd4604f3f5fe.ctex",
+      "sha256": "94b4cc3d1854f691f7fb323ba0101e3e43b8b1363e9592ce94e45249ef3f77a7"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/34.png-bc4e9e900bb2424cd762fd4604f3f5fe.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/34.png-bc4e9e900bb2424cd762fd4604f3f5fe.md5",
+      "sha256": "56c2604bd247634713963f5bbf2a95f9835591b916bff0762efada5b02ead0cd"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/35.png-c2e1e5032de4b433813e8a57878dfa18.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/35.png-c2e1e5032de4b433813e8a57878dfa18.ctex",
+      "sha256": "e1452e654eb3b81d04ddabb78b58e840dbabd29d9545340eb449732b8831f17e"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/35.png-c2e1e5032de4b433813e8a57878dfa18.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/35.png-c2e1e5032de4b433813e8a57878dfa18.md5",
+      "sha256": "9731d9d70e640442e92c2c3496884651fdd58659e9aa1e3ead12a0abad51f1e7"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/36.png-19882b34f8dd50fb9a5ca407d7b77428.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/36.png-19882b34f8dd50fb9a5ca407d7b77428.ctex",
+      "sha256": "d97c5d940f9881e10b6b5918b5541ca6db869e7de91bdf005f57613860ba8081"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/36.png-19882b34f8dd50fb9a5ca407d7b77428.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/36.png-19882b34f8dd50fb9a5ca407d7b77428.md5",
+      "sha256": "eaa8677921b0585203b7838a7b2e57b3d2f54880c904c4be897f053987c531c4"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/37.png-796d4332523e57724b20ad1bc0b69103.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/37.png-796d4332523e57724b20ad1bc0b69103.ctex",
+      "sha256": "d7d0ac9ca946a14f99d373f13f4027282a632726db4b431a15edd4a451ebc8fe"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/37.png-796d4332523e57724b20ad1bc0b69103.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/37.png-796d4332523e57724b20ad1bc0b69103.md5",
+      "sha256": "aebbbd659f4d61e7e1992968d32265772b120379a975733863acdd1aee2a920e"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/37.png-ec56c7778979bc2a5b6345ce074bf5f6.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/37.png-ec56c7778979bc2a5b6345ce074bf5f6.ctex",
+      "sha256": "4c963fd6737beb012b79b2f88659806c925f41df422050ad35b6b8cf59983ca7"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/37.png-ec56c7778979bc2a5b6345ce074bf5f6.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/37.png-ec56c7778979bc2a5b6345ce074bf5f6.md5",
+      "sha256": "f97b9f64c644a3377e94fcd6830df68dfc500fe6fb8c66b83769c55297db3c8d"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/38.png-d38e460ffed816d5a5f740adfdd64b22.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/38.png-d38e460ffed816d5a5f740adfdd64b22.ctex",
+      "sha256": "c05bc52dbe1eaeb23b43421510662fcae0a1cec27705ae48981c025fc5d00c59"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/38.png-d38e460ffed816d5a5f740adfdd64b22.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/38.png-d38e460ffed816d5a5f740adfdd64b22.md5",
+      "sha256": "dbf492114c43fd60c2cf31d96abd32014f6de8cdb9774361c06e880c29b0fd5f"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/39.png-057a125a6389ba71e60b8ca499061787.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/39.png-057a125a6389ba71e60b8ca499061787.ctex",
+      "sha256": "1dbd4f002ac04b0caf63c289ac47905de4c6916a3d837086f97e2f6973bb3dbf"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/39.png-057a125a6389ba71e60b8ca499061787.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/39.png-057a125a6389ba71e60b8ca499061787.md5",
+      "sha256": "b9d9edb52f2b4dcd90109c9112f27dd17e42576b5a74f78409a27ac6d0f248d3"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/40.png-f7003e0a0e7d1674930d8a99a391510f.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/40.png-f7003e0a0e7d1674930d8a99a391510f.ctex",
+      "sha256": "a29ccce8ad061c053b079022da9136e2466a30aa4e4d0895e8e5fb4ec914ddc3"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/40.png-f7003e0a0e7d1674930d8a99a391510f.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/40.png-f7003e0a0e7d1674930d8a99a391510f.md5",
+      "sha256": "64df8bde0a0c8d3fb9ce15f05b147d2d22ebf3a493010001381e1076f5bdb80a"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/41.png-65e2c4f1eadde7982f6a972086c67f96.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/41.png-65e2c4f1eadde7982f6a972086c67f96.ctex",
+      "sha256": "44bed7bcbb869eb444fc29718324f98ac0915546f6b8ff43081edd64002276c6"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/41.png-65e2c4f1eadde7982f6a972086c67f96.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/41.png-65e2c4f1eadde7982f6a972086c67f96.md5",
+      "sha256": "9a68759b7cfc63d941eb763e204f25b3a001aca023eaef40867757d163c9dff0"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/42.png-fc2262b9d153fa8c5f63ef4ff39c4c80.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/42.png-fc2262b9d153fa8c5f63ef4ff39c4c80.ctex",
+      "sha256": "95b3515e0d3fe912063dab54101093c885327ca5ef0f370d895700052aac20f6"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/42.png-fc2262b9d153fa8c5f63ef4ff39c4c80.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/42.png-fc2262b9d153fa8c5f63ef4ff39c4c80.md5",
+      "sha256": "fa6f28d791da2395fa6e615bdd084eca5c0a1bce24698645f7dd12af1e6f3373"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/43.png-b731026608e9265931efd5bd1d019dbc.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/43.png-b731026608e9265931efd5bd1d019dbc.ctex",
+      "sha256": "12668812269cfc445a06b8f1627312d21d102cdf621c7a764b0c6a4b5aae842f"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/43.png-b731026608e9265931efd5bd1d019dbc.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/43.png-b731026608e9265931efd5bd1d019dbc.md5",
+      "sha256": "8a3293e89973b6e38988f29af00cc12a5b78d2df87a0f66578e89b67c4f42894"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/43.png-cbca005066f00a8e73c8f2e527235761.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/43.png-cbca005066f00a8e73c8f2e527235761.ctex",
+      "sha256": "3d4df07731fdb5a9b625102715118f10f574b36171e54bb6c336db0efc57c8ed"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/43.png-cbca005066f00a8e73c8f2e527235761.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/43.png-cbca005066f00a8e73c8f2e527235761.md5",
+      "sha256": "34b5b0f6b7a44d5ec6eb2570434b71ba6d091901f9ea046bb216f694320c6fa3"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/44.png-b3f12f41ab52cda2890ff9c0419bf2cc.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/44.png-b3f12f41ab52cda2890ff9c0419bf2cc.ctex",
+      "sha256": "34c95ae038c8d56177ce3337ab6a35e587ed57113669f0ca84385c782678867b"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/44.png-b3f12f41ab52cda2890ff9c0419bf2cc.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/44.png-b3f12f41ab52cda2890ff9c0419bf2cc.md5",
+      "sha256": "6a6b7dd5194689bdc9ebbde6f4f8432c5adc20782d71adfc688c1080eeefb482"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/45.png-78dd9903d8cb887085403c3463025c6a.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/45.png-78dd9903d8cb887085403c3463025c6a.ctex",
+      "sha256": "82b1595dad88140f25d7c8314a0bb8bd1c3c09dacdcc11e88a1c25158ddd3f83"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/45.png-78dd9903d8cb887085403c3463025c6a.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/45.png-78dd9903d8cb887085403c3463025c6a.md5",
+      "sha256": "c4c02a4043341ac2f817e417fbb188e724b915f17193c6daa9fb8fd16f3552ef"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/45.png-a781187d489057f3de56e0de7ce44e6e.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/45.png-a781187d489057f3de56e0de7ce44e6e.ctex",
+      "sha256": "743ace6be91b648fb10cc6d873373809b7dab1aa67b6a6c6989541fa54278a31"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/45.png-a781187d489057f3de56e0de7ce44e6e.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/45.png-a781187d489057f3de56e0de7ce44e6e.md5",
+      "sha256": "f175eaa8e4170f763f3a0523557d94496bae09471d33a20c73b50a45bc6c3374"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/46.png-c1e189dc2b0a372761d5d995eea6b427.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/46.png-c1e189dc2b0a372761d5d995eea6b427.ctex",
+      "sha256": "f9bce9bb8d8de2b189665a268c5818b4ddf7c099f266c95f370f335b7c8b28ce"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/46.png-c1e189dc2b0a372761d5d995eea6b427.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/46.png-c1e189dc2b0a372761d5d995eea6b427.md5",
+      "sha256": "91f62a1710a0a3faaeae532fa715158ca03e43ff8113a09b111281a4aceb8573"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/47.png-93a8b4407a6926974e2b9d2224d56664.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/47.png-93a8b4407a6926974e2b9d2224d56664.ctex",
+      "sha256": "70b2389387ecafe76e790d67c7e5bf6d4fdca3302372459d3b9e767f28a215c0"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/47.png-93a8b4407a6926974e2b9d2224d56664.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/47.png-93a8b4407a6926974e2b9d2224d56664.md5",
+      "sha256": "fa2c8215de00cf9898ee83f0141e5bc4fdf04bd0a0c7f6e879cc1ebd24f18271"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/48.png-8d4be458e026a3c34f2037d9ff015cac.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/48.png-8d4be458e026a3c34f2037d9ff015cac.ctex",
+      "sha256": "21f9872256940747b33e2b262a294ac40ff61c945a24abf1e784942a68865184"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/48.png-8d4be458e026a3c34f2037d9ff015cac.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/48.png-8d4be458e026a3c34f2037d9ff015cac.md5",
+      "sha256": "7b500e8a6675a77f0dcaf19e4efde09af200b72b2546468cb9a7c12b9f8f6397"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/49.png-028b604240419808fb52707b4d09ff59.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/49.png-028b604240419808fb52707b4d09ff59.ctex",
+      "sha256": "caa6fa6540070d47a53d78cb031d6cc24e4503d286360eab0d7c307f98c4183a"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/49.png-028b604240419808fb52707b4d09ff59.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/49.png-028b604240419808fb52707b4d09ff59.md5",
+      "sha256": "acb6e1a6e22359d4164ac8893f0af24f2bc5bafefd8f702dda4700c4c9936d91"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/50.png-60f32f0657cacde2cc784f07268db3c2.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/50.png-60f32f0657cacde2cc784f07268db3c2.ctex",
+      "sha256": "2d34ed1a4bb083d2a285a4878a454d749aa6ea93b8c6b82a9a1f6ae47f071b3c"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/50.png-60f32f0657cacde2cc784f07268db3c2.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/50.png-60f32f0657cacde2cc784f07268db3c2.md5",
+      "sha256": "58c9002b7ba3aac3d78b5b939041db8f61d803eef552a6b9f465c9c0469c724c"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/51.png-e70ffaeebfb7c4512b24c18b558cb44d.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/51.png-e70ffaeebfb7c4512b24c18b558cb44d.ctex",
+      "sha256": "24c9afed8d5e0e2a12d427b004d099b5e5a5e3a91f9f5713360432dca32b8929"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/51.png-e70ffaeebfb7c4512b24c18b558cb44d.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/51.png-e70ffaeebfb7c4512b24c18b558cb44d.md5",
+      "sha256": "f020c38e4db3639c102285eb97993f0abe00497d0c65e0cf54f92d44d08e153e"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/back.png-2849af93b2cc156a65903db23b77716a.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/back.png-2849af93b2cc156a65903db23b77716a.ctex",
+      "sha256": "51d85154920aeac2913ec042e4cfe9213516468ede6b729153b200753635bd67"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/back.png-2849af93b2cc156a65903db23b77716a.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/back.png-2849af93b2cc156a65903db23b77716a.md5",
+      "sha256": "3b2ce23cd0a8429e7385a8d44201cd57eaf004059d04cbf45cf9aea9b5f3beb1"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/game-night.png-f4937f3728f43f1a40d1607f5198819d.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/game-night.png-f4937f3728f43f1a40d1607f5198819d.ctex",
+      "sha256": "da5869dba3ce082c6af4fdf9969864c32c92ea3f7a49fb1db6fee4a43f0b0ff0"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/game-night.png-f4937f3728f43f1a40d1607f5198819d.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/game-night.png-f4937f3728f43f1a40d1607f5198819d.md5",
+      "sha256": "d17e2fa57f7c29539000273538f26e4d884ac0be738978aeaa6c7ce234ee63cc"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/gen-1-before-repair.png-815db0de07d3a70c93ec1709e1fb6202.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/gen-1-before-repair.png-815db0de07d3a70c93ec1709e1fb6202.ctex",
+      "sha256": "8954ad968dccb4ad57f1736db0fb836262b31d88dfd02b0f2902b6f4dd76708e"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/gen-1-before-repair.png-815db0de07d3a70c93ec1709e1fb6202.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/gen-1-before-repair.png-815db0de07d3a70c93ec1709e1fb6202.md5",
+      "sha256": "1f675ac68be7219c5e5d3767dd8cdc1dcabfe5c2fe59979a2797225c748f7b57"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/gen-1.png-50e72e19875bca98c002ebf122c990f7.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/gen-1.png-50e72e19875bca98c002ebf122c990f7.ctex",
+      "sha256": "b768f9052321de3dc177785da64ca60a8ee592b4321f6097dad1909b3c31b317"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/gen-1.png-50e72e19875bca98c002ebf122c990f7.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/gen-1.png-50e72e19875bca98c002ebf122c990f7.md5",
+      "sha256": "bf91f924a451c6f249c984f734658e087efcd68b8110faaaae5ded5fde4e37fa"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/gen-2-before-repair.png-8c16c239f7a2431b5d08c19134d66e8d.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/gen-2-before-repair.png-8c16c239f7a2431b5d08c19134d66e8d.ctex",
+      "sha256": "be813a884529c5475ca0566a9303ce6f8595a08e5dd53c12a829221d91c3c30f"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/gen-2-before-repair.png-8c16c239f7a2431b5d08c19134d66e8d.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/gen-2-before-repair.png-8c16c239f7a2431b5d08c19134d66e8d.md5",
+      "sha256": "b37fdcbd9ad75e6ca37e3683c97c7dd74debfb336de6673fb0ba8a5fd72ccfbe"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/gen-2.png-d47d8f35f2affacca652e3c0f7dd256c.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/gen-2.png-d47d8f35f2affacca652e3c0f7dd256c.ctex",
+      "sha256": "069a02a6647753b886e98999711e3680aa5b05e6e4e0e5a151cb5548fec8b7ff"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/gen-2.png-d47d8f35f2affacca652e3c0f7dd256c.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/gen-2.png-d47d8f35f2affacca652e3c0f7dd256c.md5",
+      "sha256": "a937894380bad39d50412c67d43474838a09395589c2e43f90ac127805b458d2"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/gen-3.png-8720599fc753fc3362d5c528641fce66.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/gen-3.png-8720599fc753fc3362d5c528641fce66.ctex",
+      "sha256": "ffb8bf247ae0a1b25975a6402cfe8cdf8e8f088c7eb42cc8d6facbe6b8a3eed0"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/gen-3.png-8720599fc753fc3362d5c528641fce66.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/gen-3.png-8720599fc753fc3362d5c528641fce66.md5",
+      "sha256": "9c8d0df7f5ce241a47eecdd3d93050646635628c38c2f3aae9f478d9827ca666"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/gen-4.png-0cdbf7a2c9cca6912d487af1d5879089.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/gen-4.png-0cdbf7a2c9cca6912d487af1d5879089.ctex",
+      "sha256": "3f156d7266a45d13883c1d98237c736f38b54b431df0f01bad653118ec225f79"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/gen-4.png-0cdbf7a2c9cca6912d487af1d5879089.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/gen-4.png-0cdbf7a2c9cca6912d487af1d5879089.md5",
+      "sha256": "93b2a7cd7a6c4d599b37d5e815f5c12d648b611b52411148233998e851f59b4b"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/gen-5.png-51a31c58af3d06feb8c2958a005bbdac.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/gen-5.png-51a31c58af3d06feb8c2958a005bbdac.ctex",
+      "sha256": "eb35c93e53817d9ebbc0376de9e5b81bd00dded904561ed6104d5b4768b0e812"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/gen-5.png-51a31c58af3d06feb8c2958a005bbdac.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/gen-5.png-51a31c58af3d06feb8c2958a005bbdac.md5",
+      "sha256": "8888d65887238aa3b007e99e4f8bb5229a5258d0f085c37eba4116511c5d7181"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/options-five-skins.png-75bc3d8a36970996e3934e6ac30ac245.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/options-five-skins.png-75bc3d8a36970996e3934e6ac30ac245.ctex",
+      "sha256": "0a9b763d7683542795e71799d3da6e606bf89e8f223a7c91897dc5b177224510"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/options-five-skins.png-75bc3d8a36970996e3934e6ac30ac245.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/options-five-skins.png-75bc3d8a36970996e3934e6ac30ac245.md5",
+      "sha256": "a38cd55647e7ef487eb375f85cf4a9ee5e5452fd1b561206960349be8d37b0bc"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/qa-102x158.png-524588bd076a9da9254669504cbe8aad.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/qa-102x158.png-524588bd076a9da9254669504cbe8aad.ctex",
+      "sha256": "50fb360c66bb18c78b0531283b3d9fca57a77c00595f1fd12df9ac627bc0b5aa"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/qa-102x158.png-524588bd076a9da9254669504cbe8aad.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/qa-102x158.png-524588bd076a9da9254669504cbe8aad.md5",
+      "sha256": "7e4a58a981a45e5caf573abb53b6297b7e3890f4e922ebb3691d50416864f55b"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/qa-63x98.png-ee42cc701892a5d9ae49f4b565df8fe6.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/qa-63x98.png-ee42cc701892a5d9ae49f4b565df8fe6.ctex",
+      "sha256": "498c2c2482d72b1009ba40534dde7f0b0e29379230270b908edbfe651241692c"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/qa-63x98.png-ee42cc701892a5d9ae49f4b565df8fe6.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/qa-63x98.png-ee42cc701892a5d9ae49f4b565df8fe6.md5",
+      "sha256": "eb031fb3cf1cab8e4e0c85db63a4e00ecece00caf55045b1fe30ac47aec90288"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/qa-82x126.png-60717e007c86da63d04a6dd4f7b50883.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/qa-82x126.png-60717e007c86da63d04a6dd4f7b50883.ctex",
+      "sha256": "18c6ff78743b9126f86849205e1d8e451ab9d4de11b07654f96d9c30a2c7f751"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/qa-82x126.png-60717e007c86da63d04a6dd4f7b50883.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/qa-82x126.png-60717e007c86da63d04a6dd4f7b50883.md5",
+      "sha256": "781b5ed4626bbd3757c1d018fb283bb4032e86308ec9b5af8a03aa769ab285ae"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/ref-1.png-e04b9645a6fcf7a76f6a603f058ad4d0.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/ref-1.png-e04b9645a6fcf7a76f6a603f058ad4d0.ctex",
+      "sha256": "0888d612010183826c53f42632c12e4a0e5d5376e064fd7244d2fcbbd587a803"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/ref-1.png-e04b9645a6fcf7a76f6a603f058ad4d0.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/ref-1.png-e04b9645a6fcf7a76f6a603f058ad4d0.md5",
+      "sha256": "6c72607a37c8686d8b4ba664de7317bd886499a7195c9669d32dd6a484cb64d7"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/ref-2.png-f8e3e4c31d18826fe3ee1679bd312189.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/ref-2.png-f8e3e4c31d18826fe3ee1679bd312189.ctex",
+      "sha256": "906fae309661c3cc513618ed1e04cdd62297c483e8eed8129efffb08d20dd95a"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/ref-2.png-f8e3e4c31d18826fe3ee1679bd312189.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/ref-2.png-f8e3e4c31d18826fe3ee1679bd312189.md5",
+      "sha256": "7fbcebd6c7f40c54af556b254dd13d93d9001a9d42d89e092caa822eb2ea09b6"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/ref-3.png-1195a30c968462f6d97913da93966f4d.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/ref-3.png-1195a30c968462f6d97913da93966f4d.ctex",
+      "sha256": "32cf988adf109ae344fa89c6ed72c12ee0eaf43ff709735335f633b48f4569df"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/ref-3.png-1195a30c968462f6d97913da93966f4d.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/ref-3.png-1195a30c968462f6d97913da93966f4d.md5",
+      "sha256": "b98edde87db0eb9a59ef743a3e1533f53ed7a0508c7c43bcafe6db6b0468256a"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/ref-4.png-a5900f6008690cc2debbb6066db275a1.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/ref-4.png-a5900f6008690cc2debbb6066db275a1.ctex",
+      "sha256": "8c557aa7a82053184f14c79ac7490e62cfd13b5c704f58ce55ac96d9e2dba67c"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/ref-4.png-a5900f6008690cc2debbb6066db275a1.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/ref-4.png-a5900f6008690cc2debbb6066db275a1.md5",
+      "sha256": "9ffaba9694e501b038c299237676c45c08ab1545b39ce71e56903d1cac7d4af0"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/ref-5.png-5f5b8be9d1e466e4878c65a387845eff.ctex",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/ref-5.png-5f5b8be9d1e466e4878c65a387845eff.ctex",
+      "sha256": "027e963cd873aaa7ad72951ac893ca812b95d8a0cca46f857c3cfaa769487454"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/.godot/imported/ref-5.png-5f5b8be9d1e466e4878c65a387845eff.md5",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/.godot/imported/ref-5.png-5f5b8be9d1e466e4878c65a387845eff.md5",
+      "sha256": "18fd0bb9f79e412c35324ae1e7349ca7dae0d6d36e99966ec6ee5a017bc9ffb2"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/01.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/01.png",
+      "sha256": "53cfc134a1ac1ca6535ad19eb4773a30c9bff05be2bab13d8d1d17af11082b92"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/01.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/01.png.import",
+      "sha256": "85ccf93593aef3140f71f5055c7a6189adf58ad71c6f37d7c163bbc76384b86a"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/02.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/02.png",
+      "sha256": "b377e724696688bd99b8ea61d199deda2fd252aa8b3875f6d28773ca2b326795"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/02.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/02.png.import",
+      "sha256": "c06deaaddcf5b5b436b725d49f7c0042a7417cf3547209992a74efd2e33d3816"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/03.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/03.png",
+      "sha256": "0936b18c28de7f515519938cf2461f03306d6ade82259415ffeeaec3834120b2"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/03.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/03.png.import",
+      "sha256": "7eba7d5fcbafcf902c6cf062d283debed2688780dd394f904e448b5b5b978aed"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/04.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/04.png",
+      "sha256": "a57db9862029b0e3d880e769e0a09b5adbf162d6851197f3ca29d9986d49c6c9"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/04.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/04.png.import",
+      "sha256": "6e6e27931d0129949b984cae9940e2d060f646495ae19de651da8e2c6a266177"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/05.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/05.png",
+      "sha256": "bdfd0fdfa0a6dd774e118a2faaf180965fbbcc3aa96f18f8ae6cb2d13c54798a"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/05.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/05.png.import",
+      "sha256": "c214027ac6083bf44b639a7539ebd21c79cc857cc696fa2d4a551159a0564557"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/06.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/06.png",
+      "sha256": "e9be0491c625e35075cc53430e8ce69386f4c2ed88ef2da716eb74e5311e515e"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/06.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/06.png.import",
+      "sha256": "2613f343212490dd4f2c1890161b3194ef97d8d69d8e347d1b64d751a0c9a5bd"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/07.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/07.png",
+      "sha256": "55517db69281e3fa980c2170e92979a029b48ef6510df8aaac23571edc61e869"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/07.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/07.png.import",
+      "sha256": "9ed1c0b1042dd745215c49d040c35160e94424e8b5f8ef3790864ac08dd4e9b9"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/08.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/08.png",
+      "sha256": "5d757d08b7141b235b27ae36b6b30c17a157257bb4d420c4b448659745dd2bef"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/08.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/08.png.import",
+      "sha256": "1b15610ab2a6ae321a55868c7d45037d1d43c6f795f7894f480588da3cc67cb8"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/09.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/09.png",
+      "sha256": "3b131a2933153397e7a6b73c16f2e6098483b28e458240dc1fa1801aa53ceef2"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/09.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/09.png.import",
+      "sha256": "ae319640d2873c2db024972b5835ab0a767943f8849a19cfaf92b8ca7faf92e6"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/10.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/10.png",
+      "sha256": "8cf50606030ba3db8dcb7fbe45e9789c0735f21c563d0ed43031499005af5b9c"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/10.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/10.png.import",
+      "sha256": "f866a631eb9b85e0b3c107c1faa79ea66154eb7d729aaa192fe6874f4803fa32"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/11.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/11.png",
+      "sha256": "b015007aa1417b256f5ba2f32e422e3d66262ad2105d2aeb34b309d4a569df1b"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/11.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/11.png.import",
+      "sha256": "9591421e921f1e72f00ad890f32d5478a09403ea4d3e588524c8a2a7bcb33cd7"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/12.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/12.png",
+      "sha256": "26bb19348a74c8508ccebe0717b19844bdff96504a39067cd5eec2504ee957ae"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/12.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/12.png.import",
+      "sha256": "4f2dd1dd56246c03d04293d7297ab0af8a8382fb5ed03d9e8f1f9017a55a3aa5"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/13.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/13.png",
+      "sha256": "4d4c606ef4b0cd2f63b77d4b8480cee7bc53c82dca5903bce6a5496ee6db35ce"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/13.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/13.png.import",
+      "sha256": "54cbe9e35b809773317d4a4ee4cfb3a0b4ad793df39ef726a72eb97a3d275b9d"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/14.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/14.png",
+      "sha256": "f3d510eec9bd84b6cdd64b9b3b2efa9e178f0e671a21d1b0c207977fb03f082f"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/14.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/14.png.import",
+      "sha256": "35c4d8ac352dca6ff7f00e8151f9137859f4424c41aa25f189dac1067ae7b2eb"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/15.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/15.png",
+      "sha256": "2f74948397f7fac675acd30681e705d5fce2eae1768aff04819f7a0a88433c50"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/15.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/15.png.import",
+      "sha256": "8360f775d186e6d5a32c5e31d789be8203cb2135332055d89aba86b245e07f58"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/16.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/16.png",
+      "sha256": "04645de09c8d22f4a6307e5c8af9e1a5b195ce7ede00d571a601acf633d2262b"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/16.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/16.png.import",
+      "sha256": "351fa54af89d55ff03b2ee7c9f05e9948c7aacd5f2343961870977312d433378"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/17.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/17.png",
+      "sha256": "36e1df59c403127ea28389ff2d60a4addca77afa0079a00c549931dd76536908"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/17.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/17.png.import",
+      "sha256": "0e5c038fb3c4e469985e30cd1eca0a5ae648dea8c6f5251eca985d74033bfb19"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/18.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/18.png",
+      "sha256": "8272503ceaae7dff6bd56f3dcededda21c2b92aabf5328675e953135f7c951ac"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/18.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/18.png.import",
+      "sha256": "6f4a52b339ae9f863eabae49ca2dfb0505fd6f5caec1720239544a47aaadb719"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/19.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/19.png",
+      "sha256": "83549aeab1908b3990dba281fb00bab66f7c569e56cf95f31056c523f4260989"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/19.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/19.png.import",
+      "sha256": "1d87acccc9bb46ec3afd21c4ee1b93102ca6ce30359d5cd3b8754cde4449fb0a"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/20.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/20.png",
+      "sha256": "242c70690e1f34aa7031da2f19edf6785c234f37026b60d2227209ee6ca56116"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/20.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/20.png.import",
+      "sha256": "12217d161fee5aef707889d34a5acd18b8ea2d7a4ec8993b989ef2a2f764f9c5"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/21.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/21.png",
+      "sha256": "1cbb88296b0d5ced047c441e999cf9a50572c6fdb78cfc69d7b552cf10030be4"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/21.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/21.png.import",
+      "sha256": "1b159b549d2daab73e0f2f63f2e7a61525e5bb62c735322cc9fbf66c3622dc97"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/22.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/22.png",
+      "sha256": "243d07204e47738900a35ee4fb74cde47a2299263b34d7211c234d42229847bd"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/22.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/22.png.import",
+      "sha256": "0a279be79068385d65bbb557f5d2314e14c31175efbc1dd9999429c75740887e"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/23.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/23.png",
+      "sha256": "e096e10903927fe9c0cd7faab0fc87d578f1c835dce8e2cc25f9592fa0c26264"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/23.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/23.png.import",
+      "sha256": "00409cff46e7b60d2c133a6344aabba351ca4b611859bfcc4d243d924aae91ae"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/24.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/24.png",
+      "sha256": "6fe5e2200e2c2e354754d38e4c5765619a537770f8d275b66a31879ea52e52d7"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/24.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/24.png.import",
+      "sha256": "94f570b47e61d2f2ca1deba3d2e82427da4a7958c13470ae51bd08a9fac78760"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/25.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/25.png",
+      "sha256": "3d23f0c8882c8760b43a7796da11c27fe0488ed1762078a67258bd5b6ea991ec"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/25.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/25.png.import",
+      "sha256": "6405a6ef75820b1ae1478cf800c44059b9fcb03050d695c82902861716f54b83"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/26.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/26.png",
+      "sha256": "daf80f87995f6ba6a754efbb09b0e851861a10ee5a7af14707cb191d17db186c"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/26.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/26.png.import",
+      "sha256": "cbca302dd60bbc573b14f115d698764938fa97c99a1742a6cd7abbe90a248cb9"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/27.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/27.png",
+      "sha256": "aa9ecc4dbdf2f9406ac298c77650982fb6b75c3f96e47e2f4ac05750281e53ec"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/27.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/27.png.import",
+      "sha256": "bf9be11b774bcf9d0cf3e5a143b2175d22c0aeae309d3611b9a8407e85c027d0"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/28.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/28.png",
+      "sha256": "2d0805cc81195699e300f17ed590ac6ef0e8e83e0114e7c324d33095521220db"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/28.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/28.png.import",
+      "sha256": "12f4d3988638878bf9bd9b239440fdf0edb5700737feb1cdd150a265c90cd2ef"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/29.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/29.png",
+      "sha256": "ddf7bf4c85adca64c5654c1504959343fe56b8e08cd40fcaf0c5f409fac9fdea"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/29.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/29.png.import",
+      "sha256": "414965f101923462f69222bb9a3a902912d48f62fa113b0a685b441fc701c420"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/30.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/30.png",
+      "sha256": "d87013582f2b30ebc2cbf8ea5dc036b041fa4397684616a82ee74dd3c1d283e4"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/30.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/30.png.import",
+      "sha256": "a3d3c5d1f018ec376508e164de1e9c8300f158939bb94b5e41cede970c523c2d"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/31.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/31.png",
+      "sha256": "88d6363fff27dedc8a91be0d4d25c073a4bfbea6b12b598c6cd14e3ba9d5a353"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/31.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/31.png.import",
+      "sha256": "fec3ad81af17b2c13c5b9dd725e114911dafe7aa3e7fcc0c6c98efd847f17fcc"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/32.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/32.png",
+      "sha256": "2f2822a6f892da9508cbb160d2e8418edc3ddc1d88bf601e7075f2d5f591c613"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/32.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/32.png.import",
+      "sha256": "5710e9f95a24f4aea6d6e0512d1c0509612c935303627f355ecaf7e30428b5bf"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/33.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/33.png",
+      "sha256": "4be07d89ac409d28f1d57118542e54d98232e27b70d452075d18e0462b9f6771"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/33.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/33.png.import",
+      "sha256": "4beef754bd1242a7c4d7bbb23e05b621ff2b6d3715e72bc77fa57d3368992705"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/34.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/34.png",
+      "sha256": "d4d0bb945e6dc9c98276279df967d3002ed56d850687629ca8937d05be207dc7"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/34.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/34.png.import",
+      "sha256": "128e1ce79069828c4f8c9fcdf791c353fe5095520243d086ad19ac8ce90474fa"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/35.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/35.png",
+      "sha256": "b5dd31e0de11163b6bdcbe6fce7f7fcc953660516d50c75be99db359998fa033"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/35.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/35.png.import",
+      "sha256": "1b1658bcc26e4c756fcd74905f7913ee83c4e400f2d2d66034081139416370de"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/36.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/36.png",
+      "sha256": "c20d9e0d6372bec4d8e47d3ef2b4ed0a9e1381731f1cfb01c0f0ef09fcdda68c"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/36.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/36.png.import",
+      "sha256": "f16bf94d62d28ded5e912e3fa2733f340b5baa6e9c0612a9e76196ff1a1b4078"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/37.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/37.png",
+      "sha256": "505a48ac828bd5782811be9a39c6bda68d1f58cc52219eaec4480fa5a61de638"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/37.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/37.png.import",
+      "sha256": "bc210c94836fbfd860cfee77b033c5f089a204e6b99f78d5d4abef313dd59fc9"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/38.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/38.png",
+      "sha256": "416a59bdc058f2f04e3db30ed0c1dbe5f9bf15da7772df30af06daa30f29f95b"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/38.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/38.png.import",
+      "sha256": "a64b5cedbd55943d3b52b09a5d2c34012a9bbe7ca37a638670b53fd9a37b9b33"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/39.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/39.png",
+      "sha256": "f46a215b0553688ca28bc3f14f534ad8c021978a2522200384bd9a0b286effeb"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/39.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/39.png.import",
+      "sha256": "6cc2260988c27bf275f1dbdde8c9785f8ce5822d84d3aad5cb1917b4c231cc6b"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/40.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/40.png",
+      "sha256": "7582cb490ede8c8e2079d9fce291bdf01c43778e2288b3b3eb3d29254f6971ca"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/40.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/40.png.import",
+      "sha256": "14478454bfd1e5710ee31718b417cf7eafe1adfc5313df783fe504a3dcbf4ab0"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/41.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/41.png",
+      "sha256": "b53db6bd1723dcc53540098d4cbf1258a60da8c6ba6d310d269f053bd9c7930f"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/41.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/41.png.import",
+      "sha256": "bbf25a7b94dcd08a870a45039fc4d05115b918f651429f5f7dedd3a10cdce99c"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/42.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/42.png",
+      "sha256": "34d995dd736e18e0cec7b404e8bd15ed8cecbd193a99f1df8568868a83c8118c"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/42.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/42.png.import",
+      "sha256": "3cc09cd7aa1da568289b64b561dc68646dfa18558e67a786c8c62b4c4b52e771"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/43.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/43.png",
+      "sha256": "ccaab47aecef5b20b042c9f22138a0be844575ead8bb51389cc662024bd105fb"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/43.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/43.png.import",
+      "sha256": "a9d77aed8d8f0415c2b4e4f57b04dff5407be921c289fab686af7c60991d45a4"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/44.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/44.png",
+      "sha256": "b29b7f2355a146fe56884497c0d557d486978edc604ea0445e7e75bf0afa2269"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/44.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/44.png.import",
+      "sha256": "76cc06bb00b938657f5de052d61a5d5a854192cbcc64b8f613ed32916bb4aa03"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/45.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/45.png",
+      "sha256": "04ac45e70601aa0626b9a3ac62d26e320b9f24a406375f4e0101cc148941dc20"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/45.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/45.png.import",
+      "sha256": "85b209cb573edfe4a433960cf847039cb1c9c8e1f3ff3f043ee3a5ea7696925b"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/46.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/46.png",
+      "sha256": "89ec4f639de8cde7513068bbb31e7b83b92fbeec3c00539dab2070cf1eb908c8"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/46.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/46.png.import",
+      "sha256": "636c67766b18491defa2a74ae00878469340321b002f975cc7e27360cd4d2577"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/47.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/47.png",
+      "sha256": "9e09c5b14011c1f70a33571698e8a7a0f67cdae68a084a3cb327e2cf46ccf6fb"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/47.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/47.png.import",
+      "sha256": "b167bbcc43bf88eb4c1ac219d8b60a344dc71ed293fd24a2e5d6e14d97079f58"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/48.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/48.png",
+      "sha256": "44292b2406760c2357024ae57b7aee34ca6fd8929ac13eec47f82ef559f242fb"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/48.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/48.png.import",
+      "sha256": "2dc87a66784f1711541e65eeff83dfa71ecf1f9e1e2cdca689c005101b8b0b40"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/49.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/49.png",
+      "sha256": "c31db11227c450bda12a77a6b805c57bc506ff03b7135420db41ae3e40f147a7"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/49.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/49.png.import",
+      "sha256": "5ebae2a9c9814ba2b89de4d280b9ff6dacf7f69c930e7ea36ed2e388be836e38"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/50.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/50.png",
+      "sha256": "ae075f8cab23ab833612257589c4d799f52fa8f3411cd91f2c54870b5464d5c8"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/50.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/50.png.import",
+      "sha256": "c35c0cdfde4d58fc8025fd56aeeed205258d49b54637371ff3575ea77b057109"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/51.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/51.png",
+      "sha256": "c353451c76d462c7ebdc3e69a1c74af0fa927a1a5268125d3ec9769746cf2b5e"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/51.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/51.png.import",
+      "sha256": "a1136c89dc72aec56c18d3f2b75e921424a5e9969ba85bebd8a7c8ab06454132"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/back.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/back.png",
+      "sha256": "98d68411138f2cf97a228b5106bf99dd2a1707f4f8afdfa4c0d60571b1d2b672"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/cards/skins/night/back.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/assets/cards/skins/night/back.png.import",
+      "sha256": "412ff6df3a7be7fbc18ab23b41e3ce3affcc1526df669b1731503dedba9e2799"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/card-skin-concepts-2026-10-09/03-night/01.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/docs/design/card-skin-concepts-2026-10-09/03-night/01.png",
+      "sha256": "e4e19f441a1e60e1ed4b000973f4ffac71ecb9a3346d6b22b7b63a40fb61bbb4"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/card-skin-concepts-2026-10-09/03-night/01.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/docs/design/card-skin-concepts-2026-10-09/03-night/01.png.import",
+      "sha256": "daa9f34de8357aa72c0d581c8cf82465669df81b623489a181eaf12723ec31e5"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/card-skin-concepts-2026-10-09/03-night/06.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/docs/design/card-skin-concepts-2026-10-09/03-night/06.png",
+      "sha256": "a147195e306a5354b7ce0743f685c64bfd1d32225ea28ebdf4a11f6d76c2b0ac"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/card-skin-concepts-2026-10-09/03-night/06.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/docs/design/card-skin-concepts-2026-10-09/03-night/06.png.import",
+      "sha256": "4b8571bb2a6999a7dff1be333c1dda998988f602ea4b1e2cf44104aeea7878a1"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/card-skin-concepts-2026-10-09/03-night/17.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/docs/design/card-skin-concepts-2026-10-09/03-night/17.png",
+      "sha256": "399a66b099832450d18e6c0202d7cb8a16844d59343b3c311c7fe0a9c52f60dc"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/card-skin-concepts-2026-10-09/03-night/17.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/docs/design/card-skin-concepts-2026-10-09/03-night/17.png.import",
+      "sha256": "7c74cf940da1ac56343079e555fc72d000be9f1904d8257f2bc88753d8d569a0"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/card-skin-concepts-2026-10-09/03-night/22.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/docs/design/card-skin-concepts-2026-10-09/03-night/22.png",
+      "sha256": "961c54c3b65abe7262a0cb2c00966d883cb92ae94ba776e8bac7601b804f612b"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/card-skin-concepts-2026-10-09/03-night/22.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/docs/design/card-skin-concepts-2026-10-09/03-night/22.png.import",
+      "sha256": "808ec8bd50851be664194ac9010536d3898cc0b54d9765cd9b03a781225a5077"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/card-skin-concepts-2026-10-09/03-night/29.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/docs/design/card-skin-concepts-2026-10-09/03-night/29.png",
+      "sha256": "f0fc3b7422ebc73a0607b0c18fb57097c8e39934d158d2d54477eaf1e83f0811"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/card-skin-concepts-2026-10-09/03-night/29.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/docs/design/card-skin-concepts-2026-10-09/03-night/29.png.import",
+      "sha256": "007d3a871a02187d1d897c4304d256eba39b08af7d481aa297f66c10214dd623"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/card-skin-concepts-2026-10-09/03-night/37.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/docs/design/card-skin-concepts-2026-10-09/03-night/37.png",
+      "sha256": "92933dca8588be7981809dae354dd9e209c3e9dec8321d1814736944e52e4a5b"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/card-skin-concepts-2026-10-09/03-night/37.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/docs/design/card-skin-concepts-2026-10-09/03-night/37.png.import",
+      "sha256": "a74c161bba8dcba3e64ae3f1b54136918284f43f2a50174bbabbaec114e7e65c"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/card-skin-concepts-2026-10-09/03-night/43.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/docs/design/card-skin-concepts-2026-10-09/03-night/43.png",
+      "sha256": "89a23830d6f4bc65b98da2cc328005158035e9a27bd3b9cf8123c92bf222a177"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/card-skin-concepts-2026-10-09/03-night/43.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/docs/design/card-skin-concepts-2026-10-09/03-night/43.png.import",
+      "sha256": "d4c2b26afffaa9da0a87d368e1a9c5a4db044e01d5e0c4b196e7b8f42d0a2e0c"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/card-skin-concepts-2026-10-09/03-night/45.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/docs/design/card-skin-concepts-2026-10-09/03-night/45.png",
+      "sha256": "614c766592dc0584e9d0a5d514389b03dcc0ac90eef08a9d2f7482a4dac6282b"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/card-skin-concepts-2026-10-09/03-night/45.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/docs/design/card-skin-concepts-2026-10-09/03-night/45.png.import",
+      "sha256": "37da9ab5b954e01859d54be13143f572255e8c6ca8c0e4b14f05f6cc49a401eb"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/card-skin-concepts-2026-10-09/03-night-generated.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/docs/design/card-skin-concepts-2026-10-09/03-night-generated.png",
+      "sha256": "e24d145498bbbb5efa912a5c2dd4ec713cbd56c94ef4ff44d9f58b2a1e9d679b"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/card-skin-concepts-2026-10-09/03-night-generated.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/docs/design/card-skin-concepts-2026-10-09/03-night-generated.png.import",
+      "sha256": "e9145262b056e2cc5f2c18c0be343250ff3b58b6ffa44e3a44772a4fd714f3db"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/card-skin-concepts-2026-10-09/03-night.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/docs/design/card-skin-concepts-2026-10-09/03-night.png",
+      "sha256": "32237c8f460eb738525d16c40a87ad2d1acc9948fb6669d194232bc51ab02aa6"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/card-skin-concepts-2026-10-09/03-night.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/docs/design/card-skin-concepts-2026-10-09/03-night.png.import",
+      "sha256": "3a31b327be68b3fd7f9ddee75c312817f87131371635e6a40df4c74654fd363b"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/full-skins/night/QA.md",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/docs/design/full-skins/night/QA.md",
+      "sha256": "ba5abb25d1fa3b2b16503d5db722f0959fd298ec544b2a04cbdea13b97afefc1"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/full-skins/night/gen-1-before-repair.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/docs/design/full-skins/night/gen-1-before-repair.png",
+      "sha256": "d88065094cd7650384d08cdd4ad468c874023e9fad03614f35a4327b6a32ab3c"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/full-skins/night/gen-1-before-repair.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/docs/design/full-skins/night/gen-1-before-repair.png.import",
+      "sha256": "e9c125dd7eb7da1fc84a6b45cc6793c66ef49913e8df0ae344e2dad3a33cbce3"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/full-skins/night/gen-1.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/docs/design/full-skins/night/gen-1.png",
+      "sha256": "507bf4afaf2929bcd334b5c2339dc8fbcbd8905b0a7a6410e29b331bff85f4c3"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/full-skins/night/gen-1.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/docs/design/full-skins/night/gen-1.png.import",
+      "sha256": "cf2d6d6c02766ee88c502d6f38bda9b73e3ec9db1c731fd1232c5bae7179c635"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/full-skins/night/gen-2-before-repair.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/docs/design/full-skins/night/gen-2-before-repair.png",
+      "sha256": "53cc773054c55759ba3d401992ac323bcf898ea25d26f39fd8ea60f4d477d8c4"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/full-skins/night/gen-2-before-repair.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/docs/design/full-skins/night/gen-2-before-repair.png.import",
+      "sha256": "8a9574f74735ee8579704e55fea2eaff2b153e7b1cb6b99a751cfc4633bea918"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/full-skins/night/gen-2.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/docs/design/full-skins/night/gen-2.png",
+      "sha256": "3a32f9eab62f86d7d259ee12a6cce4eb399beb2f0cc9e5100b668327a24613f9"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/full-skins/night/gen-2.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/docs/design/full-skins/night/gen-2.png.import",
+      "sha256": "ca5848c05b0491195ff60cb0c01e688588aceab4e5e073f08c3e79926695b753"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/full-skins/night/gen-3.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/docs/design/full-skins/night/gen-3.png",
+      "sha256": "1d024d0288549842daff2dccd1849459b6b8c4fec7370453a1262a27ad4c72ad"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/full-skins/night/gen-3.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/docs/design/full-skins/night/gen-3.png.import",
+      "sha256": "f5bdd22e209b07e021b68bdfe7c95ecd0de2746df2a0126d27cb074e14085177"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/full-skins/night/gen-4.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/docs/design/full-skins/night/gen-4.png",
+      "sha256": "915326031f84bbbc2ef48a654952a51a4b774ba3bee27dffc48621ccfc945520"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/full-skins/night/gen-4.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/docs/design/full-skins/night/gen-4.png.import",
+      "sha256": "ffdcdbff80727c1482d63a810fa0496c64177de4f4ee19ffae09db147247427d"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/full-skins/night/gen-5.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/docs/design/full-skins/night/gen-5.png",
+      "sha256": "ff0e0d91171744840b94041c3f69aa79ef992179b7292275805adb970730e24b"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/full-skins/night/gen-5.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/docs/design/full-skins/night/gen-5.png.import",
+      "sha256": "074c2fdef699d6630da5f7e7df5653d87df44204f4a1f88f8dd1fa850462d986"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/full-skins/night/mapping.json",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/docs/design/full-skins/night/mapping.json",
+      "sha256": "6826719afea87ad39e9a477a9673ba7a75bba483c88a50c93776b8128961f244"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/full-skins/night/process.py",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/docs/design/full-skins/night/process.py",
+      "sha256": "b9c21119418f4bf2e571cec99cc5c13dddefe53c8ccabffa5da2137d49af1cc2"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/full-skins/night/prompts.json",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/docs/design/full-skins/night/prompts.json",
+      "sha256": "e9527fb52c1eb8c107ca805ebe7ea5bbcae8a4cc7568dddfcd12ebcc7d522fde"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/full-skins/night/qa-102x158.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/docs/design/full-skins/night/qa-102x158.png",
+      "sha256": "6059017918ff367542aae734cc31e072772ac2c2a9150e16f932b85a6c2089fe"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/full-skins/night/qa-102x158.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/docs/design/full-skins/night/qa-102x158.png.import",
+      "sha256": "a8734447b8637950a221dd9fba859922837732c43f65e974a58106b03e20cfbd"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/full-skins/night/qa-63x98.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/docs/design/full-skins/night/qa-63x98.png",
+      "sha256": "7ef7672add3b995a434610266d401a815e39256ad7d52ba6a790d52317ea25cd"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/full-skins/night/qa-63x98.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/docs/design/full-skins/night/qa-63x98.png.import",
+      "sha256": "8045641065a170bd9640c1eea804c8216c82fcb9017dbc8c0bc3b3e5591e0040"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/full-skins/night/qa-82x126.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/docs/design/full-skins/night/qa-82x126.png",
+      "sha256": "b81e74e962fbe89a897654a8500eb71a49f6e3ab100313bc9955c62bcf6dde9d"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/full-skins/night/qa-82x126.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/docs/design/full-skins/night/qa-82x126.png.import",
+      "sha256": "6fd24898a8e3f1accdd19dbdb7a93cc5cd27c9e49b21f3a7c5d404166f70ae1e"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/full-skins/night/ref-1.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/docs/design/full-skins/night/ref-1.png",
+      "sha256": "ab7e11d85da2d7fc9de2a6072ba705c41a5cfe64f3fdfe7f61693ac9c52acff2"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/full-skins/night/ref-1.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/docs/design/full-skins/night/ref-1.png.import",
+      "sha256": "b297662472fde45d08a744cf168192ab918ff6f80343d3164bceec8078212c4e"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/full-skins/night/ref-2.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/docs/design/full-skins/night/ref-2.png",
+      "sha256": "6e1b3ba52f310a7df6ecd99e03e2366956897482d1fe8d3687509ab004363214"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/full-skins/night/ref-2.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/docs/design/full-skins/night/ref-2.png.import",
+      "sha256": "f8c84642646c1974aedd91bdbd0e649033fd421e0245e2bd1efee08c79aa14f9"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/full-skins/night/ref-3.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/docs/design/full-skins/night/ref-3.png",
+      "sha256": "8772645b79a9b75d113c81e6fe87c745cf90de8e3d33c27b1fb9c5081d889a89"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/full-skins/night/ref-3.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/docs/design/full-skins/night/ref-3.png.import",
+      "sha256": "acb11599b5e18d78cedf9442939aba2e538dd77303333231da2b1d471f7ab193"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/full-skins/night/ref-4.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/docs/design/full-skins/night/ref-4.png",
+      "sha256": "24c7ae0c702eda71a79ca2aa5e99cfd6be019bfcdad86538b1b467a6035a74a2"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/full-skins/night/ref-4.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/docs/design/full-skins/night/ref-4.png.import",
+      "sha256": "f8886a2d1c143fa30abad43744fac08727c9b11d6c73369113873d48ee08f6ad"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/full-skins/night/ref-5.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/docs/design/full-skins/night/ref-5.png",
+      "sha256": "3316ab65a3a2f7adb928ea2170209a7629a9bfafd2be5215e4a326b06e1f6e94"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/full-skins/night/ref-5.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/docs/design/full-skins/night/ref-5.png.import",
+      "sha256": "186b843a9de7ec618494ce003d3860b2a5f005c7eadd2c5623398e2591abbf69"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/full-skins/qa/game-night.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/docs/design/full-skins/qa/game-night.png",
+      "sha256": "ef426856575da152bc7d11490459151491c53f3570c4fb1d5f548a8ca6b18515"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/full-skins/qa/game-night.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/docs/design/full-skins/qa/game-night.png.import",
+      "sha256": "15f6544513675095020f5b04a3cd7698bb03103007666749a1925c06a437203c"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/full-skins/qa/options-five-skins.png",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/docs/design/full-skins/qa/options-five-skins.png",
+      "sha256": "1cbcaecd40af1c4aad8526f217b68e8028e6700231dd9bbd630f0b3dabb0d83b"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/full-skins/qa/options-five-skins.png.import",
+      "trash_path": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/removed/docs/design/full-skins/qa/options-five-skins.png.import",
+      "sha256": "107f4f4a5edb912449caf016a02b3cddbde92fa643d7c9f5beac93c11116d5ae"
+    }
+  ],
+  "shared_backups": [
+    {
+      "original": "/Users/gyuha/workspace/matgo/assets/SOURCES.md",
+      "backup": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/shared-before-update/assets/SOURCES.md",
+      "sha256": "44d75acd27c492c71b1311fc9c29c473cafaeec41823eca01ce982f9baf8ef27"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/card-skin-concepts-2026-10-09/README.md",
+      "backup": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/shared-before-update/docs/design/card-skin-concepts-2026-10-09/README.md",
+      "sha256": "c89860f5244980a0e0eaf7821cce66f3245f67c692cc55e6379eec13c9ce7544"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/card-skin-concepts-2026-10-09/comparison-three-preserved.png",
+      "backup": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/shared-before-update/docs/design/card-skin-concepts-2026-10-09/comparison-three-preserved.png",
+      "sha256": "e7f8f8fcc345a296cbc663cb991174721324ba1e14a1a7ec0b0ce6d5f5a4dbca"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/card-skin-concepts-2026-10-09/comparison.png",
+      "backup": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/shared-before-update/docs/design/card-skin-concepts-2026-10-09/comparison.png",
+      "sha256": "873fe286ad2c26d90f0d1646dd4ce90f15c09cdc62d36b62ee6d17c6bca2270b"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/card-skin-concepts-2026-10-09/existing-themes-sha256.json",
+      "backup": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/shared-before-update/docs/design/card-skin-concepts-2026-10-09/existing-themes-sha256.json",
+      "sha256": "8ce16ff0ad49d56975cce194ad33f91f125a79858d9de9ab6152dd553fa63014"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/card-skin-concepts-2026-10-09/mapping.json",
+      "backup": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/shared-before-update/docs/design/card-skin-concepts-2026-10-09/mapping.json",
+      "sha256": "60aaf9395fdf2327ada9810a1dddd6e9fdee839f96cd76e76a0e3d81d26cbb07"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/card-skin-concepts-2026-10-09/prompts.json",
+      "backup": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/shared-before-update/docs/design/card-skin-concepts-2026-10-09/prompts.json",
+      "sha256": "8d6f95990f14a7ce2d6a473a8c97b67421480a49f9f5aa3be8b050b5b08505e8"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/card-skin-concepts-2026-10-09/readability-capture.png",
+      "backup": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/shared-before-update/docs/design/card-skin-concepts-2026-10-09/readability-capture.png",
+      "sha256": "df9912960e3aa74acb1ff80000f0649258a1a00902ca3ba96d357814fb2bcb73"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/card-skin-concepts-2026-10-09/readability-floor.png",
+      "backup": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/shared-before-update/docs/design/card-skin-concepts-2026-10-09/readability-floor.png",
+      "sha256": "14db6d43866011a9309c2c5f93485602a8715afc917cdbe4823f37e7251029ab"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/card-skin-concepts-2026-10-09/readability-hand.png",
+      "backup": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/shared-before-update/docs/design/card-skin-concepts-2026-10-09/readability-hand.png",
+      "sha256": "f8216e72d236bcead208ad114c7f3dbad72776a5f3f24e08a695149a9690c0d8"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/card-skin-concepts-2026-10-09/render-four.py",
+      "backup": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/shared-before-update/docs/design/card-skin-concepts-2026-10-09/render-four.py",
+      "sha256": "789b45ce960022e6103ea549e868bc3ff3b3b24e86538839f65887ecf5184e8b"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/card-skin-concepts-2026-10-09/render.py",
+      "backup": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/shared-before-update/docs/design/card-skin-concepts-2026-10-09/render.py",
+      "sha256": "eccc347ce5bdf30d88ec4ac85e19f58091eed1ff663aa1717d7c632e1b8f975e"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/full-skins/IMPLEMENTATION.md",
+      "backup": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/shared-before-update/docs/design/full-skins/IMPLEMENTATION.md",
+      "sha256": "6c17226027e7bb1ab3551a1f272ae161402aa07e1a23d06aa003d1b929be6b34"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/full-skins/qa/README.md",
+      "backup": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/shared-before-update/docs/design/full-skins/qa/README.md",
+      "sha256": "db911ceb13a7ea48315e18ae7abc208690540ccb91a8ce45003e0cf047beb7e2"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/full-skins/qa/asset-verification.json",
+      "backup": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/shared-before-update/docs/design/full-skins/qa/asset-verification.json",
+      "sha256": "6c8223b4942f43c85b1a0933a1dddbd2580f7d3644b00468a32f67a45895cca3"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/full-skins/qa/game-flower_friends.png",
+      "backup": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/shared-before-update/docs/design/full-skins/qa/game-flower_friends.png",
+      "sha256": "4c8c17b0539ee05e7497df02792037b34673d6a548c6d6d14dfa9956718d1053"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/full-skins/qa/game-flower_play.png",
+      "backup": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/shared-before-update/docs/design/full-skins/qa/game-flower_play.png",
+      "sha256": "e44072d71720dd67cc3a1039f7f0fad9b19e439e6ca92bd09be8c2abadb1bc64"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/full-skins/qa/game-hanji.png",
+      "backup": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/shared-before-update/docs/design/full-skins/qa/game-hanji.png",
+      "sha256": "11ca1a22dd00ce376d06c7ea2fd50d75ed859240d20b1a0b6a9ae581695e0d08"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/full-skins/qa/game-narrow.png",
+      "backup": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/shared-before-update/docs/design/full-skins/qa/game-narrow.png",
+      "sha256": "d6c6a6c2db0b2c5b27c3f222ea16dbe4bec30b19313298f07937e4b10260d278"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/full-skins/qa/game-options.png",
+      "backup": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/shared-before-update/docs/design/full-skins/qa/game-options.png",
+      "sha256": "9d8b74164893e8d5c4ad3795f47708546b1c185f4f8904fe4620dc57160d599c"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/full-skins/qa/game-original.png",
+      "backup": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/shared-before-update/docs/design/full-skins/qa/game-original.png",
+      "sha256": "50eda6e7cc5590bff35f9d2052618e772e0b5f15140e6332b611da90d5e95f98"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/full-skins/qa/library-screenshots.json",
+      "backup": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/shared-before-update/docs/design/full-skins/qa/library-screenshots.json",
+      "sha256": "1fb664397abd38621dedc0a92589d3a8c36a9e400bb29ca7b0bb12edddd11d47"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/full-skins/qa/matgo-skin-qa-final.log",
+      "backup": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/shared-before-update/docs/design/full-skins/qa/matgo-skin-qa-final.log",
+      "sha256": "44e334e664dfb24963ca319a77a099efce4d381a02f221ef51405e8f2c08aeb2"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/full-skins/qa/matgo-skin-targeted-final.log",
+      "backup": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/shared-before-update/docs/design/full-skins/qa/matgo-skin-targeted-final.log",
+      "sha256": "8abb7df68fa3c968a610860840d31d69a588a2937aa8a5b9072c81d88a712f48"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/full-skins/qa/matgo-skins-baseline-lint.log",
+      "backup": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/shared-before-update/docs/design/full-skins/qa/matgo-skins-baseline-lint.log",
+      "sha256": "5a62e83ebd238d6755563ee9698d03c5996e4a1d19ab0fd2e7b3a8859e6a9d82"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/full-skins/qa/matgo-skins-baseline-render.log",
+      "backup": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/shared-before-update/docs/design/full-skins/qa/matgo-skins-baseline-render.log",
+      "sha256": "28932aa983d4f4bcb0057e8af6a0295f143a4c9c3b566aaf15dea4a94b0f374f"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/full-skins/qa/matgo-skins-check-all.log",
+      "backup": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/shared-before-update/docs/design/full-skins/qa/matgo-skins-check-all.log",
+      "sha256": "04a222abb0eec634b6c60a88dd66aaba256393ad63b0adb94258663da2cdf197"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/full-skins/qa/matgo-skins-export.log",
+      "backup": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/shared-before-update/docs/design/full-skins/qa/matgo-skins-export.log",
+      "sha256": "6a57eb4a310787923175bbf89d73fe3a7790424573b53c5667afb8d28778e2dd"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/full-skins/qa/matgo-skins-pack-check.log",
+      "backup": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/shared-before-update/docs/design/full-skins/qa/matgo-skins-pack-check.log",
+      "sha256": "e7f91394b5208b323dd5c2e4adf9a85d9a6c70a30017fd8d15fcb3fdffd7ee5a"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/full-skins/qa/options-narrow.png",
+      "backup": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/shared-before-update/docs/design/full-skins/qa/options-narrow.png",
+      "sha256": "8c29ca55f6a4a6b0de04b10a45de7344ac5db2d209c9758280f99147e1212441"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/full-skins/qa/restart-read.log",
+      "backup": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/shared-before-update/docs/design/full-skins/qa/restart-read.log",
+      "sha256": "d0dae8c9ec9722546f943558d417ac5acb8ff10a5360dfa962f14c839ddbb50c"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/full-skins/qa/restart-write.log",
+      "backup": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/shared-before-update/docs/design/full-skins/qa/restart-write.log",
+      "sha256": "330d17f3d356ccb9e88be33911ae39960662ce23b898de67bc311db29870ea8e"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/docs/design/full-skins/qa/results.json",
+      "backup": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/shared-before-update/docs/design/full-skins/qa/results.json",
+      "sha256": "18ce62692a47a0870c44a7d10145a7bb034f8a8d8f598830ee6bf0ba98805fd3"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/services/card_skin_service.gd",
+      "backup": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/shared-before-update/services/card_skin_service.gd",
+      "sha256": "4f3578a7de6749047e8793b754c1773521f7bc842bfb7a9844463c1974bcb4b1"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/tests/test_card_skins.gd",
+      "backup": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/shared-before-update/tests/test_card_skins.gd",
+      "sha256": "1081839c6c2b3a7919bf54deeb8d2525c068f6355d043af0f9e31c04569e8542"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/tools/qa/card_skin_visual_qa.gd",
+      "backup": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/shared-before-update/tools/qa/card_skin_visual_qa.gd",
+      "sha256": "997402aea6fed4fbefa31a70561694daf33b1de091ab8d64c7b2d4463ca1521f"
+    },
+    {
+      "original": "/Users/gyuha/workspace/matgo/tools/verify_card_skin_assets.py",
+      "backup": "/Users/gyuha/.Trash/Matgo-night-removed-20261009T160618Z-5ecf1f75/shared-before-update/tools/verify_card_skin_assets.py",
+      "sha256": "39c340b924d36d50cc5139110cbaaf50d55cabe53f8c8ff27dfd3277d5ba3b08"
+    }
+  ],
+  "kept_asset_hashes": {
+    "assets/cards/skins/flower_play/48.png": "342c65efd22d222dd7cc69c5112ddbc70c76d052c89f6ed2b7295fbf57fa7bb6",
+    "assets/cards/skins/flower_play/49.png": "9045f2dc5197d642272bce863f9fc8c7530de6d558b5cc9b37bb576f52b921c4",
+    "assets/cards/skins/flower_play/14.png": "396798fc670044d91b21417ec29f292fceee44d7591ea3c346d09f088c53a48b",
+    "assets/cards/skins/flower_play/28.png": "ab2e5530b0bfad11ff69223b33a65e52378b5f112590e4b9bd3f0608df67d65f",
+    "assets/cards/skins/flower_play/29.png": "17288425fbca5d9efaf47ffa776e97ecf64c63d07de4ae60f47a8b0f83c52ce3",
+    "assets/cards/skins/flower_play/01.png": "9371b47943f3ad506540b59e199a3ec13c031bb3c06b43efe1abc7e56ae6fc30",
+    "assets/cards/skins/flower_play/15.png": "4e9a62bddf3ee6c6467d2eaa071fc67dbf3638991c7eeded7bba1a89925d530b",
+    "assets/cards/skins/flower_play/03.png": "d4d23bab11af1de2738ab5f956200207ab782ec57503d68b2173ed02db447bf4",
+    "assets/cards/skins/flower_play/17.png": "b46d78f0c3a8bb3c15ef6235f610fb46ffe341a998c4f62673de36da2b742582",
+    "assets/cards/skins/flower_play/16.png": "eb46c1f8664044370650dfbe50882885fa3c9908c7eadedca118e031ff77cd19",
+    "assets/cards/skins/flower_play/02.png": "113bcbad33320f14c79f9649c1b13d2e674c07771ef62acf75dac8a10fd5aaee",
+    "assets/cards/skins/flower_play/06.png": "98454cd970318d9fbc31934f2b18cb28980eb9cdff7c2666093accb9504cec31",
+    "assets/cards/skins/flower_play/12.png": "7000971c8c90a3a07fc36bc3e6978826b9d93cfd6ed7597c38695a887b79e9a2",
+    "assets/cards/skins/flower_play/13.png": "1159846c2fc63dc4cef338a9292938e5d407b82a8fc3fc0a68d02c04868483fa",
+    "assets/cards/skins/flower_play/07.png": "d6eecf90217fbd3cdb2f6c3936346801b23d13dde1b0282f429fd5775fb21c6c",
+    "assets/cards/skins/flower_play/39.png": "191629b11423f3516ccd580ed9232c030249a68bd2c150e952409bb4a152ba7d",
+    "assets/cards/skins/flower_play/11.png": "a674f428c460e9fcb83c5441a9ed833fea329fb28a871ca2a8076f67d5d43d0e",
+    "assets/cards/skins/flower_play/05.png": "0546f0623f56109699d610d692239cc0bbaff00a8d93293953dce2bff085544a",
+    "assets/cards/skins/flower_play/04.png": "d6814e88c3ef1f9103fd2f283d6cacedb082cc26ae047341aa765b34d96d538a",
+    "assets/cards/skins/flower_play/10.png": "b4fd96d5a134a697b6d46acffd9b37df094f520396669bfe980db85d8f653dc0",
+    "assets/cards/skins/flower_play/38.png": "22a85ab2b5d0dc0a11286c8d870987b9bef9acd0cce420719aa400b5ba9073df",
+    "assets/cards/skins/flower_play/35.png": "7aa23eb7e06273ce1408e507a02f644b36e660d455a6d01ab3cddffb0e41ec73",
+    "assets/cards/skins/flower_play/21.png": "689d113e13a4063d53d0c30bc7639c6408d2997d2e6fb2310ea7773cecb16c31",
+    "assets/cards/skins/flower_play/09.png": "5827b284240de984c9872393387b25a6c49692ddb6fd2f593bcf007cd36efdee",
+    "assets/cards/skins/flower_play/08.png": "3cf19b2f568ff13a44b80b44e034c41f877211008dfb39f88afb15e19a8e03a3",
+    "assets/cards/skins/flower_play/20.png": "eabeb4c3c67f20ffe39859ead872d5263d4b68c7e6036076004b8fbfa49643e5",
+    "assets/cards/skins/flower_play/34.png": "b6acf67d65ae4c78087e19efbb1358c8208c069d215c3962c316fe2146717a32",
+    "assets/cards/skins/flower_play/22.png": "3a39d0417bd3cf05f50a241b718bcd5b63a2e76eac8c0c43ee06357c0224b993",
+    "assets/cards/skins/flower_play/36.png": "73ad25846a6db954500744f8a2dcd898c3aaa03a13ee9907723552339c7b3496",
+    "assets/cards/skins/flower_play/37.png": "da5e9c4f14a2218beb013d4ffa5b68cb1425a5d977529d717c7da4d25966a812",
+    "assets/cards/skins/flower_play/23.png": "f20a676ed5a074a2acf2029abd9a2a504bd891cf45543b844ed663e742cdb670",
+    "assets/cards/skins/flower_play/27.png": "82f18ce13b94cf8a56cce8215ce72c33a91d394a42e886d5f9e5aa1945a5d2ac",
+    "assets/cards/skins/flower_play/33.png": "09c8127887ca028010d41ad92486a9912d4ca4d05de94b321767e3a6efcaeefa",
+    "assets/cards/skins/flower_play/32.png": "0a63667cc5844ab703c3ae051bb81e27b14837e5ab4e0cb29bbeacec9298d313",
+    "assets/cards/skins/flower_play/26.png": "538ef3e9cc6caac8688efd30d9f58a28fa36213c6a37aba9e83aaa8989ff1f24",
+    "assets/cards/skins/flower_play/18.png": "0e8b7ecef616b09282ff243baeae9265afcb4b1737056b35aebb0ce24fbf5bbf",
+    "assets/cards/skins/flower_play/30.png": "a13647bca6c303c0ff1e6045fddbb16383f9e365bb317686d00ca74b7ab101c3",
+    "assets/cards/skins/flower_play/24.png": "f7606cb9b512679cee83a729eaf6eda4aeddfb9423e0e23c0ce1bc0f54245a94",
+    "assets/cards/skins/flower_play/25.png": "5efb69a6f009702ba244200f6a589704c42debf02fe7b7b2fba24d097ff7324e",
+    "assets/cards/skins/flower_play/31.png": "7e53b13c4e44507b0c27a546b6774e8a5e6dc9a92ceba8399c0e18d1bd753e7f",
+    "assets/cards/skins/flower_play/19.png": "bdb10f886d48573249f8fe566ae98b62f77ffc80c7884f14ec361441990f5667",
+    "assets/cards/skins/flower_play/42.png": "3f41fed7b945a2d2ad8893606de3b6fc276fbc497b8cf6296f5a3013ccac32e1",
+    "assets/cards/skins/flower_play/43.png": "34c8792b5b47ffeba9f44adf56189756607f790a93f9e313919d1af1f2e59bc9",
+    "assets/cards/skins/flower_play/41.png": "691affda0772a312d96bf2d75fc6d17d28e55fa2517bbe94428fd7bbeb61fd63",
+    "assets/cards/skins/flower_play/40.png": "f40baeaab14d5e091ed1cfc21264e3f4abb2676556b2386168545441255bfea3",
+    "assets/cards/skins/flower_play/44.png": "93c6c435b52a74b479784d5d72bc481dd063a627a89516f4c342c27ac1c7d06f",
+    "assets/cards/skins/flower_play/50.png": "b376caa0b7f85647cfa73d2f522c313db3d5f7d24d2344d2d31e6f9f20904889",
+    "assets/cards/skins/flower_play/51.png": "f0817814de35aabbecb17f2feda6c007d35055bd8dd7ccd03321027c2444903d",
+    "assets/cards/skins/flower_play/45.png": "94baca9351312f9729e404e06f143cdce9aafb6eb65be67db47eb17cbbf67459",
+    "assets/cards/skins/flower_play/back.png": "2417c542a1f63005468d019a340d23400b162196090a939bfeff4ff234172500",
+    "assets/cards/skins/flower_play/47.png": "737dfc5a0919d35f51997173e48f46ad10a1c9b2040b669e534d8f0eba126b15",
+    "assets/cards/skins/flower_play/46.png": "7ba323d23412afd640472548043c09bfe25cb60ba24d0d4568fa06ad405e9997",
+    "assets/cards/skins/hanji/48.png": "b140f10f5b076a8c2ffda9ff5d8f4e0858581aa3f58e4f6f236b5a39913ced9c",
+    "assets/cards/skins/hanji/49.png": "cb27260c854ef430be435abd53b7905cff886ed82990a6a1416f8be8d21084c1",
+    "assets/cards/skins/hanji/14.png": "7328a4648ea6addfda43e42074779eea8debf8b06cd93c8bea938bf2d2035fd1",
+    "assets/cards/skins/hanji/28.png": "1c6206f324623d9bd16b614f9d553e9a166edaec05805060458ed44cfbb191ea",
+    "assets/cards/skins/hanji/29.png": "68d986896d82534eaf0ed2442cd23fc669c49b7036829df20acb46cbaa99e8fc",
+    "assets/cards/skins/hanji/01.png": "9789064f4b60a09a49d51392ff73cfdf1e32abb6813741572f0422ebf6824737",
+    "assets/cards/skins/hanji/15.png": "ffb9eb5194e3f9481bb81b90a0353410348f6920abf7d48ca896aa134fb1c0fc",
+    "assets/cards/skins/hanji/03.png": "a1509fcb620a04f8856329e20a59cdfd610aab02efbb1a18e2dea69f837056fc",
+    "assets/cards/skins/hanji/17.png": "6d298337acb7a8c9044aeca4bf1ab4d1971b6dfeff0361d1f7dcde566467d01c",
+    "assets/cards/skins/hanji/16.png": "11d9e01306259c4a7596608f76b41306c9909e355894d3bfe9af82b96784378c",
+    "assets/cards/skins/hanji/02.png": "76a03cc9bd4bf4d82d9fb48b8ee103211933d096b35227bfe49354df9aaa0713",
+    "assets/cards/skins/hanji/06.png": "eb92bc1f1ee177aa6d5b844fb821a74a8c04d3576f6324e451b1eead971f4cb3",
+    "assets/cards/skins/hanji/12.png": "2cb76a41976a08e7c7010c9687c6bcf6ade4ee465d9a60edff79f7d356f66b52",
+    "assets/cards/skins/hanji/13.png": "8ac59a04a97c5872579a0e35d87cb4b8c70b0c36c6ac97ef644c945c37578449",
+    "assets/cards/skins/hanji/07.png": "993b5057b42008ce4477a7facda0f92198ea1ea37db78f0c08339b74f49560c0",
+    "assets/cards/skins/hanji/39.png": "8d8526c9bc1b0d894bcb37a758df45c613e9183247fac4487db67a21f721abae",
+    "assets/cards/skins/hanji/11.png": "7362c9436dacae2e06a04e974e0dd83404d0323c025a2ca0aa56fac062e130f3",
+    "assets/cards/skins/hanji/05.png": "5f88c320932a8d91cb8f8c94ff49a4abc64c5502c56c705c4744e2482145cd59",
+    "assets/cards/skins/hanji/04.png": "99a5d4dede3a268336da5f4a174e58a26cdb8e144f0b2352c855d968b19c053f",
+    "assets/cards/skins/hanji/10.png": "da9edae16379604b594f3aa902b6abe2c62e2773ca92c3f7b25fa72f586d82f2",
+    "assets/cards/skins/hanji/38.png": "f749c42c4f4af0341a3273e211f44bb303ddbe260a8eb10b6503995ebaeacabd",
+    "assets/cards/skins/hanji/35.png": "3d66696656c153badd35bd8826c8c5c5e8fde847653411b30664eee1ab93eb59",
+    "assets/cards/skins/hanji/21.png": "6de0fda15db8d47ae242cd4cd76aa521204f9390ee247b74d341a0e7a521dabb",
+    "assets/cards/skins/hanji/09.png": "fb1f2fb31c1f9a8ab8da55843a5a5909cd662cebaf0fbc422ee4660208761769",
+    "assets/cards/skins/hanji/08.png": "553d1bcf930e98309480f04bc003905948fbbbdba0971d3c94bd9d259897c7dd",
+    "assets/cards/skins/hanji/20.png": "54238ace520c786c88c8b117988493ea7a3c8df94501e53e5e29647f414449f4",
+    "assets/cards/skins/hanji/34.png": "4bc7932dd81ac0597e601750dae3432583e28afab466db6e443f189df2c3b93e",
+    "assets/cards/skins/hanji/22.png": "85b6d68f49a3f487509b963366df3b80b56c73dda6fa66e0bbe9c31f187e17b9",
+    "assets/cards/skins/hanji/36.png": "d5544f5da5c26ffeb3ae458ad17e7e56cd4e5f564950c963c1d6781410e6c5f8",
+    "assets/cards/skins/hanji/37.png": "18bae05d489438210705d2e7ad3be56b8d0108a101e1a614f721f51c6887548d",
+    "assets/cards/skins/hanji/23.png": "98adb88388f6714edd19c32792eb1b58cd694d41ca1d28eaa4198c1644666a1b",
+    "assets/cards/skins/hanji/27.png": "213b7641e56a2ba92364728680f7b4217ca153527f2b58f5b56b4f585ed521c3",
+    "assets/cards/skins/hanji/33.png": "7169277b853589f0be909be7aa18412c7903097e110471fe262560295bf1f868",
+    "assets/cards/skins/hanji/32.png": "57c8995fc41ea0e6ade46031ed0e9b1f57f176f629857dbb4ae681fcc7cfc3c0",
+    "assets/cards/skins/hanji/26.png": "ef24f5ebcb0598eb05e1fa23d6a5ccedc5a6f1e4bcdc055070c6b57e8c2e10fc",
+    "assets/cards/skins/hanji/18.png": "b407b998cc209a87da85d8ec7d22e31830fd3567eef30b4ef8a2602752993737",
+    "assets/cards/skins/hanji/30.png": "db33c15ec060ca03f452271b7625abb98cc16cd747139e85d9500dbbeb41ae87",
+    "assets/cards/skins/hanji/24.png": "c9b9654eac25c60dedb623dd6f00a26da24ea6434ab61bd950bf22418015eb37",
+    "assets/cards/skins/hanji/25.png": "4a1ab90bef7b6a8c0ed16bdebb8ba1cb6ecf722a3763c5c70d98026da5548d11",
+    "assets/cards/skins/hanji/31.png": "4009a90cbac96f17ba588c5eadd67776ce6eb85be193a78ff472afa8e39db0fd",
+    "assets/cards/skins/hanji/19.png": "3ad7ee4f90434f613b636757d5d09862a459d3cc69447d1ccd91077e6f17c426",
+    "assets/cards/skins/hanji/42.png": "e6e6ced87cc8bc07243a2f89cfa7386fffe5844606071245a0a707400058128f",
+    "assets/cards/skins/hanji/43.png": "edd09f748831ddc37dfb55efa75845edf03f370a29d240ac369f6efe3106f07c",
+    "assets/cards/skins/hanji/41.png": "c26f2d0b05ee53ab6d96d0e99d8b82990af569d0f2a4e4baa5ed80076b59af65",
+    "assets/cards/skins/hanji/40.png": "57a44f3e2220f2c285df9360d5ee3af01a0f6910d8a3b9c04120005ed1b6946a",
+    "assets/cards/skins/hanji/44.png": "1bc9c4c91cfaeb2d2344ea9a7a1bbffc61a52a0549df2128ea0195604cb69c78",
+    "assets/cards/skins/hanji/50.png": "2bfc059600d29576f94c7da4baf5c81182480ddb13f71bc5c67f6f6ce147d382",
+    "assets/cards/skins/hanji/51.png": "b544089486d3584fee21f112854450e1501f0a5fad555010fe102b9a6d9bdf4a",
+    "assets/cards/skins/hanji/45.png": "11ce79968a602f9b036e3240f0df01460cf8c5703fa1941b9064ea6f2a22a343",
+    "assets/cards/skins/hanji/back.png": "c57f7b4492e2b922160636f4074011a5d525b7464b278fcf12a03cfb2ec1299d",
+    "assets/cards/skins/hanji/47.png": "4c70c33201a49a281aa3812cfc96623df27827068345f8d5788fe4d3fc9978ac",
+    "assets/cards/skins/hanji/46.png": "10ac671dc82c54bbff2258f6a2959fb451263ea5b085e48b29d0e02fb849503b",
+    "assets/cards/skins/flower_friends/48.png": "afda62b8518c7b29707d26af0f0401873c7d7d6d7330f8435859270c8c60ac6b",
+    "assets/cards/skins/flower_friends/49.png": "2150e53f86bbc37812d19518be15207156190ae5a3b514e3632ce2d2ccc269a4",
+    "assets/cards/skins/flower_friends/14.png": "0e22528fbd79fbdb1d0645150e76ef935e6e8aa5d475f2f41c178440538dffb8",
+    "assets/cards/skins/flower_friends/28.png": "1d196184f0a277b6da0106783a5bdde11f2a5cef5ec1dc4358861a3537b5948c",
+    "assets/cards/skins/flower_friends/29.png": "c5be06070b05621ac1047a23cc0246096cb69e63723440e4532b463163661db5",
+    "assets/cards/skins/flower_friends/01.png": "078f3513b2b42de02c9a2ca0af79579eb99de10a2a4e7506f4665ef9c3dacc64",
+    "assets/cards/skins/flower_friends/15.png": "aac93c678f36a68fd60f1de06aa060731bce8789561cb4159b0f3ae22d56c069",
+    "assets/cards/skins/flower_friends/03.png": "32ca2bd135210022927091a131d64db1e219a78f1ded01f36b5527e5b9eb9398",
+    "assets/cards/skins/flower_friends/17.png": "c72e303e4fd722b43b8011926bde50759777991b8607d6556ea73e4ac3179f4a",
+    "assets/cards/skins/flower_friends/16.png": "57a1d1d77acdebfb02ec1b3f5485172e10268c35bd7bddb501bf5c94908ee0c3",
+    "assets/cards/skins/flower_friends/02.png": "4b615ac2a6c078fe2065307d3313eadd89f02d0788d26a83a235df0b3b1f85a4",
+    "assets/cards/skins/flower_friends/06.png": "e21730e8323224135d40cc9b5f317ba861968497508691211bbc124903705c71",
+    "assets/cards/skins/flower_friends/12.png": "40cba3c921624b9d481f570f3fb28d40ddb629e27ac19e7002bde3ef062549a1",
+    "assets/cards/skins/flower_friends/13.png": "461800838496c9ebc9cce7a70a392b9b6b69774953e84a54a48e285791889071",
+    "assets/cards/skins/flower_friends/07.png": "b0c69ade911fc5e95814d8296465f6b162a1226333d757bf51f18f30042729da",
+    "assets/cards/skins/flower_friends/39.png": "1ae2d4820f48ffa52ff36201897bcbc541829f67f438d982d04a0fb94614a3d4",
+    "assets/cards/skins/flower_friends/11.png": "d4e2d0d193ac03aab7fff27ecd5cb645b2a35b8e3a8b540605e293d0a6d4178d",
+    "assets/cards/skins/flower_friends/05.png": "5e33ddb01b8d89903732fb0d58b73a9c1d46f57ec6a5011e29575265a5fade16",
+    "assets/cards/skins/flower_friends/04.png": "a8716b3a1e6ab3f2c820674519962fc26562c8cead2a641e780b7b95c02b554a",
+    "assets/cards/skins/flower_friends/10.png": "245898b6b77df9e10b2c7baebc13a3777265f5da868e31fec120398bc0cad3e2",
+    "assets/cards/skins/flower_friends/38.png": "9f02060b9f721ac85ac554ba0988a6eb0aa1ba97802a9a4a3c0eef43ce3996d7",
+    "assets/cards/skins/flower_friends/35.png": "67ac4e0bfd1e60e384708a4a291ebe322be81d9220b7dab8d0e87d048316a9c5",
+    "assets/cards/skins/flower_friends/21.png": "a55076300ffe5e389a6f63856198f3f0615cd9a1e9c41a49bc8ce934216e9e0c",
+    "assets/cards/skins/flower_friends/09.png": "29fc9cfb2557487ba95f339d41c58ebd48c3832e96dd29a3d4e012eaf0124530",
+    "assets/cards/skins/flower_friends/08.png": "ab34adcf2f74fe3fa8887bef5fa755d777577a3859866ce85b159871bc2ebf5e",
+    "assets/cards/skins/flower_friends/20.png": "093f660120510655d62d0e945119c62946380edaf882792e162bb7a32384f8b1",
+    "assets/cards/skins/flower_friends/34.png": "22ba4145a0fbbdde96ee49c3aa7ef90de843f6cbbbfc275dd22c87bf90c82a7f",
+    "assets/cards/skins/flower_friends/22.png": "eacfe0d2ddaaf99fbd084bdb345af3d5261171d54b7631fe4d63f03cb3741b06",
+    "assets/cards/skins/flower_friends/36.png": "5bcd4c791a3cdcfc974030b90df8f8c69fac7244c2d282242a93c09bf2b378ee",
+    "assets/cards/skins/flower_friends/37.png": "56c9ae6efb765fe66c80cb352b35802cfcc47b5d6b3ced252280ade598aebc36",
+    "assets/cards/skins/flower_friends/23.png": "ac35c1e1a24b97d362006b62dbbfea0d10294613a53559776764d3f4d6dfba8d",
+    "assets/cards/skins/flower_friends/27.png": "f1a3929c3d09994a3fff909eb4e057707cfd05c7b2a6059a85e68e2df327f7ce",
+    "assets/cards/skins/flower_friends/33.png": "994599386381fea604dc05c162d48405fc144713261df11ba3bed0e5dad652b3",
+    "assets/cards/skins/flower_friends/32.png": "5197ecee77676b0af65eacb3ccbe7e6ff8a034744c42c8c47fd4a1cd0ad6b838",
+    "assets/cards/skins/flower_friends/26.png": "2db13ece372d8e441317779e00db96baecc5f9b3325de954b72b3203e4eebb8e",
+    "assets/cards/skins/flower_friends/18.png": "77a372e09a47ebe75814d2933cc541d4a7cee84ce352181c0e89fab353a952ff",
+    "assets/cards/skins/flower_friends/30.png": "90db2d3ccb68c30cf2398a0da0547f8a73c96fe8976589b0c4933c6e6b27e473",
+    "assets/cards/skins/flower_friends/24.png": "9bee64ea5d775c5f3581aec55a5485a5d14897d22b779e79fc3a13deb5b41e86",
+    "assets/cards/skins/flower_friends/25.png": "709595471275faf6060940077b8b1db68b0e42bfce98ebac60afa7a5e61b503c",
+    "assets/cards/skins/flower_friends/31.png": "badd16015c192912b6d2c1ea028c5e57e876996875d58768d74593510f0d2b84",
+    "assets/cards/skins/flower_friends/19.png": "b79bbfc31fde9e77aebd4eab4df4b9ebcebb445f344b860fe87e3d044f197466",
+    "assets/cards/skins/flower_friends/42.png": "d1196796d8d2cfa5ab6900824179cd4298fba031ce983807ce0fe6928fc4781d",
+    "assets/cards/skins/flower_friends/43.png": "f637a7c67c18e095ab16935b00f7746e0e2d33f5daa854d9ca42413cbe71e42d",
+    "assets/cards/skins/flower_friends/41.png": "1f2ca0c654d724140699bee0be022cff95bb6a40ab768fbaeb5244a2bb5cd713",
+    "assets/cards/skins/flower_friends/40.png": "71d4305620945d57875ef2f4604a1668e4e5ae972d3a5f6a6bf86ff635cef275",
+    "assets/cards/skins/flower_friends/44.png": "e33d72381d716203f9671a0432688389bfc22f36663f5453518b2fecbeb2275a",
+    "assets/cards/skins/flower_friends/50.png": "a6287f73d90bd9adacf807156d2783aa37999639c14590661492494d51553981",
+    "assets/cards/skins/flower_friends/51.png": "cad105b353398beb7bcd5ba4fc613c7e65a3d768a018d0143e693f9ecb08e890",
+    "assets/cards/skins/flower_friends/45.png": "d74517b8b23d31038089620fcd41501a6b8b1b17bd1feeb90eadd6f7a98d59ba",
+    "assets/cards/skins/flower_friends/back.png": "2ea04eb340869c3a122816fe39f25149b33fc321c12f5bdcb97b25ce2e5d0525",
+    "assets/cards/skins/flower_friends/47.png": "35f3e535343927d7a2fffb8cea7bf60279b118f00fd65abc623b395c659da1b6",
+    "assets/cards/skins/flower_friends/46.png": "30320cfd24010b5cf1b38534f7fafcc2b1c9e926f92dd71a214342c4e32c1084"
+  }
+}

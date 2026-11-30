@@ -1,0 +1,240 @@
+{
+  "name": "Matgo Brush Go",
+  "style": "호쾌한 붓맛",
+  "version": 1,
+  "format": "RGBA PNG",
+  "canvas_size": [
+    1024,
+    1024
+  ],
+  "visible_height": 832,
+  "visible_baseline_y": 928,
+  "coordinate_system": "top-left origin",
+  "anchor_normalized": [
+    0.5,
+    0.5
+  ],
+  "normalization": "Original generated alpha preserved; crop based on alpha > 1, with 8px source padding, proportionally resampled and placed on transparent canvas. No color-keying or glyph repainting.",
+  "files": [
+    {
+      "file": "go_digit_1.png",
+      "glyph": "1",
+      "visible_bounds_xyxy": [
+        177,
+        96,
+        847,
+        928
+      ],
+      "alpha_bounds_xyxy": [
+        171,
+        91,
+        852,
+        933
+      ],
+      "visible_width": 670,
+      "visible_height": 832,
+      "sha256": "a550f735a55a2b5f1e87527951e15c98054bd3361b6228bf7ee8520cc1f7596e"
+    },
+    {
+      "file": "go_digit_2.png",
+      "glyph": "2",
+      "visible_bounds_xyxy": [
+        108,
+        96,
+        917,
+        927
+      ],
+      "alpha_bounds_xyxy": [
+        103,
+        90,
+        922,
+        934
+      ],
+      "visible_width": 809,
+      "visible_height": 831,
+      "sha256": "62e1d59a55c97716978918b19dead30e2b8556e5e145e87fcaca545426bd23a9"
+    },
+    {
+      "file": "go_digit_3.png",
+      "glyph": "3",
+      "visible_bounds_xyxy": [
+        143,
+        96,
+        880,
+        928
+      ],
+      "alpha_bounds_xyxy": [
+        139,
+        92,
+        881,
+        933
+      ],
+      "visible_width": 737,
+      "visible_height": 832,
+      "sha256": "05bbedf90e9bc97a991da6135091fafa30f786c7a71608311b4c25804a932770"
+    },
+    {
+      "file": "go_digit_4.png",
+      "glyph": "4",
+      "visible_bounds_xyxy": [
+        137,
+        95,
+        887,
+        927
+      ],
+      "alpha_bounds_xyxy": [
+        134,
+        94,
+        888,
+        933
+      ],
+      "visible_width": 750,
+      "visible_height": 832,
+      "sha256": "d89ece4f0abc167db7b8c35dafbc8ec3c7af1e02cbf2cfefc485849446027872"
+    },
+    {
+      "file": "go_digit_5.png",
+      "glyph": "5",
+      "visible_bounds_xyxy": [
+        150,
+        96,
+        873,
+        928
+      ],
+      "alpha_bounds_xyxy": [
+        145,
+        95,
+        877,
+        933
+      ],
+      "visible_width": 723,
+      "visible_height": 832,
+      "sha256": "50b45ab7adb8630fd6a4b52d4af4ba9e2a7d74f20f32765372b751e840927647"
+    },
+    {
+      "file": "go_digit_6.png",
+      "glyph": "6",
+      "visible_bounds_xyxy": [
+        220,
+        96,
+        804,
+        929
+      ],
+      "alpha_bounds_xyxy": [
+        218,
+        96,
+        805,
+        930
+      ],
+      "visible_width": 584,
+      "visible_height": 833,
+      "sha256": "6f74c83762f6b5f9dc114b917fcf6d3343870fe2309d45cc376d5d1a882af28e"
+    },
+    {
+      "file": "go_digit_7.png",
+      "glyph": "7",
+      "visible_bounds_xyxy": [
+        109,
+        96,
+        914,
+        929
+      ],
+      "alpha_bounds_xyxy": [
+        103,
+        94,
+        915,
+        930
+      ],
+      "visible_width": 805,
+      "visible_height": 833,
+      "sha256": "79a66b7a00075b3e6a46b631ef615daf1f11a4fb1780b440a084af697ca7f96c"
+    },
+    {
+      "file": "go_digit_8.png",
+      "glyph": "8",
+      "visible_bounds_xyxy": [
+        172,
+        96,
+        853,
+        928
+      ],
+      "alpha_bounds_xyxy": [
+        169,
+        90,
+        854,
+        929
+      ],
+      "visible_width": 681,
+      "visible_height": 832,
+      "anchor_normalized": [
+        0.5,
+        0.5
+      ],
+      "visible_bottom_anchor_normalized": [
+        0.5,
+        0.90625
+      ],
+      "sha256": "d707403a932fd075dc296edd383dbdaf1d7d49fed0b01214a00721c6610322ee",
+      "qa": {
+        "mode": "RGBA",
+        "transparent_pixels": 663576,
+        "opaque_pixels": 95,
+        "partial_alpha_pixels": 384905,
+        "teal_or_cyan_pixels_above_alpha_16": 0
+      }
+    },
+    {
+      "file": "go_digit_9.png",
+      "glyph": "9",
+      "visible_bounds_xyxy": [
+        174,
+        96,
+        849,
+        928
+      ],
+      "alpha_bounds_xyxy": [
+        173,
+        92,
+        849,
+        931
+      ],
+      "visible_width": 675,
+      "visible_height": 832,
+      "anchor_normalized": [
+        0.5,
+        0.5
+      ],
+      "visible_bottom_anchor_normalized": [
+        0.5,
+        0.90625
+      ],
+      "sha256": "2e7130c35d2bbac655ef99912f6b8edb29d0aa8b197259bc544816612e05cd6e",
+      "qa": {
+        "mode": "RGBA",
+        "transparent_pixels": 725831,
+        "opaque_pixels": 6,
+        "partial_alpha_pixels": 322739,
+        "teal_or_cyan_pixels_above_alpha_16": 0
+      }
+    },
+    {
+      "file": "go_character.png",
+      "glyph": "고",
+      "visible_bounds_xyxy": [
+        58,
+        95,
+        966,
+        928
+      ],
+      "alpha_bounds_xyxy": [
+        51,
+        92,
+        967,
+        929
+      ],
+      "visible_width": 908,
+      "visible_height": 833,
+      "sha256": "e43660960644a19a0fc3537bda9ac84f30a45a7b1cb0ea9ad637d0db728928b2"
+    }
+  ]
+}

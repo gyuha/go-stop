@@ -1,0 +1,608 @@
+{
+  "app_name": "우리동네 맞고",
+  "design_version": "v3-boksun-and-hwatu",
+  "status": "complete_v3",
+  "checked_at": "2026-10-04",
+  "bundle_id": "com.gyuha.matgo",
+  "sources": [
+    {
+      "library_file_id": "libfile_ce63366ba3988191bf06b496ba687914",
+      "path": "master/wooridongne-matgo-icon-master-v3.png"
+    },
+    {
+      "library_file_id": "libfile_c313349d99288191a28faf16052ac6c9",
+      "path": "master/wooridongne-matgo-adaptive-foreground-source-v3.png"
+    }
+  ],
+  "assets": [
+    {
+      "path": "android/adaptive-background-432.png",
+      "width": 432,
+      "height": 432,
+      "mode": "RGB",
+      "alpha_extrema": null,
+      "sRGB_profile": true,
+      "bytes": 1558,
+      "sha256": "ed33ac8ade5a84135448d0f0899d5dfa36ae777378fe25073277a0c1f35d7c75"
+    },
+    {
+      "path": "android/adaptive-foreground-432.png",
+      "width": 432,
+      "height": 432,
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "sRGB_profile": true,
+      "bytes": 132889,
+      "sha256": "ce6b5d5b556150dc905033ca7aa250c1e4a72ed39aaedc2c1694819037efd4ce"
+    },
+    {
+      "path": "android/adaptive-monochrome-432.png",
+      "width": 432,
+      "height": 432,
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "sRGB_profile": true,
+      "bytes": 3303,
+      "sha256": "9fb070daea9a18714c2de4e9dc4a9d987254765f21b3811c91fd8ed08084bba9"
+    },
+    {
+      "path": "android/legacy/mipmap-hdpi/ic_launcher.png",
+      "width": 72,
+      "height": 72,
+      "mode": "RGB",
+      "alpha_extrema": null,
+      "sRGB_profile": true,
+      "bytes": 12329,
+      "sha256": "626dd9797f9e271957af746e6c3b0c77278828f134b76f952477d097acbc9943"
+    },
+    {
+      "path": "android/legacy/mipmap-mdpi/ic_launcher.png",
+      "width": 48,
+      "height": 48,
+      "mode": "RGB",
+      "alpha_extrema": null,
+      "sRGB_profile": true,
+      "bytes": 6079,
+      "sha256": "6f0e41c21b7024376f3b6b7ad66b758b398f3b6743a495d341bc7bfc1ec2c270"
+    },
+    {
+      "path": "android/legacy/mipmap-xhdpi/ic_launcher.png",
+      "width": 96,
+      "height": 96,
+      "mode": "RGB",
+      "alpha_extrema": null,
+      "sRGB_profile": true,
+      "bytes": 20591,
+      "sha256": "58662d6a3a618d28abe07d7c1d8ae2e49cc0647058ccd040e05ccaf01ce8c89a"
+    },
+    {
+      "path": "android/legacy/mipmap-xxhdpi/ic_launcher.png",
+      "width": 144,
+      "height": 144,
+      "mode": "RGB",
+      "alpha_extrema": null,
+      "sRGB_profile": true,
+      "bytes": 42608,
+      "sha256": "5e1fb5d5674c79ce4b5e49636e6dee08e509c859d84da8ce5caabf967a386f2f"
+    },
+    {
+      "path": "android/legacy/mipmap-xxxhdpi/ic_launcher.png",
+      "width": 192,
+      "height": 192,
+      "mode": "RGB",
+      "alpha_extrema": null,
+      "sRGB_profile": true,
+      "bytes": 71769,
+      "sha256": "9d3f34147de6de1b615894ef7f7a751d85de1ddc4be24a33fd71455a64925a40"
+    },
+    {
+      "path": "android/legacy-192.png",
+      "width": 192,
+      "height": 192,
+      "mode": "RGB",
+      "alpha_extrema": null,
+      "sRGB_profile": true,
+      "bytes": 71769,
+      "sha256": "9d3f34147de6de1b615894ef7f7a751d85de1ddc4be24a33fd71455a64925a40"
+    },
+    {
+      "path": "android/resources/drawable-hdpi/ic_launcher_background.png",
+      "width": 162,
+      "height": 162,
+      "mode": "RGB",
+      "alpha_extrema": null,
+      "sRGB_profile": true,
+      "bytes": 709,
+      "sha256": "30d5699751336a4757b70412738b92a9d29c3f3db288c6b3c6630478a55eda64"
+    },
+    {
+      "path": "android/resources/drawable-hdpi/ic_launcher_foreground.png",
+      "width": 162,
+      "height": 162,
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "sRGB_profile": true,
+      "bytes": 23366,
+      "sha256": "c512646ae16a3f8dba4ff336434d31c31dcffff35e623acd2538dda513229f1f"
+    },
+    {
+      "path": "android/resources/drawable-hdpi/ic_launcher_monochrome.png",
+      "width": 162,
+      "height": 162,
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "sRGB_profile": true,
+      "bytes": 4902,
+      "sha256": "e261a35faf60d81fa451a652f45403b3b5674ca042995c06210083e37d5fa497"
+    },
+    {
+      "path": "android/resources/drawable-mdpi/ic_launcher_background.png",
+      "width": 108,
+      "height": 108,
+      "mode": "RGB",
+      "alpha_extrema": null,
+      "sRGB_profile": true,
+      "bytes": 602,
+      "sha256": "cf20ee6d9e2b9a9708b4b93a1d39969038d484e65ece67c8d90ae9399fcecec1"
+    },
+    {
+      "path": "android/resources/drawable-mdpi/ic_launcher_foreground.png",
+      "width": 108,
+      "height": 108,
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "sRGB_profile": true,
+      "bytes": 11604,
+      "sha256": "e756e5b4601d9c1d46e0c354ae47c17ffaa8bd1587fe34d70ccb34c799348fa3"
+    },
+    {
+      "path": "android/resources/drawable-mdpi/ic_launcher_monochrome.png",
+      "width": 108,
+      "height": 108,
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "sRGB_profile": true,
+      "bytes": 3286,
+      "sha256": "4c7ac2062f8038d737d7881be54eaa70e8329d6ad0d053cffe25de0f3604634e"
+    },
+    {
+      "path": "android/resources/drawable-xhdpi/ic_launcher_background.png",
+      "width": 216,
+      "height": 216,
+      "mode": "RGB",
+      "alpha_extrema": null,
+      "sRGB_profile": true,
+      "bytes": 853,
+      "sha256": "ee52802f4ff49687ea1d2ac0133e3be8fa1f39b87a63796b1ef9a915629959ce"
+    },
+    {
+      "path": "android/resources/drawable-xhdpi/ic_launcher_foreground.png",
+      "width": 216,
+      "height": 216,
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "sRGB_profile": true,
+      "bytes": 38932,
+      "sha256": "99b8678817a121c1cd8c046989ce882fa7296502cd178fb9053c6efb28e07aad"
+    },
+    {
+      "path": "android/resources/drawable-xhdpi/ic_launcher_monochrome.png",
+      "width": 216,
+      "height": 216,
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "sRGB_profile": true,
+      "bytes": 6711,
+      "sha256": "e423a59895daa7f7a05469ed9519b48be65ec6f6ef4c43d5db6b695afe45d849"
+    },
+    {
+      "path": "android/resources/drawable-xxhdpi/ic_launcher_background.png",
+      "width": 324,
+      "height": 324,
+      "mode": "RGB",
+      "alpha_extrema": null,
+      "sRGB_profile": true,
+      "bytes": 1146,
+      "sha256": "7b07390a157f1b249b8e023bcc96812e0f86b1c467f6b292c68a4a8ede306529"
+    },
+    {
+      "path": "android/resources/drawable-xxhdpi/ic_launcher_foreground.png",
+      "width": 324,
+      "height": 324,
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "sRGB_profile": true,
+      "bytes": 80620,
+      "sha256": "505e8a59a12e46621b7cff064fa348b74cf3d6b4a33179fe1472916c8b4085b2"
+    },
+    {
+      "path": "android/resources/drawable-xxhdpi/ic_launcher_monochrome.png",
+      "width": 324,
+      "height": 324,
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "sRGB_profile": true,
+      "bytes": 11137,
+      "sha256": "1c9b784229942bdd1c4d393e5419f7c4fbd44c3316d0d7e3bc4ef4fee1ee6317"
+    },
+    {
+      "path": "android/resources/drawable-xxxhdpi/ic_launcher_background.png",
+      "width": 432,
+      "height": 432,
+      "mode": "RGB",
+      "alpha_extrema": null,
+      "sRGB_profile": true,
+      "bytes": 1558,
+      "sha256": "ed33ac8ade5a84135448d0f0899d5dfa36ae777378fe25073277a0c1f35d7c75"
+    },
+    {
+      "path": "android/resources/drawable-xxxhdpi/ic_launcher_foreground.png",
+      "width": 432,
+      "height": 432,
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "sRGB_profile": true,
+      "bytes": 132889,
+      "sha256": "ce6b5d5b556150dc905033ca7aa250c1e4a72ed39aaedc2c1694819037efd4ce"
+    },
+    {
+      "path": "android/resources/drawable-xxxhdpi/ic_launcher_monochrome.png",
+      "width": 432,
+      "height": 432,
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "sRGB_profile": true,
+      "bytes": 3303,
+      "sha256": "9fb070daea9a18714c2de4e9dc4a9d987254765f21b3811c91fd8ed08084bba9"
+    },
+    {
+      "path": "ios/AppIcon.appiconset/icon-1024.png",
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGB",
+      "alpha_extrema": null,
+      "sRGB_profile": true,
+      "bytes": 1568883,
+      "sha256": "2f52b7d4343c6f703a5b8990df5f1b8ba0b309e43b59fdec9691720f57ee3a78"
+    },
+    {
+      "path": "ios/AppIcon.appiconset/icon-120.png",
+      "width": 120,
+      "height": 120,
+      "mode": "RGB",
+      "alpha_extrema": null,
+      "sRGB_profile": true,
+      "bytes": 30739,
+      "sha256": "8d927bd5d651d541e133cac35c9699b55d8522e2fbe7140a01e6e0ccf23c02be"
+    },
+    {
+      "path": "ios/AppIcon.appiconset/icon-152.png",
+      "width": 152,
+      "height": 152,
+      "mode": "RGB",
+      "alpha_extrema": null,
+      "sRGB_profile": true,
+      "bytes": 46860,
+      "sha256": "ff3924449e319aa49d8bf9d2b701968b436abcb60d3f536d4f3d389e4d94afbe"
+    },
+    {
+      "path": "ios/AppIcon.appiconset/icon-167.png",
+      "width": 167,
+      "height": 167,
+      "mode": "RGB",
+      "alpha_extrema": null,
+      "sRGB_profile": true,
+      "bytes": 55527,
+      "sha256": "d99652c166a9f0d52d003b06cb41d626db3a2ef087cfce518f77d21434ed3ae9"
+    },
+    {
+      "path": "ios/AppIcon.appiconset/icon-180.png",
+      "width": 180,
+      "height": 180,
+      "mode": "RGB",
+      "alpha_extrema": null,
+      "sRGB_profile": true,
+      "bytes": 63898,
+      "sha256": "af166245bf11d092d0cbd9192601c0b033912e2b8ce43f79a2d066c8ce2722c5"
+    },
+    {
+      "path": "ios/AppIcon.appiconset/icon-20.png",
+      "width": 20,
+      "height": 20,
+      "mode": "RGB",
+      "alpha_extrema": null,
+      "sRGB_profile": true,
+      "bytes": 1572,
+      "sha256": "859335faa129202a007f83fdac0d8be41dff986009a18449b6ce5154a3c205ab"
+    },
+    {
+      "path": "ios/AppIcon.appiconset/icon-29.png",
+      "width": 29,
+      "height": 29,
+      "mode": "RGB",
+      "alpha_extrema": null,
+      "sRGB_profile": true,
+      "bytes": 2685,
+      "sha256": "965202e34819e1b2f9579d6610eec6ef9443e1bf7c8fe45f405f10bc41bcfb84"
+    },
+    {
+      "path": "ios/AppIcon.appiconset/icon-40.png",
+      "width": 40,
+      "height": 40,
+      "mode": "RGB",
+      "alpha_extrema": null,
+      "sRGB_profile": true,
+      "bytes": 4485,
+      "sha256": "08c62871f8c5a882aaa141feba03649eaf7af633f050d1d970e120e332e64cd9"
+    },
+    {
+      "path": "ios/AppIcon.appiconset/icon-58.png",
+      "width": 58,
+      "height": 58,
+      "mode": "RGB",
+      "alpha_extrema": null,
+      "sRGB_profile": true,
+      "bytes": 8430,
+      "sha256": "34a885b530a6c6607fccc8b20c4a560850a5415b49df9cf1605cdcd5d7f729b3"
+    },
+    {
+      "path": "ios/AppIcon.appiconset/icon-60.png",
+      "width": 60,
+      "height": 60,
+      "mode": "RGB",
+      "alpha_extrema": null,
+      "sRGB_profile": true,
+      "bytes": 8932,
+      "sha256": "db239368fccd6a451812dce0ca12ee33d9540596b629fe6c03c7ad5605b4c028"
+    },
+    {
+      "path": "ios/AppIcon.appiconset/icon-76.png",
+      "width": 76,
+      "height": 76,
+      "mode": "RGB",
+      "alpha_extrema": null,
+      "sRGB_profile": true,
+      "bytes": 13514,
+      "sha256": "ad5bbd7c66519516212bbc93a34b2cddb063f77467971349678cdfa35f3dc897"
+    },
+    {
+      "path": "ios/AppIcon.appiconset/icon-80.png",
+      "width": 80,
+      "height": 80,
+      "mode": "RGB",
+      "alpha_extrema": null,
+      "sRGB_profile": true,
+      "bytes": 14809,
+      "sha256": "0e71ec1735dc987c4b5a5c7e42e3a5d319e354a52c9c198378c96a9c75191bc2"
+    },
+    {
+      "path": "ios/AppIcon.appiconset/icon-87.png",
+      "width": 87,
+      "height": 87,
+      "mode": "RGB",
+      "alpha_extrema": null,
+      "sRGB_profile": true,
+      "bytes": 17219,
+      "sha256": "b8f7e040cf56d2e249ae37077d071fb545e59be5a4d6534da46e2dd1c129c21a"
+    },
+    {
+      "path": "ios/app-store-1024.png",
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGB",
+      "alpha_extrema": null,
+      "sRGB_profile": true,
+      "bytes": 1568883,
+      "sha256": "2f52b7d4343c6f703a5b8990df5f1b8ba0b309e43b59fdec9691720f57ee3a78"
+    },
+    {
+      "path": "master/wooridongne-matgo-adaptive-foreground-source-v3.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "sRGB_profile": false,
+      "bytes": 2128068,
+      "sha256": "eeb1ad054ea1ca460b07a671971fc52952476d56abb61b4eda3f1a37b64a0bc7"
+    },
+    {
+      "path": "master/wooridongne-matgo-icon-master-v3.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "alpha_extrema": null,
+      "sRGB_profile": false,
+      "bytes": 2281625,
+      "sha256": "f81afb57585e6b27356c300af50fd478b75d67be61fa1238abf92f7ee0147400"
+    },
+    {
+      "path": "preview/adaptive-safe-area.png",
+      "width": 432,
+      "height": 432,
+      "mode": "RGBA",
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "sRGB_profile": true,
+      "bytes": 130502,
+      "sha256": "e324790370ac80fb47d56f88cf1b27665616533ae384d7cad93703f1a5214fe7"
+    },
+    {
+      "path": "preview/sizes-and-masks.png",
+      "width": 820,
+      "height": 620,
+      "mode": "RGB",
+      "alpha_extrema": null,
+      "sRGB_profile": true,
+      "bytes": 226194,
+      "sha256": "1ef023041c0d393aa7e54430753da59bb66749f9e32727868cd4ce46b445061e"
+    },
+    {
+      "path": "store/google-play-512.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "sRGB_profile": true,
+      "bytes": 493285,
+      "sha256": "09614178302faf145a38fea24ab8a3544ecddccd9db335a369896f6b6cbb1c32"
+    }
+  ],
+  "adaptive": {
+    "source_alpha_gt_127_bbox": [
+      39,
+      55,
+      1236,
+      1222
+    ],
+    "foreground_alpha_gt_127_bbox": [
+      88,
+      91,
+      344,
+      341
+    ],
+    "safe_box": [
+      84,
+      84,
+      348,
+      348
+    ],
+    "background": "#007985"
+  },
+  "validation": {
+    "source_pixels_reviewed": true,
+    "png_dimensions_modes_and_play_size_verified": true,
+    "adaptive_safe_area_verified": true,
+    "small_and_mask_previews_reviewed": true,
+    "godot_import_verified": true,
+    "android_build_verified": true,
+    "ios_build_verified": false,
+    "apk_signature_verified": true,
+    "apk_adaptive_three_layers_verified": true,
+    "apk_pixels": [
+      {
+        "resource": "icon",
+        "size": [
+          192,
+          192
+        ],
+        "alpha_exact_match": true,
+        "composited_mean_channel_difference_0_to_255": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "composited_max_channel_difference": 0
+      },
+      {
+        "resource": "icon_foreground",
+        "size": [
+          432,
+          432
+        ],
+        "alpha_exact_match": true,
+        "composited_mean_channel_difference_0_to_255": [
+          0.002111196844993141,
+          0.0014896262002743485,
+          0.002700617283950617,
+          0.0
+        ],
+        "composited_max_channel_difference": 7
+      },
+      {
+        "resource": "icon_background",
+        "size": [
+          432,
+          432
+        ],
+        "alpha_exact_match": true,
+        "composited_mean_channel_difference_0_to_255": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "composited_max_channel_difference": 0
+      },
+      {
+        "resource": "icon_monochrome",
+        "size": [
+          432,
+          432
+        ],
+        "alpha_exact_match": true,
+        "composited_mean_channel_difference_0_to_255": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "composited_max_channel_difference": 0
+      }
+    ],
+    "android_build_path": "/tmp/matgo-icon-check-v3.apk",
+    "apk_application_label": "우리동네 맞고",
+    "apk_bundle_id": "com.gyuha.matgo",
+    "limitations": [
+      "iOS build and actool not tested",
+      "Physical-device launcher not tested",
+      "Release/AAB not tested",
+      "SDK36 export used build-tools35.0.1 fallback",
+      "Sandbox adb/editor-settings warnings; import/export completed"
+    ]
+  },
+  "configuration": {
+    "display_names_already_match": true,
+    "android_icon_paths_connected": true,
+    "ios_export_present": false,
+    "project_icon_connected": true
+  },
+  "preserved_previous_versions": [
+    "assets/app_icon_v1/",
+    "assets/app_icon_v2/"
+  ]
+}

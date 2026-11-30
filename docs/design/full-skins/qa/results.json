@@ -1,0 +1,12 @@
+{
+	"availability": {
+		"flower_friends": true,
+		"flower_play": true,
+		"hanji": true,
+		"original": true
+	},
+	"checks": 388,
+	"failures": [],
+	"render": "Native macOS Godot GL Compatibility",
+	"save_root": "/tmp/matgo-skin-qa-four/save"
+}

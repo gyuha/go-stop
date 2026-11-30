@@ -1,0 +1,8 @@
+{
+  "base": "Use case: style-transfer. Create an actual Korean hwatu matgo card skin concept sheet from this reference. Exactly eight cards, same order and subject as reference, 4 columns x 2 rows. Output canvas 1020x790 or proportional; keep each card located exactly within x=51+255*column, y=39+395*row, width=204 height=316 (proportional coordinates if larger output). Flat gray #d9ddd9 outside cards, no shadows, no heading, no labels. Rounded portrait cards ratio 102:158. Subjects: top row 1 pine needles + white crane + red sun and lower-right red circular 光 badge; 2 red plum blossoms with red hongdan ribbon bearing exact Korean 홍단; 3 blue iris with yellow zigzag wooden bridge and blue water; 4 red peony with blue ribbon exact 청단. Bottom row 5 enormous white full moon above dark rounded hill, red sky, lower-left red circular 光; 6 yellow deer with antlers among red maple leaves; 7 paulownia black branching buds with two blue star-shaped leaves and solid dark leaf mound, plain pee card no badge; 8 rain willow, red-robed man with blue/yellow umbrella, little yellow frog, blue water, upper-left red circular 光. Preserve recognizable plant silhouettes, ribbon colors, and subject count. No playing card suits, ranks, extra symbols, extra text. 광 badge text exact 光. Bold silhouettes must stay legible at 63x98 px. ",
+  "themes": [
+    "cute rounded paper-cut, warm cream, coral trim, forest green",
+    "traditional minhwa woodblock, ivory hanji, vermilion, carbon ink, mineral blue",
+    "cute dimensional chibi mascots, warm cream, red trim, expressive faces; full prompt in 04-flower-friends-prompt.txt"
+  ]
+}

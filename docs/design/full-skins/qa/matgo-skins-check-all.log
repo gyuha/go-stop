@@ -1,0 +1,29 @@
+FAIL C1 rc=1 RESULT passed=577 failed=1
+OK   C2 시나리오 23/23
+OK   C3 SIM games=2000 finished=2000 unfinished=0 violations=0 max_actions=29
+OK   C4 replay=1 resume=1 fair=4
+OK   C5 LADDER L2>L1 ok mean=+7.449 LADDER L3>L2 ok mean=+0.800 
+OK   C6 matches=10
+OK   C7 scenes=6 부팅오류줄=0
+OK   C8 ECON 25줄 누락:[]
+OK   C9 Node상속=0 shuffle=0 전역난수=0
+FAIL C10 LINT files=141 errors=22
+OK   C11 layout=33 not_piled=1
+OK   C12 popup 17줄 누락:[]
+FAIL C13 ASSETS used=6 bad=0 undocumented=1 (files=6 unused=[])
+FAIL C14 RENDER shots=20 errors=1
+OK   C15 anim 11줄 누락:[]
+FAIL C16 RENDER shots=20 errors=1
+OK   C17 char 13줄 누락:[]
+OK   C18 lobby 23줄 누락:[]
+FAIL C19 RENDER shots=20 errors=1
+OK   C20 records 10줄 누락:[]
+FAIL C21 RENDER shots=20 errors=1
+OK   C22 stage 8줄 누락:[]
+FAIL C23 deal 10줄 누락:[screen_tap_skips_dealing]
+OK   C24 shake 25줄 누락:[]
+OK   C25 title/settings 8줄 누락:[]
+FAIL C26 result 22줄 누락:[] RENDER shots=20 errors=1
+FAIL C27 menuset 10줄 누락:[] RENDER shots=20 errors=1
+FAIL C28 ad 32줄 누락:[bankrupt_with_the_daily_limit_used_opens_the_fallback] RENDER shots=20 errors=1
+CHECKS FAILED (17/28)

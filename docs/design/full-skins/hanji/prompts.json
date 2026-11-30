@@ -1,0 +1,12 @@
+{
+  "tool": "image_gen.imagegen built-in",
+  "style": "Use case style-transfer. Production Korean hwatu card sprite sheet. Original compositions reference1, approved02-hanji-generated.png style reference2. Repaint each cell unique hanji minhwa woodblock: ivory fibrous paper vermilion rounded rim black ink contours limited yellow blue. Preserve exact species objects ribbons distinct silhouettes. Strict4col3row fullbleed no labels. Text only 光 bright, 홍단 namedredribbons, 청단 namedblue ribbons.",
+  "01": "Pinecrane bright/pinehongdan/plainA/plainB; plumbird/plumhongdan/plainA/plainB;cherrycurtainbright/cherryhongdan/plainA/plainB. 光01,09 only.",
+  "13": "Wisteriacuckoo/blankredribbon/plainA/plainB;irisbridge/blankredribbon/plainA/plainB;peonybutterflies/청단/plainA/plainB. No光.",
+  "25": "Cloverboar/blankredribbon/plainA/plainB;susukimoon光/exact3geese/plainA/plainB;chrysanthemumsakecup/청단/plainA/plainB.",
+  "37": "Mapledeer/청단/plainA/plainB;paulowniaphOENIX光/doublepee/plainA/plainB;rainumbrellamanfrogstream光/swallow/blankredribbon/stormdoublepee.",
+  "extras": "Hanji4col1row:bonus2 turquoise twocardbacks,bonus2 ochre twocardbacks,bluebombgoldfuse,opaquevermilliondiamondlatticeback. No光. No BONUS required.",
+  "13fix": "STYLETRANSFER generated13 target. Replacecleanwhite with IVORYfibrousHANJIwoodblockgrain all12cards. Keep compositions, blankredribbons. Bluepeonyribbon청단.",
+  "25fix": "STYLETRANSFER generated25 target. RemoveallIDlabels and gutters. IVORYhanjiwoodblockgrain all12 unique compositions. Threegeese;光onlymoon;청단bluechrysanthemum. Matchapprovedtexture.",
+  "bonusfix": "Edit extras firsttwo bonuscards preservehanji large turquoise/ochre2 exacttwooverlappingcards. Add exact prominent black uppercase BONUS footer on ivoryband. Twocol1row portrait306:474 no othercards."
+}

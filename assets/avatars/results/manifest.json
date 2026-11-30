@@ -1,0 +1,326 @@
+{
+  "schema_version": 1,
+  "perspective": "human_player",
+  "states": {
+    "player_win": "내 승리 → 상대 패배 포즈",
+    "player_lose": "내 패배 → 상대 승리 포즈"
+  },
+  "draw_policy": "원래 소개 아바타 사용",
+  "characters": [
+    {
+      "id": "min_jun",
+      "name": "민준",
+      "level": 1,
+      "images": {
+        "player_win": {
+          "file": "min_jun/player_win.png",
+          "width": 1254,
+          "height": 1254,
+          "sha256": "399c95e8d3448d9e4f0b1fca72b5f914fa7b82de2cfac119910d9394acd798fd",
+          "character_emotion": "defeat"
+        },
+        "player_lose": {
+          "file": "min_jun/player_lose.png",
+          "width": 1254,
+          "height": 1254,
+          "sha256": "751370f8bbaccf443f4a2bac3cda256b2b9decf162bc30c2d4a8f4fae82ec2bb",
+          "character_emotion": "victory"
+        }
+      }
+    },
+    {
+      "id": "lee_professor",
+      "name": "이 교수",
+      "level": 2,
+      "images": {
+        "player_win": {
+          "file": "lee_professor/player_win.png",
+          "width": 1254,
+          "height": 1254,
+          "sha256": "00ef0347d7e506fa9258b11bb5888965214b2f7ee11d36527b2693c792c0180a",
+          "character_emotion": "defeat"
+        },
+        "player_lose": {
+          "file": "lee_professor/player_lose.png",
+          "width": 1254,
+          "height": 1254,
+          "sha256": "b04d82e2f4ef2bd89b8ffb839ed26d808066abd86aae6f69dab528262001618b",
+          "character_emotion": "victory"
+        }
+      }
+    },
+    {
+      "id": "na_rocker",
+      "name": "나 로커",
+      "level": 3,
+      "images": {
+        "player_win": {
+          "file": "na_rocker/player_win.png",
+          "width": 1254,
+          "height": 1254,
+          "sha256": "2fdcb3c6f895612a0eb2acfc4c507898c352dfb1e1af141331d601a989f89941",
+          "character_emotion": "defeat"
+        },
+        "player_lose": {
+          "file": "na_rocker/player_lose.png",
+          "width": 1254,
+          "height": 1254,
+          "sha256": "24f16db205ef490c2c123398701718ed95675455154f9f4ef436a4f7fa08d627",
+          "character_emotion": "victory"
+        }
+      }
+    },
+    {
+      "id": "oh_driver",
+      "name": "오 기사",
+      "level": 4,
+      "images": {
+        "player_win": {
+          "file": "oh_driver/player_win.png",
+          "width": 1254,
+          "height": 1254,
+          "sha256": "d6a2e988dbcb8ab2f0ba8222b21dc5a68ae73676511d8e0b4905b88c328eb60b",
+          "character_emotion": "defeat"
+        },
+        "player_lose": {
+          "file": "oh_driver/player_lose.png",
+          "width": 1254,
+          "height": 1254,
+          "sha256": "5ba0db67a9c2aa6a63c2f4ba3f3666eabec5d31e9afbf0be69e8b32d6c182d9c",
+          "character_emotion": "victory"
+        }
+      }
+    },
+    {
+      "id": "sun_hee",
+      "name": "선희",
+      "level": 5,
+      "images": {
+        "player_win": {
+          "file": "sun_hee/player_win.png",
+          "width": 1254,
+          "height": 1254,
+          "sha256": "5d9bfe5bce11c7abee6b371640c3733f34411871843c2a881c858fd804607d4b",
+          "character_emotion": "defeat"
+        },
+        "player_lose": {
+          "file": "sun_hee/player_lose.png",
+          "width": 1254,
+          "height": 1254,
+          "sha256": "2c3df77ff59da9659937f9a567167436f35a5092375e7dc15783f38c044be5b7",
+          "character_emotion": "victory"
+        }
+      }
+    },
+    {
+      "id": "bok_sun",
+      "name": "복순 이모",
+      "level": 6,
+      "images": {
+        "player_win": {
+          "file": "bok_sun/player_win.png",
+          "width": 1254,
+          "height": 1254,
+          "sha256": "0e7609d86ad02639f758b59b87fa6ee0ca0ff30c5c1110294e9327cba89be688",
+          "character_emotion": "defeat"
+        },
+        "player_lose": {
+          "file": "bok_sun/player_lose.png",
+          "width": 1254,
+          "height": 1254,
+          "sha256": "57ba5b91caaff959b4c214c28e9b787bdbe0b12315862843b012b7e2412cb30b",
+          "character_emotion": "victory"
+        }
+      }
+    },
+    {
+      "id": "jin_chef",
+      "name": "진 셰프",
+      "level": 7,
+      "images": {
+        "player_win": {
+          "file": "jin_chef/player_win.png",
+          "width": 1254,
+          "height": 1254,
+          "sha256": "5e09a7672b5a016a25f124accbd4c251843665df29d34ac57fc17285ef61907f",
+          "character_emotion": "defeat"
+        },
+        "player_lose": {
+          "file": "jin_chef/player_lose.png",
+          "width": 1254,
+          "height": 1254,
+          "sha256": "99fc55088db60670009018b3f9e485d0fa4b5be5a0ee2aca4f663bd2734c9561",
+          "character_emotion": "victory"
+        }
+      }
+    },
+    {
+      "id": "kang_coach",
+      "name": "강 코치",
+      "level": 8,
+      "images": {
+        "player_win": {
+          "file": "kang_coach/player_win.png",
+          "width": 1254,
+          "height": 1254,
+          "sha256": "04d3637e8425606ab5b4d48aec38868fa488342311d79d91c9e2627e7acb2296",
+          "character_emotion": "defeat"
+        },
+        "player_lose": {
+          "file": "kang_coach/player_lose.png",
+          "width": 1254,
+          "height": 1254,
+          "sha256": "a4242b4515c81a18699045ce8fdadb6f8f999ad3c7bc6f4be5d2f194211884a5",
+          "character_emotion": "victory"
+        }
+      }
+    },
+    {
+      "id": "park_boss",
+      "name": "박 사장",
+      "level": 9,
+      "images": {
+        "player_win": {
+          "file": "park_boss/player_win.png",
+          "width": 1254,
+          "height": 1254,
+          "sha256": "0e0b3f43358c1b54e2e7c7314adaa1a2d070b28acd4c47c46e8fa99dd0e9ac2c",
+          "character_emotion": "defeat"
+        },
+        "player_lose": {
+          "file": "park_boss/player_lose.png",
+          "width": 1254,
+          "height": 1254,
+          "sha256": "fe0bb6981357dbc25d1f59e8ce28117d4114fc1c89176d2f7591b0e0c374d699",
+          "character_emotion": "victory"
+        }
+      }
+    },
+    {
+      "id": "bae_gentleman",
+      "name": "배 신사",
+      "level": 10,
+      "images": {
+        "player_win": {
+          "file": "bae_gentleman/player_win.png",
+          "width": 1254,
+          "height": 1254,
+          "sha256": "4e1da5c3e5bc45ce33c7fa831a93128c4d29b2b2cf7afb222ad387124f541779",
+          "character_emotion": "defeat"
+        },
+        "player_lose": {
+          "file": "bae_gentleman/player_lose.png",
+          "width": 1254,
+          "height": 1254,
+          "sha256": "0675349bdb02d41bbbce62b80b8088ef0e032fc100a4f8d0143080cc0d53152c",
+          "character_emotion": "victory"
+        }
+      }
+    },
+    {
+      "id": "jang_detective",
+      "name": "장 형사",
+      "level": 11,
+      "images": {
+        "player_win": {
+          "file": "jang_detective/player_win.png",
+          "width": 1254,
+          "height": 1254,
+          "sha256": "133c82bba2a641b02c93a106e55d4d7f5c24182247f27d25ef4b9b11f0e55111",
+          "character_emotion": "defeat"
+        },
+        "player_lose": {
+          "file": "jang_detective/player_lose.png",
+          "width": 1254,
+          "height": 1254,
+          "sha256": "ccf19d063f33827cc749ab1445066f91c03ebba3cc8ed4e0b1c8ee392dc17bae",
+          "character_emotion": "victory"
+        }
+      }
+    },
+    {
+      "id": "hong_player",
+      "name": "홍 여사",
+      "level": 12,
+      "images": {
+        "player_win": {
+          "file": "hong_player/player_win.png",
+          "width": 1254,
+          "height": 1254,
+          "sha256": "3c888b1f1c5aa50bbda8a1647f7b0526db1ec1a969705d62fb36d4a9c8804f32",
+          "character_emotion": "defeat"
+        },
+        "player_lose": {
+          "file": "hong_player/player_lose.png",
+          "width": 1254,
+          "height": 1254,
+          "sha256": "31bc8fbda9886b572870475e82c691d8bf2bcf54064b615ec1aced61bc787846",
+          "character_emotion": "victory"
+        }
+      }
+    },
+    {
+      "id": "yoon_madam",
+      "name": "윤 마담",
+      "level": 13,
+      "images": {
+        "player_win": {
+          "file": "yoon_madam/player_win.png",
+          "width": 1254,
+          "height": 1254,
+          "sha256": "19da2d24eb5fbf3a7dd3b3d36bd44fa2a619c7df1f6b3fb8c0cdd90a8dac211d",
+          "character_emotion": "defeat"
+        },
+        "player_lose": {
+          "file": "yoon_madam/player_lose.png",
+          "width": 1254,
+          "height": 1254,
+          "sha256": "f58dce8c3e3dca983a7c8f731da6a1711d5e1b5ebbbedf52a9b8348c023ab94f",
+          "character_emotion": "victory"
+        }
+      }
+    },
+    {
+      "id": "choi_master",
+      "name": "최 도사",
+      "level": 14,
+      "images": {
+        "player_win": {
+          "file": "choi_master/player_win.png",
+          "width": 1254,
+          "height": 1254,
+          "sha256": "d553813d3b775c0727555b7de9fcac14e2041ef1fad4762cd691538f6537dc78",
+          "character_emotion": "defeat"
+        },
+        "player_lose": {
+          "file": "choi_master/player_lose.png",
+          "width": 1254,
+          "height": 1254,
+          "sha256": "4d425934057359808c3ac01398e881a4b794d1ad5c6fdef0331aadd8853e2565",
+          "character_emotion": "victory"
+        }
+      }
+    },
+    {
+      "id": "wang_queen",
+      "name": "왕언니",
+      "level": 15,
+      "images": {
+        "player_win": {
+          "file": "wang_queen/player_win.png",
+          "width": 1254,
+          "height": 1254,
+          "sha256": "94ce87db17ba466c03fc0c0a533ee23ec54232f607fe7adf8fd8740b56522065",
+          "character_emotion": "defeat"
+        },
+        "player_lose": {
+          "file": "wang_queen/player_lose.png",
+          "width": 1254,
+          "height": 1254,
+          "sha256": "632343371ef9dc5946b3986c84fb894c69ce776fbd3ec32d57c2f729328b60f4",
+          "character_emotion": "victory"
+        }
+      }
+    }
+  ]
+}

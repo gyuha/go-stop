@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "goal": "2D 캐주얼 맞고 게임",
+  "orchestrator": {
+    "workspace": "orchestrator",
+    "provider": "claude",
+    "model": "claude-opus-5-5"
+  },
+  "roles": [
+    {
+      "name": "rules",
+      "provider": "claude",
+      "model": "claude-sonnet-5-5",
+      "folders": [
+        "core",
+        "ai",
+        "data"
+      ],
+      "instructions": "맞고 규칙 엔진(core/rule_engine.gd, scoring.gd, settlement.gd, game_state.gd)과 NPC AI(ai/heuristic.gd, data/ai_weights.json)를 docs/03-game-rules.md·05-npc-ai.md 기준으로 구현·수정한다. UI에 의존하지 않는 순수 로직을 유지하고, 같은 시드로 결과가 재현되도록 RNG 결정성을 지킨다."
+    },
+    {
+      "name": "ui",
+      "provider": "claude",
+      "model": "claude-sonnet-5-5",
+      "folders": [
+        "game",
+        "meta"
+      ],
+      "instructions": "대국 화면(game/match_screen, presenter, views, popups, shaders)과 메타 화면(meta/title, lobby, result, stats, recharge, screen_wipe)의 Godot 씬·GDScript를 담당한다. core의 이벤트와 observation만 읽어 표시하고 규칙 로직은 직접 고치지 않으며, 화면 전환·연출·레이아웃 반응형을 유지한다."
+    },
+    {
+      "name": "art",
+      "provider": "claude",
+      "model": "claude-sonnet-5-5",
+      "folders": [
+        "assets",
+        "tools",
+        "output",
+        "resource"
+      ],
+      "instructions": "화투 카드 스킨, 아바타, 배너, 이펙트, 앱 아이콘, 오디오 등 2D 에셋과 그 생성 스크립트(tools/make_*.py)를 제작·갱신한다. docs/07-ui-ux-and-assets.md의 비주얼 방향을 따르고, 시안은 output/에 두며 승인된 것만 assets/로 옮긴다."
+    },
+    {
+      "name": "platform",
+      "provider": "claude",
+      "model": "claude-sonnet-5-5",
+      "folders": [
+        "services",
+        "android",
+        "addons"
+      ],
+      "instructions": "저장, 지갑·경제, 오디오 서비스, 카드 스킨 서비스, AdMob 광고·Firebase 분석 연동과 Android 빌드 설정을 담당한다. 개발 중에는 Mock 광고 어댑터를 기본으로 두고, docs/06·11·12·10에 맞춰 출시 전환을 준비한다."
+    },
+    {
+      "name": "qa",
+      "provider": "claude",
+      "model": "claude-sonnet-5-5",
+      "folders": [
+        "tests"
+      ],
+      "instructions": "다른 역할의 변경마다 tests/check_all.sh(단위·시뮬레이션·NPC 서열·E2E·스모크·린트·렌더 검사)를 돌려 회귀를 보고하고, 새 규칙·화면에 맞는 GDScript 테스트를 추가한다. 실패는 직접 고치지 않고 담당 역할과 재현 명령을 orchestrator에 보고한다."
+    },
+    {
+      "name": "audio",
+      "provider": "claude",
+      "model": "claude-sonnet-5-5",
+      "folders": [],
+      "instructions": "Designs, generates (with the local stable_audio3 tool) and tunes the game's sound effects and BGM, and keeps volume and mixing consistent across them. All the audio files live in folders other roles own: assets/audio and tools/local/stable_audio3 belong to art, and services/audio_service.gd belongs to platform. So this role delivers audio files and playback wiring specs to the orchestrator, which passes them to those owners, and it checks the results against tests/test_sfx_volume.gd and the effect preview tests."
+    }
+  ]
+}

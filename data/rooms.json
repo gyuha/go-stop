@@ -1,0 +1,92 @@
+[
+ {
+  "level": 1,
+  "id": "lv1",
+  "point": 10,
+  "money": 1000
+ },
+ {
+  "level": 2,
+  "id": "lv2",
+  "point": 20,
+  "money": 2000
+ },
+ {
+  "level": 3,
+  "id": "lv3",
+  "point": 30,
+  "money": 4500
+ },
+ {
+  "level": 4,
+  "id": "lv4",
+  "point": 50,
+  "money": 9000
+ },
+ {
+  "level": 5,
+  "id": "lv5",
+  "point": 100,
+  "money": 18000
+ },
+ {
+  "level": 6,
+  "id": "lv6",
+  "point": 150,
+  "money": 40000
+ },
+ {
+  "level": 7,
+  "id": "lv7",
+  "point": 250,
+  "money": 80000
+ },
+ {
+  "level": 8,
+  "id": "lv8",
+  "point": 400,
+  "money": 160000
+ },
+ {
+  "level": 9,
+  "id": "lv9",
+  "point": 600,
+  "money": 300000
+ },
+ {
+  "level": 10,
+  "id": "lv10",
+  "point": 1000,
+  "money": 600000
+ },
+ {
+  "level": 11,
+  "id": "lv11",
+  "point": 1500,
+  "money": 1100000
+ },
+ {
+  "level": 12,
+  "id": "lv12",
+  "point": 2500,
+  "money": 2100000
+ },
+ {
+  "level": 13,
+  "id": "lv13",
+  "point": 4000,
+  "money": 4100000
+ },
+ {
+  "level": 14,
+  "id": "lv14",
+  "point": 6000,
+  "money": 8000000
+ },
+ {
+  "level": 15,
+  "id": "lv15",
+  "point": 10000,
+  "money": 15000000
+ }
+]

@@ -1,0 +1,401 @@
+{
+  "schema_version": 6,
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "orientation": "portrait",
+    "coordinate_system": "pixels_top_left",
+    "scaling": "uniform_contain",
+    "safe_margins": {
+      "left": 60,
+      "right": 60,
+      "top": 60,
+      "bottom": 30
+    }
+  },
+  "layers": [
+    {
+      "id": "background",
+      "z": 0,
+      "image": "background.png",
+      "x": 0,
+      "y": 0,
+      "width": 1080,
+      "height": 1920,
+      "fit": "cover",
+      "type": "image",
+      "clipping": "canvas_only"
+    },
+    {
+      "id": "choi_master",
+      "z": 13,
+      "image": "characters/choi_master.png",
+      "x": 380,
+      "y": 900,
+      "width": 1000,
+      "height": 1000,
+      "fit": "contain",
+      "type": "image",
+      "clipping": {
+        "type": "rectangle",
+        "coordinate_space": "canvas",
+        "x": 0,
+        "y": 510,
+        "width": 1080,
+        "height": 900
+      },
+      "anchor": "ensemble"
+    },
+    {
+      "id": "park_boss",
+      "z": 10,
+      "image": "characters/park_boss.png",
+      "x": -260,
+      "y": 520,
+      "width": 1050,
+      "height": 1050,
+      "fit": "contain",
+      "type": "image",
+      "clipping": {
+        "type": "rectangle",
+        "coordinate_space": "canvas",
+        "x": 0,
+        "y": 510,
+        "width": 1080,
+        "height": 900
+      },
+      "anchor": "ensemble"
+    },
+    {
+      "id": "bok_sun",
+      "z": 11,
+      "image": "characters/bok_sun.png",
+      "x": 390,
+      "y": 530,
+      "width": 900,
+      "height": 900,
+      "fit": "contain",
+      "type": "image",
+      "clipping": {
+        "type": "rectangle",
+        "coordinate_space": "canvas",
+        "x": 0,
+        "y": 510,
+        "width": 1080,
+        "height": 900
+      },
+      "anchor": "ensemble"
+    },
+    {
+      "id": "kang_coach",
+      "z": 12,
+      "image": "characters/kang_coach.png",
+      "x": -320,
+      "y": 790,
+      "width": 930,
+      "height": 930,
+      "fit": "contain",
+      "type": "image",
+      "clipping": {
+        "type": "rectangle",
+        "coordinate_space": "canvas",
+        "x": 0,
+        "y": 510,
+        "width": 1080,
+        "height": 900
+      },
+      "anchor": "ensemble"
+    },
+    {
+      "id": "wang_queen",
+      "z": 20,
+      "image": "characters/wang_queen.png",
+      "x": 20,
+      "y": 730,
+      "width": 960,
+      "height": 960,
+      "fit": "contain",
+      "type": "image",
+      "clipping": {
+        "type": "rectangle",
+        "coordinate_space": "canvas",
+        "x": 0,
+        "y": 510,
+        "width": 1080,
+        "height": 900
+      },
+      "anchor": "ensemble"
+    },
+    {
+      "id": "title_logo",
+      "z": 30,
+      "image": "title_logo.png",
+      "x": 150,
+      "y": 75,
+      "width": 780,
+      "height": 380,
+      "fit": "contain",
+      "type": "image",
+      "clipping": "canvas_only"
+    },
+    {
+      "id": "subtitle",
+      "z": 31,
+      "type": "text",
+      "text": "혼자 즐기는 맞고",
+      "x": 100,
+      "y": 460,
+      "width": 880,
+      "height": 55,
+      "font_size": 36,
+      "font_weight": "bold",
+      "color": "#FFF3CC",
+      "align": "center",
+      "clipping": "canvas_only"
+    },
+    {
+      "id": "start_button",
+      "z": 40,
+      "image": "buttons/primary.png",
+      "x": 100,
+      "y": 1430,
+      "width": 880,
+      "height": 290,
+      "fit": "contain",
+      "action": "app.go(\"lobby\")",
+      "label": "시작",
+      "visibility_condition": "always",
+      "type": "image",
+      "clipping": "canvas_only"
+    },
+    {
+      "id": "start_label",
+      "z": 41,
+      "type": "text",
+      "text": "시작",
+      "x": 250,
+      "y": 1537,
+      "width": 580,
+      "height": 95,
+      "font_size": 72,
+      "font_weight": "bold",
+      "color": "#FFF3CC",
+      "align": "center",
+      "visibility_condition": "always",
+      "clipping": "canvas_only"
+    },
+    {
+      "id": "stats_button",
+      "z": 44,
+      "image": "buttons/secondary.png",
+      "x": 125,
+      "y": 1685,
+      "width": 390,
+      "height": 130,
+      "fit": "contain",
+      "action": "app.go(\"stats\")",
+      "label": "전적",
+      "visibility_condition": "always",
+      "type": "image",
+      "clipping": "canvas_only"
+    },
+    {
+      "id": "stats_label",
+      "z": 45,
+      "type": "text",
+      "text": "전적",
+      "x": 185,
+      "y": 1726,
+      "width": 270,
+      "height": 55,
+      "font_size": 40,
+      "font_weight": "bold",
+      "color": "#FFF3CC",
+      "align": "center",
+      "visibility_condition": "always",
+      "clipping": "canvas_only"
+    },
+    {
+      "id": "settings_button",
+      "z": 46,
+      "image": "buttons/secondary.png",
+      "x": 565,
+      "y": 1685,
+      "width": 390,
+      "height": 130,
+      "fit": "contain",
+      "action": "app.go(\"settings\")",
+      "label": "설정",
+      "visibility_condition": "always",
+      "type": "image",
+      "clipping": "canvas_only"
+    },
+    {
+      "id": "settings_label",
+      "z": 47,
+      "type": "text",
+      "text": "설정",
+      "x": 625,
+      "y": 1726,
+      "width": 270,
+      "height": 55,
+      "font_size": 40,
+      "font_weight": "bold",
+      "color": "#FFF3CC",
+      "align": "center",
+      "visibility_condition": "always",
+      "clipping": "canvas_only"
+    },
+    {
+      "id": "disclaimer",
+      "z": 60,
+      "type": "text",
+      "text": "이 게임은 실제 돈을 걸거나 딸 수 없으며,\n게임 머니는 현금 가치가 없습니다.",
+      "x": 80,
+      "y": 1820,
+      "width": 920,
+      "height": 80,
+      "font_size": 26,
+      "font_weight": "bold",
+      "color": "#FFF3CC",
+      "align": "center",
+      "clipping": "canvas_only"
+    }
+  ],
+  "notes": [
+    "하단은 첫 줄의 큰 시작 버튼과 둘째 줄 전적·설정 두 버튼으로 구성한다.",
+    "캐릭터는 원본 콘셉트의 박 사장 왼쪽 위, 복순 이모 오른쪽 위, 강 코치 왼쪽 아래, 최 도사 오른쪽 아래, 왕언니 중앙 전경 관계를 복원했다.",
+    "캐릭터 원본 전체 이미지를 종횡비 유지 확대한다. 좌표가 캔버스 밖으로 나갈 수 있으며 공통 사각형 마스크 (0,510,1080,900)로 하체를 잘라 UI 침범을 막는다. 원본 PNG는 변경하지 않는다.",
+    "원점은 왼쪽 위, 단위는 1080×1920 기준 픽셀이다. 정규화는 x,width/1080 및 y,height/1920.",
+    "실제 화면에는 min(너비/1080,높이/1920)로 균등 확대하고 중앙 정렬한다.",
+    "z 오름차순으로 그린다. contain은 비율 유지 중앙 맞춤, cover는 영역 채움이다.",
+    "문구는 별도 Label이다. 부제와 현금 가치 고지를 보존했다.",
+    "두 버튼 텍스처는 동일한 원본 빈 버튼의 바이트이며 배치 크기로 위계를 만든다.",
+    "우리동네 맞고는 임시 이미지 제목이며 확정 게임명이 아니다.",
+    "씬과 게임 로직은 변경하지 않았다."
+  ],
+  "reference": {
+    "image": "title_reference.png",
+    "usage": "원본 생성 콘셉트"
+  },
+  "current_menu_reference": {
+    "image": "current_menu_reference.png",
+    "usage": "사용자가 제공한 기존 메뉴"
+  },
+  "preview": {
+    "image": "preview.png",
+    "usage": "큰 시작 버튼과 전적·설정의 하단 2단 배치 미리보기"
+  },
+  "responsive": {
+    "source": "meta/title.gd::_fit",
+    "breakpoints": {
+      "portrait": "ratio<=0.68: existing1080x1920 layout",
+      "wide_portrait": "0.68<ratio<1.0: logicalheight1920,width1920*ratio; centeredlogo/fullwidthcharacterhero"
+    },
+    "background": "unchanged background cover only",
+    "artwork": "same calibrated head-width ratios in narrow/wide portrait; fullalpha-visible body insidehero; no hard clip",
+    "buttons": "same3actions/labels; keep artwork aspect; buttonhitrect>=75logicalheight at0.5scale; no new actions",
+    "resize": "reset base coordinates/fonts/clips each time before applying mode, including back to portrait",
+    "supported_orientation": "portrait only; no landscape-specific layout"
+  },
+  "character_balance": {
+    "method": "balance face and upper-body appearance using face width; hair volume excluded, pose proportions preserved",
+    "profiles": {
+      "park_boss": {
+        "depth": 0.94,
+        "anchor": [
+          0.22,
+          0.16
+        ],
+        "visible_bounds": [
+          0.23046251993620415,
+          0.003987240829346092,
+          0.569377990430622,
+          0.9904306220095693
+        ],
+        "face_width": 0.19,
+        "face_center": [
+          0.465,
+          0.17
+        ]
+      },
+      "bok_sun": {
+        "depth": 0.94,
+        "anchor": [
+          0.56,
+          0.15
+        ],
+        "visible_bounds": [
+          0.18421052631578946,
+          0.003987240829346092,
+          0.696969696969697,
+          0.9752791068580542
+        ],
+        "face_width": 0.22,
+        "face_center": [
+          0.5,
+          0.25
+        ]
+      },
+      "kang_coach": {
+        "depth": 1.0,
+        "anchor": [
+          0.18,
+          0.48
+        ],
+        "visible_bounds": [
+          0.17065390749601275,
+          0.004784688995215311,
+          0.7256778309409888,
+          0.981658692185008
+        ],
+        "face_width": 0.23,
+        "face_center": [
+          0.53,
+          0.18
+        ]
+      },
+      "wang_queen": {
+        "depth": 1.07,
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "visible_bounds": [
+          0.16905901116427433,
+          0.0,
+          0.7575757575757576,
+          1.0
+        ],
+        "face_width": 0.24,
+        "face_center": [
+          0.48,
+          0.255
+        ]
+      },
+      "choi_master": {
+        "depth": 1.0,
+        "anchor": [
+          0.84,
+          0.4
+        ],
+        "visible_bounds": [
+          0.291866028708134,
+          0.0023923444976076554,
+          0.44657097288676234,
+          0.9896331738437002
+        ],
+        "face_width": 0.16,
+        "face_center": [
+          0.435,
+          0.22
+        ]
+      }
+    },
+    "measurement": "visually annotated approximate facial widths/centers on original1254px art; actual visible bounds from alpha>0.05",
+    "depth": "back0.94/front1.0/queen1.07; face target max/min1.14",
+    "clipping": "disabled; clamp only actual alpha-visible body bounds inside hero, never crop original body",
+    "hero": "Rect2(60,535,design.width-120,850) for supported portrait ratios",
+    "target_face_width": "min(hero.height*0.146,hero.width*0.13)"
+  }
+}

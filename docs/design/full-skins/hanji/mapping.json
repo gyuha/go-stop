@@ -1,0 +1,462 @@
+[
+  {
+    "id": 0,
+    "num": 1,
+    "cardType": 0,
+    "tag": 0,
+    "image": 1,
+    "file": "01.png",
+    "source": "approved-representative"
+  },
+  {
+    "id": 1,
+    "num": 1,
+    "cardType": 2,
+    "tag": 4,
+    "image": 2,
+    "file": "02.png",
+    "source": "image_gen unique cell"
+  },
+  {
+    "id": 2,
+    "num": 1,
+    "cardType": 3,
+    "tag": 0,
+    "image": 3,
+    "file": "03.png",
+    "source": "image_gen unique cell"
+  },
+  {
+    "id": 3,
+    "num": 1,
+    "cardType": 3,
+    "tag": 0,
+    "image": 4,
+    "file": "04.png",
+    "source": "image_gen unique cell"
+  },
+  {
+    "id": 4,
+    "num": 2,
+    "cardType": 1,
+    "tag": 1,
+    "image": 5,
+    "file": "05.png",
+    "source": "image_gen unique cell"
+  },
+  {
+    "id": 5,
+    "num": 2,
+    "cardType": 2,
+    "tag": 4,
+    "image": 6,
+    "file": "06.png",
+    "source": "approved-representative"
+  },
+  {
+    "id": 6,
+    "num": 2,
+    "cardType": 3,
+    "tag": 0,
+    "image": 7,
+    "file": "07.png",
+    "source": "image_gen unique cell"
+  },
+  {
+    "id": 7,
+    "num": 2,
+    "cardType": 3,
+    "tag": 0,
+    "image": 8,
+    "file": "08.png",
+    "source": "image_gen unique cell"
+  },
+  {
+    "id": 8,
+    "num": 3,
+    "cardType": 0,
+    "tag": 0,
+    "image": 9,
+    "file": "09.png",
+    "source": "image_gen unique cell"
+  },
+  {
+    "id": 9,
+    "num": 3,
+    "cardType": 2,
+    "tag": 4,
+    "image": 10,
+    "file": "10.png",
+    "source": "image_gen unique cell"
+  },
+  {
+    "id": 10,
+    "num": 3,
+    "cardType": 3,
+    "tag": 0,
+    "image": 11,
+    "file": "11.png",
+    "source": "image_gen unique cell"
+  },
+  {
+    "id": 11,
+    "num": 3,
+    "cardType": 3,
+    "tag": 0,
+    "image": 12,
+    "file": "12.png",
+    "source": "image_gen unique cell"
+  },
+  {
+    "id": 12,
+    "num": 4,
+    "cardType": 1,
+    "tag": 1,
+    "image": 13,
+    "file": "13.png",
+    "source": "image_gen unique cell"
+  },
+  {
+    "id": 13,
+    "num": 4,
+    "cardType": 2,
+    "tag": 5,
+    "image": 14,
+    "file": "14.png",
+    "source": "image_gen unique cell"
+  },
+  {
+    "id": 14,
+    "num": 4,
+    "cardType": 3,
+    "tag": 0,
+    "image": 15,
+    "file": "15.png",
+    "source": "image_gen unique cell"
+  },
+  {
+    "id": 15,
+    "num": 4,
+    "cardType": 3,
+    "tag": 0,
+    "image": 16,
+    "file": "16.png",
+    "source": "image_gen unique cell"
+  },
+  {
+    "id": 16,
+    "num": 5,
+    "cardType": 1,
+    "tag": 0,
+    "image": 17,
+    "file": "17.png",
+    "source": "approved-representative"
+  },
+  {
+    "id": 17,
+    "num": 5,
+    "cardType": 2,
+    "tag": 5,
+    "image": 18,
+    "file": "18.png",
+    "source": "image_gen unique cell"
+  },
+  {
+    "id": 18,
+    "num": 5,
+    "cardType": 3,
+    "tag": 0,
+    "image": 19,
+    "file": "19.png",
+    "source": "image_gen unique cell"
+  },
+  {
+    "id": 19,
+    "num": 5,
+    "cardType": 3,
+    "tag": 0,
+    "image": 20,
+    "file": "20.png",
+    "source": "image_gen unique cell"
+  },
+  {
+    "id": 20,
+    "num": 6,
+    "cardType": 1,
+    "tag": 0,
+    "image": 21,
+    "file": "21.png",
+    "source": "image_gen unique cell"
+  },
+  {
+    "id": 21,
+    "num": 6,
+    "cardType": 2,
+    "tag": 3,
+    "image": 22,
+    "file": "22.png",
+    "source": "approved-representative"
+  },
+  {
+    "id": 22,
+    "num": 6,
+    "cardType": 3,
+    "tag": 0,
+    "image": 23,
+    "file": "23.png",
+    "source": "image_gen unique cell"
+  },
+  {
+    "id": 23,
+    "num": 6,
+    "cardType": 3,
+    "tag": 0,
+    "image": 24,
+    "file": "24.png",
+    "source": "image_gen unique cell"
+  },
+  {
+    "id": 24,
+    "num": 7,
+    "cardType": 1,
+    "tag": 0,
+    "image": 25,
+    "file": "25.png",
+    "source": "image_gen unique cell"
+  },
+  {
+    "id": 25,
+    "num": 7,
+    "cardType": 2,
+    "tag": 5,
+    "image": 26,
+    "file": "26.png",
+    "source": "image_gen unique cell"
+  },
+  {
+    "id": 26,
+    "num": 7,
+    "cardType": 3,
+    "tag": 0,
+    "image": 27,
+    "file": "27.png",
+    "source": "image_gen unique cell"
+  },
+  {
+    "id": 27,
+    "num": 7,
+    "cardType": 3,
+    "tag": 0,
+    "image": 28,
+    "file": "28.png",
+    "source": "image_gen unique cell"
+  },
+  {
+    "id": 28,
+    "num": 8,
+    "cardType": 0,
+    "tag": 0,
+    "image": 29,
+    "file": "29.png",
+    "source": "approved-representative"
+  },
+  {
+    "id": 29,
+    "num": 8,
+    "cardType": 1,
+    "tag": 1,
+    "image": 30,
+    "file": "30.png",
+    "source": "image_gen unique cell"
+  },
+  {
+    "id": 30,
+    "num": 8,
+    "cardType": 3,
+    "tag": 0,
+    "image": 31,
+    "file": "31.png",
+    "source": "image_gen unique cell"
+  },
+  {
+    "id": 31,
+    "num": 8,
+    "cardType": 3,
+    "tag": 0,
+    "image": 32,
+    "file": "32.png",
+    "source": "image_gen unique cell"
+  },
+  {
+    "id": 32,
+    "num": 9,
+    "cardType": 1,
+    "tag": 6,
+    "image": 33,
+    "file": "33.png",
+    "source": "image_gen unique cell"
+  },
+  {
+    "id": 33,
+    "num": 9,
+    "cardType": 2,
+    "tag": 3,
+    "image": 34,
+    "file": "34.png",
+    "source": "image_gen unique cell"
+  },
+  {
+    "id": 34,
+    "num": 9,
+    "cardType": 3,
+    "tag": 0,
+    "image": 35,
+    "file": "35.png",
+    "source": "image_gen unique cell"
+  },
+  {
+    "id": 35,
+    "num": 9,
+    "cardType": 3,
+    "tag": 0,
+    "image": 36,
+    "file": "36.png",
+    "source": "image_gen unique cell"
+  },
+  {
+    "id": 36,
+    "num": 10,
+    "cardType": 1,
+    "tag": 0,
+    "image": 37,
+    "file": "37.png",
+    "source": "approved-representative"
+  },
+  {
+    "id": 37,
+    "num": 10,
+    "cardType": 2,
+    "tag": 3,
+    "image": 38,
+    "file": "38.png",
+    "source": "image_gen unique cell"
+  },
+  {
+    "id": 38,
+    "num": 10,
+    "cardType": 3,
+    "tag": 0,
+    "image": 39,
+    "file": "39.png",
+    "source": "image_gen unique cell"
+  },
+  {
+    "id": 39,
+    "num": 10,
+    "cardType": 3,
+    "tag": 0,
+    "image": 40,
+    "file": "40.png",
+    "source": "image_gen unique cell"
+  },
+  {
+    "id": 40,
+    "num": 11,
+    "cardType": 0,
+    "tag": 0,
+    "image": 41,
+    "file": "41.png",
+    "source": "image_gen unique cell"
+  },
+  {
+    "id": 41,
+    "num": 11,
+    "cardType": 3,
+    "tag": 2,
+    "image": 42,
+    "file": "42.png",
+    "source": "image_gen unique cell"
+  },
+  {
+    "id": 42,
+    "num": 11,
+    "cardType": 3,
+    "tag": 0,
+    "image": 43,
+    "file": "43.png",
+    "source": "approved-representative"
+  },
+  {
+    "id": 43,
+    "num": 11,
+    "cardType": 3,
+    "tag": 0,
+    "image": 44,
+    "file": "44.png",
+    "source": "image_gen unique cell"
+  },
+  {
+    "id": 44,
+    "num": 12,
+    "cardType": 0,
+    "tag": 7,
+    "image": 45,
+    "file": "45.png",
+    "source": "approved-representative"
+  },
+  {
+    "id": 45,
+    "num": 12,
+    "cardType": 1,
+    "tag": 0,
+    "image": 46,
+    "file": "46.png",
+    "source": "image_gen unique cell"
+  },
+  {
+    "id": 46,
+    "num": 12,
+    "cardType": 2,
+    "tag": 0,
+    "image": 47,
+    "file": "47.png",
+    "source": "image_gen unique cell"
+  },
+  {
+    "id": 47,
+    "num": 12,
+    "cardType": 3,
+    "tag": 2,
+    "image": 48,
+    "file": "48.png",
+    "source": "image_gen unique cell"
+  },
+  {
+    "id": 48,
+    "num": 13,
+    "cardType": 3,
+    "tag": 8,
+    "image": 49,
+    "file": "49.png",
+    "source": "image_gen generated-bonusfix.png",
+    "visible_label": "2 + BONUS"
+  },
+  {
+    "id": 49,
+    "num": 13,
+    "cardType": 3,
+    "tag": 8,
+    "image": 50,
+    "file": "50.png",
+    "source": "image_gen generated-bonusfix.png",
+    "visible_label": "2 + BONUS"
+  },
+  {
+    "file": "51.png",
+    "meaning": "bomb dummy"
+  },
+  {
+    "file": "back.png",
+    "meaning": "card back"
+  }
+]
