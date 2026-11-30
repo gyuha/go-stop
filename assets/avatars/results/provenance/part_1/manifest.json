@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "perspective": "human_player",
+  "states": {
+    "player_win": "Human player wins; show opponent defeat pose.",
+    "player_lose": "Human player loses; show opponent victory pose."
+  },
+  "draw_policy": "No draw pose in this pack. Use original neutral avatar or hide outcome-specific pose.",
+  "characters": [
+    {
+      "id": "min_jun",
+      "name": "민준",
+      "level": 1,
+      "images": {
+        "player_win": {
+          "file": "min_jun/player_win.png",
+          "width": 1254,
+          "height": 1254,
+          "sha256": "399c95e8d3448d9e4f0b1fca72b5f914fa7b82de2cfac119910d9394acd798fd",
+          "character_emotion": "defeat"
+        },
+        "player_lose": {
+          "file": "min_jun/player_lose.png",
+          "width": 1254,
+          "height": 1254,
+          "sha256": "751370f8bbaccf443f4a2bac3cda256b2b9decf162bc30c2d4a8f4fae82ec2bb",
+          "character_emotion": "victory"
+        }
+      }
+    },
+    {
+      "id": "lee_professor",
+      "name": "이 교수",
+      "level": 2,
+      "images": {
+        "player_win": {
+          "file": "lee_professor/player_win.png",
+          "width": 1254,
+          "height": 1254,
+          "sha256": "00ef0347d7e506fa9258b11bb5888965214b2f7ee11d36527b2693c792c0180a",
+          "character_emotion": "defeat"
+        },
+        "player_lose": {
+          "file": "lee_professor/player_lose.png",
+          "width": 1254,
+          "height": 1254,
+          "sha256": "b04d82e2f4ef2bd89b8ffb839ed26d808066abd86aae6f69dab528262001618b",
+          "character_emotion": "victory"
+        }
+      }
+    },
+    {
+      "id": "na_rocker",
+      "name": "나 로커",
+      "level": 3,
+      "images": {
+        "player_win": {
+          "file": "na_rocker/player_win.png",
+          "width": 1254,
+          "height": 1254,
+          "sha256": "2fdcb3c6f895612a0eb2acfc4c507898c352dfb1e1af141331d601a989f89941",
+          "character_emotion": "defeat"
+        },
+        "player_lose": {
+          "file": "na_rocker/player_lose.png",
+          "width": 1254,
+          "height": 1254,
+          "sha256": "24f16db205ef490c2c123398701718ed95675455154f9f4ef436a4f7fa08d627",
+          "character_emotion": "victory"
+        }
+      }
+    },
+    {
+      "id": "oh_driver",
+      "name": "오 기사",
+      "level": 4,
+      "images": {
+        "player_win": {
+          "file": "oh_driver/player_win.png",
+          "width": 1254,
+          "height": 1254,
+          "sha256": "d6a2e988dbcb8ab2f0ba8222b21dc5a68ae73676511d8e0b4905b88c328eb60b",
+          "character_emotion": "defeat"
+        },
+        "player_lose": {
+          "file": "oh_driver/player_lose.png",
+          "width": 1254,
+          "height": 1254,
+          "sha256": "5ba0db67a9c2aa6a63c2f4ba3f3666eabec5d31e9afbf0be69e8b32d6c182d9c",
+          "character_emotion": "victory"
+        }
+      }
+    },
+    {
+      "id": "sun_hee",
+      "name": "선희",
+      "level": 5,
+      "images": {
+        "player_win": {
+          "file": "sun_hee/player_win.png",
+          "width": 1254,
+          "height": 1254,
+          "sha256": "5d9bfe5bce11c7abee6b371640c3733f34411871843c2a881c858fd804607d4b",
+          "character_emotion": "defeat"
+        },
+        "player_lose": {
+          "file": "sun_hee/player_lose.png",
+          "width": 1254,
+          "height": 1254,
+          "sha256": "2c3df77ff59da9659937f9a567167436f35a5092375e7dc15783f38c044be5b7",
+          "character_emotion": "victory"
+        }
+      }
+    }
+  ]
+}

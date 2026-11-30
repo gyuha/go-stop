@@ -1,0 +1,1274 @@
+{
+  "schema_version": 1,
+  "coordinate_system": "1080x1920_result_design",
+  "face_target_width": 140,
+  "poses": {
+    "min_jun": {
+      "player_win": {
+        "image": "res://assets/avatars/results/min_jun/player_win.png",
+        "rect": [
+          398.104,
+          182.804,
+          921.094,
+          921.094
+        ],
+        "face_rect": [
+          780.0,
+          329.839,
+          140.0,
+          140.0
+        ],
+        "source_alpha_bounds": [
+          280,
+          14,
+          820,
+          1208
+        ],
+        "source_face_rect": [
+          585.39,
+          196.384,
+          187.669,
+          187.669
+        ],
+        "scale": 0.74599,
+        "ui_face_rect": [
+          212.281,
+          81.731,
+          77.82,
+          77.82
+        ],
+        "ui_alpha_bounds": [
+          85,
+          4,
+          342,
+          504
+        ],
+        "ui_pixel_scale": 1.79901
+      },
+      "player_lose": {
+        "image": "res://assets/avatars/results/min_jun/player_lose.png",
+        "rect": [
+          262.784,
+          180.215,
+          1001.984,
+          1001.984
+        ],
+        "face_rect": [
+          780.0,
+          284.349,
+          140.0,
+          140.0
+        ],
+        "source_alpha_bounds": [
+          273,
+          6,
+          738,
+          1234
+        ],
+        "source_face_rect": [
+          655.989,
+          126.925,
+          186.12,
+          186.12
+        ],
+        "scale": 0.7522,
+        "ui_face_rect": [
+          264.29,
+          53.211,
+          71.538,
+          71.538
+        ],
+        "ui_alpha_bounds": [
+          105,
+          5,
+          301,
+          503
+        ],
+        "ui_pixel_scale": 1.957
+      }
+    },
+    "lee_professor": {
+      "player_win": {
+        "image": "res://assets/avatars/results/lee_professor/player_win.png",
+        "rect": [
+          591.741,
+          187.111,
+          587.652,
+          587.652
+        ],
+        "face_rect": [
+          780.0,
+          265.0,
+          140.0,
+          140.0
+        ],
+        "source_alpha_bounds": [
+          151,
+          41,
+          984,
+          1189
+        ],
+        "source_face_rect": [
+          422.511,
+          189.256,
+          288.212,
+          288.212
+        ],
+        "scale": 0.48575,
+        "ui_face_rect": [
+          164.023,
+          67.862,
+          121.977,
+          121.977
+        ],
+        "ui_alpha_bounds": [
+          48,
+          5,
+          416,
+          502
+        ],
+        "ui_pixel_scale": 1.14776
+      },
+      "player_lose": {
+        "image": "res://assets/avatars/results/lee_professor/player_lose.png",
+        "rect": [
+          558.806,
+          209.208,
+          585.8,
+          585.8
+        ],
+        "face_rect": [
+          780.0,
+          265.0,
+          140.0,
+          140.0
+        ],
+        "source_alpha_bounds": [
+          145,
+          39,
+          1008,
+          1198
+        ],
+        "source_face_rect": [
+          491.603,
+          148.577,
+          291.345,
+          291.345
+        ],
+        "scale": 0.48053,
+        "ui_face_rect": [
+          193.327,
+          48.763,
+          122.363,
+          122.363
+        ],
+        "ui_alpha_bounds": [
+          44,
+          5,
+          423,
+          503
+        ],
+        "ui_pixel_scale": 1.14414
+      }
+    },
+    "na_rocker": {
+      "player_win": {
+        "image": "res://assets/avatars/results/na_rocker/player_win.png",
+        "rect": [
+          537.357,
+          183.695,
+          807.015,
+          807.015
+        ],
+        "face_rect": [
+          780.0,
+          319.918,
+          140.0,
+          140.0
+        ],
+        "source_alpha_bounds": [
+          191,
+          32,
+          950,
+          1195
+        ],
+        "source_face_rect": [
+          428.816,
+          230.366,
+          206.331,
+          206.331
+        ],
+        "scale": 0.67852,
+        "ui_face_rect": [
+          153.942,
+          86.425,
+          88.821,
+          88.821
+        ],
+        "ui_alpha_bounds": [
+          55,
+          4,
+          401,
+          504
+        ],
+        "ui_pixel_scale": 1.5762
+      },
+      "player_lose": {
+        "image": "res://assets/avatars/results/na_rocker/player_lose.png",
+        "rect": [
+          285.001,
+          182.931,
+          904.832,
+          904.832
+        ],
+        "face_rect": [
+          660.0,
+          316.229,
+          140.0,
+          140.0
+        ],
+        "source_alpha_bounds": [
+          185,
+          24,
+          904,
+          1205
+        ],
+        "source_face_rect": [
+          537.253,
+          202.053,
+          179.822,
+          179.822
+        ],
+        "scale": 0.77855,
+        "ui_face_rect": [
+          212.194,
+          75.427,
+          79.219,
+          79.219
+        ],
+        "ui_alpha_bounds": [
+          67,
+          4,
+          378,
+          504
+        ],
+        "ui_pixel_scale": 1.76725
+      }
+    },
+    "oh_driver": {
+      "player_win": {
+        "image": "res://assets/avatars/results/oh_driver/player_win.png",
+        "rect": [
+          492.496,
+          205.748,
+          684.198,
+          684.198
+        ],
+        "face_rect": [
+          780.0,
+          265.0,
+          140.0,
+          140.0
+        ],
+        "source_alpha_bounds": [
+          152,
+          30,
+          973,
+          1176
+        ],
+        "source_face_rect": [
+          524.269,
+          120.967,
+          262.262,
+          262.262
+        ],
+        "scale": 0.53382,
+        "ui_face_rect": [
+          215.145,
+          44.339,
+          104.765,
+          104.765
+        ],
+        "ui_alpha_bounds": [
+          47,
+          4,
+          417,
+          504
+        ],
+        "ui_pixel_scale": 1.33633
+      },
+      "player_lose": {
+        "image": "res://assets/avatars/results/oh_driver/player_lose.png",
+        "rect": [
+          444.054,
+          191.611,
+          733.245,
+          733.245
+        ],
+        "face_rect": [
+          780.0,
+          265.0,
+          140.0,
+          140.0
+        ],
+        "source_alpha_bounds": [
+          170,
+          20,
+          943,
+          1164
+        ],
+        "source_face_rect": [
+          592.355,
+          125.535,
+          229.059,
+          229.059
+        ],
+        "scale": 0.6112,
+        "ui_face_rect": [
+          234.58,
+          51.245,
+          97.757,
+          97.757
+        ],
+        "ui_alpha_bounds": [
+          52,
+          5,
+          408,
+          503
+        ],
+        "ui_pixel_scale": 1.43212
+      }
+    },
+    "sun_hee": {
+      "player_win": {
+        "image": "res://assets/avatars/results/sun_hee/player_win.png",
+        "rect": [
+          368.024,
+          183.664,
+          811.002,
+          811.002
+        ],
+        "face_rect": [
+          780.0,
+          314.913,
+          140.0,
+          140.0
+        ],
+        "source_alpha_bounds": [
+          111,
+          30,
+          1037,
+          1184
+        ],
+        "source_face_rect": [
+          637.947,
+          214.813,
+          210.506,
+          210.506
+        ],
+        "scale": 0.66507,
+        "ui_face_rect": [
+          260.088,
+          82.86,
+          88.385,
+          88.385
+        ],
+        "ui_alpha_bounds": [
+          35,
+          4,
+          441,
+          504
+        ],
+        "ui_pixel_scale": 1.58399
+      },
+      "player_lose": {
+        "image": "res://assets/avatars/results/sun_hee/player_lose.png",
+        "rect": [
+          378.072,
+          181.643,
+          855.771,
+          855.771
+        ],
+        "face_rect": [
+          780.0,
+          307.296,
+          140.0,
+          140.0
+        ],
+        "source_alpha_bounds": [
+          130,
+          19,
+          1044,
+          1214
+        ],
+        "source_face_rect": [
+          617.158,
+          199.423,
+          193.972,
+          193.972
+        ],
+        "scale": 0.72175,
+        "ui_face_rect": [
+          240.47,
+          75.177,
+          83.761,
+          83.761
+        ],
+        "ui_alpha_bounds": [
+          39,
+          5,
+          433,
+          503
+        ],
+        "ui_pixel_scale": 1.67143
+      }
+    },
+    "bok_sun": {
+      "player_win": {
+        "image": "res://assets/avatars/results/bok_sun/player_win.png",
+        "rect": [
+          432.599,
+          180.937,
+          928.006,
+          928.006
+        ],
+        "face_rect": [
+          780.0,
+          310.543,
+          140.0,
+          140.0
+        ],
+        "source_alpha_bounds": [
+          399,
+          25,
+          507,
+          1210
+        ],
+        "source_face_rect": [
+          495.873,
+          185.988,
+          190.084,
+          190.084
+        ],
+        "scale": 0.73651,
+        "ui_face_rect": [
+          191.668,
+          71.506,
+          77.241,
+          77.241
+        ],
+        "ui_alpha_bounds": [
+          150,
+          5,
+          211,
+          503
+        ],
+        "ui_pixel_scale": 1.81251
+      },
+      "player_lose": {
+        "image": "res://assets/avatars/results/bok_sun/player_lose.png",
+        "rect": [
+          327.808,
+          182.219,
+          995.949,
+          995.949
+        ],
+        "face_rect": [
+          760.0,
+          292.415,
+          140.0,
+          140.0
+        ],
+        "source_alpha_bounds": [
+          314,
+          20,
+          621,
+          1215
+        ],
+        "source_face_rect": [
+          545.868,
+          152.386,
+          168.063,
+          168.063
+        ],
+        "scale": 0.83302,
+        "ui_face_rect": [
+          222.182,
+          56.65,
+          71.972,
+          71.972
+        ],
+        "ui_alpha_bounds": [
+          127,
+          4,
+          258,
+          504
+        ],
+        "ui_pixel_scale": 1.94521
+      }
+    },
+    "jin_chef": {
+      "player_win": {
+        "image": "res://assets/avatars/results/jin_chef/player_win.png",
+        "rect": [
+          389.614,
+          178.366,
+          1191.3,
+          1191.3
+        ],
+        "face_rect": [
+          791.244,
+          388.418,
+          117.511,
+          117.511
+        ],
+        "source_alpha_bounds": [
+          355,
+          4,
+          694,
+          1208
+        ],
+        "source_face_rect": [
+          502.928,
+          210.973,
+          120.747,
+          120.747
+        ],
+        "scale": 0.95,
+        "ui_face_rect": [
+          172.614,
+          90.277,
+          50.504,
+          50.504
+        ],
+        "ui_alpha_bounds": [
+          111,
+          5,
+          289,
+          503
+        ],
+        "ui_pixel_scale": 2.32676
+      },
+      "player_lose": {
+        "image": "res://assets/avatars/results/jin_chef/player_lose.png",
+        "rect": [
+          322.141,
+          180.693,
+          1191.3,
+          1191.3
+        ],
+        "face_rect": [
+          783.351,
+          343.857,
+          133.298,
+          133.298
+        ],
+        "source_alpha_bounds": [
+          267,
+          4,
+          806,
+          1230
+        ],
+        "source_face_rect": [
+          533.439,
+          167.014,
+          138.131,
+          138.131
+        ],
+        "scale": 0.95,
+        "ui_face_rect": [
+          198.22,
+          70.125,
+          57.289,
+          57.289
+        ],
+        "ui_alpha_bounds": [
+          91,
+          4,
+          330,
+          503
+        ],
+        "ui_pixel_scale": 2.32676
+      }
+    },
+    "kang_coach": {
+      "player_win": {
+        "image": "res://assets/avatars/results/kang_coach/player_win.png",
+        "rect": [
+          523.219,
+          213.275,
+          623.214,
+          623.214
+        ],
+        "face_rect": [
+          790.0,
+          275.0,
+          120.0,
+          120.0
+        ],
+        "source_alpha_bounds": [
+          178,
+          34,
+          936,
+          1156
+        ],
+        "source_face_rect": [
+          560.543,
+          144.006,
+          226.272,
+          226.272
+        ],
+        "scale": 0.61872,
+        "ui_face_rect": [
+          219.173,
+          50.71,
+          98.586,
+          98.586
+        ],
+        "ui_alpha_bounds": [
+          52,
+          4,
+          408,
+          504
+        ],
+        "ui_pixel_scale": 1.21721
+      },
+      "player_lose": {
+        "image": "res://assets/avatars/results/kang_coach/player_lose.png",
+        "rect": [
+          368.629,
+          216.752,
+          1040.82,
+          1040.82
+        ],
+        "face_rect": [
+          843.235,
+          278.235,
+          113.529,
+          113.529
+        ],
+        "source_alpha_bounds": [
+          304,
+          18,
+          675,
+          1211
+        ],
+        "source_face_rect": [
+          592.372,
+          83.998,
+          129.81,
+          129.81
+        ],
+        "scale": 0.95,
+        "ui_face_rect": [
+          233.468,
+          30.245,
+          55.847,
+          55.847
+        ],
+        "ui_alpha_bounds": [
+          116,
+          4,
+          280,
+          504
+        ],
+        "ui_pixel_scale": 2.03285
+      }
+    },
+    "park_boss": {
+      "player_win": {
+        "image": "res://assets/avatars/results/park_boss/player_win.png",
+        "rect": [
+          408.8,
+          181.88,
+          1039.351,
+          1039.351
+        ],
+        "face_rect": [
+          780.0,
+          277.369,
+          140.0,
+          140.0
+        ],
+        "source_alpha_bounds": [
+          303,
+          9,
+          679,
+          1224
+        ],
+        "source_face_rect": [
+          458.204,
+          109.858,
+          184.716,
+          184.716
+        ],
+        "scale": 0.75792,
+        "ui_face_rect": [
+          182.859,
+          47.039,
+          68.966,
+          68.966
+        ],
+        "ui_alpha_bounds": [
+          116,
+          4,
+          280,
+          504
+        ],
+        "ui_pixel_scale": 2.02998
+      },
+      "player_lose": {
+        "image": "res://assets/avatars/results/park_boss/player_lose.png",
+        "rect": [
+          347.919,
+          187.408,
+          1191.3,
+          1191.3
+        ],
+        "face_rect": [
+          785.073,
+          270.073,
+          129.854,
+          129.854
+        ],
+        "source_alpha_bounds": [
+          290,
+          8,
+          738,
+          1225
+        ],
+        "source_face_rect": [
+          495.484,
+          88.911,
+          131.989,
+          131.989
+        ],
+        "scale": 0.95,
+        "ui_face_rect": [
+          187.881,
+          35.528,
+          55.809,
+          55.809
+        ],
+        "ui_alpha_bounds": [
+          105,
+          4,
+          302,
+          503
+        ],
+        "ui_pixel_scale": 2.32676
+      }
+    },
+    "bae_gentleman": {
+      "player_win": {
+        "image": "res://assets/avatars/results/bae_gentleman/player_win.png",
+        "rect": [
+          393.916,
+          181.428,
+          1097.25,
+          1097.25
+        ],
+        "face_rect": [
+          801.85,
+          300.676,
+          96.3,
+          96.3
+        ],
+        "source_alpha_bounds": [
+          384,
+          10,
+          502,
+          1224
+        ],
+        "source_face_rect": [
+          484.871,
+          136.362,
+          96.194,
+          96.194
+        ],
+        "scale": 0.875,
+        "ui_face_rect": [
+          190.35,
+          55.644,
+          44.935,
+          44.935
+        ],
+        "ui_alpha_bounds": [
+          153,
+          4,
+          206,
+          503
+        ],
+        "ui_pixel_scale": 2.14307
+      },
+      "player_lose": {
+        "image": "res://assets/avatars/results/bae_gentleman/player_lose.png",
+        "rect": [
+          313.094,
+          202.984,
+          1097.25,
+          1097.25
+        ],
+        "face_rect": [
+          853.272,
+          288.272,
+          93.456,
+          93.456
+        ],
+        "source_alpha_bounds": [
+          296,
+          8,
+          605,
+          1232
+        ],
+        "source_face_rect": [
+          574.399,
+          95.745,
+          117.268,
+          117.268
+        ],
+        "scale": 0.875,
+        "ui_face_rect": [
+          252.058,
+          39.797,
+          43.609,
+          43.609
+        ],
+        "ui_alpha_bounds": [
+          132,
+          4,
+          248,
+          504
+        ],
+        "ui_pixel_scale": 2.14307
+      }
+    },
+    "jang_detective": {
+      "player_win": {
+        "image": "res://assets/avatars/results/jang_detective/player_win.png",
+        "rect": [
+          544.85,
+          183.996,
+          768.449,
+          768.449
+        ],
+        "face_rect": [
+          780.0,
+          303.521,
+          140.0,
+          140.0
+        ],
+        "source_alpha_bounds": [
+          135,
+          11,
+          1027,
+          1211
+        ],
+        "source_face_rect": [
+          410.08,
+          186.669,
+          222.433,
+          222.433
+        ],
+        "scale": 0.6294,
+        "ui_face_rect": [
+          156.675,
+          79.637,
+          93.279,
+          93.279
+        ],
+        "ui_alpha_bounds": [
+          43,
+          4,
+          426,
+          504
+        ],
+        "ui_pixel_scale": 1.50088
+      },
+      "player_lose": {
+        "image": "res://assets/avatars/results/jang_detective/player_lose.png",
+        "rect": [
+          365.635,
+          183.356,
+          850.411,
+          850.411
+        ],
+        "face_rect": [
+          680.0,
+          315.218,
+          140.0,
+          140.0
+        ],
+        "source_alpha_bounds": [
+          97,
+          11,
+          1090,
+          1213
+        ],
+        "source_face_rect": [
+          478.161,
+          191.247,
+          202.973,
+          202.973
+        ],
+        "scale": 0.68975,
+        "ui_face_rect": [
+          189.267,
+          79.389,
+          84.289,
+          84.289
+        ],
+        "ui_alpha_bounds": [
+          29,
+          4,
+          453,
+          504
+        ],
+        "ui_pixel_scale": 1.66096
+      }
+    },
+    "hong_player": {
+      "player_win": {
+        "image": "res://assets/avatars/results/hong_player/player_win.png",
+        "rect": [
+          407.534,
+          182.821,
+          918.936,
+          918.936
+        ],
+        "face_rect": [
+          780.0,
+          317.932,
+          140.0,
+          140.0
+        ],
+        "source_alpha_bounds": [
+          243,
+          10,
+          827,
+          1217
+        ],
+        "source_face_rect": [
+          540.882,
+          187.547,
+          185.302,
+          185.302
+        ],
+        "scale": 0.75552,
+        "ui_face_rect": [
+          207.525,
+          75.279,
+          78.003,
+          78.003
+        ],
+        "ui_alpha_bounds": [
+          85,
+          4,
+          342,
+          504
+        ],
+        "ui_pixel_scale": 1.7948
+      },
+      "player_lose": {
+        "image": "res://assets/avatars/results/hong_player/player_lose.png",
+        "rect": [
+          342.631,
+          182.117,
+          1009.051,
+          1009.051
+        ],
+        "face_rect": [
+          750.0,
+          398.171,
+          140.0,
+          140.0
+        ],
+        "source_alpha_bounds": [
+          310,
+          16,
+          731,
+          1211
+        ],
+        "source_face_rect": [
+          558.25,
+          274.846,
+          167.07,
+          167.07
+        ],
+        "scale": 0.83797,
+        "ui_face_rect": [
+          206.702,
+          109.628,
+          71.037,
+          71.037
+        ],
+        "ui_alpha_bounds": [
+          104,
+          4,
+          304,
+          503
+        ],
+        "ui_pixel_scale": 1.9708
+      }
+    },
+    "yoon_madam": {
+      "player_win": {
+        "image": "res://assets/avatars/results/yoon_madam/player_win.png",
+        "rect": [
+          327.115,
+          180.693,
+          1191.3,
+          1191.3
+        ],
+        "face_rect": [
+          784.072,
+          292.629,
+          131.857,
+          131.857
+        ],
+        "source_alpha_bounds": [
+          490,
+          9,
+          393,
+          1234
+        ],
+        "source_face_rect": [
+          540.369,
+          116.839,
+          138.791,
+          138.791
+        ],
+        "scale": 0.95,
+        "ui_face_rect": [
+          196.392,
+          48.108,
+          56.67,
+          56.67
+        ],
+        "ui_alpha_bounds": [
+          176,
+          4,
+          160,
+          504
+        ],
+        "ui_pixel_scale": 2.32676
+      },
+      "player_lose": {
+        "image": "res://assets/avatars/results/yoon_madam/player_lose.png",
+        "rect": [
+          353.944,
+          182.474,
+          1191.3,
+          1191.3
+        ],
+        "face_rect": [
+          785.861,
+          270.861,
+          128.278,
+          128.278
+        ],
+        "source_alpha_bounds": [
+          350,
+          10,
+          655,
+          1225
+        ],
+        "source_face_rect": [
+          506.475,
+          92.68,
+          133.42,
+          133.42
+        ],
+        "scale": 0.95,
+        "ui_face_rect": [
+          185.63,
+          37.987,
+          55.131,
+          55.131
+        ],
+        "ui_alpha_bounds": [
+          122,
+          4,
+          268,
+          504
+        ],
+        "ui_pixel_scale": 2.32676
+      }
+    },
+    "choi_master": {
+      "player_win": {
+        "image": "res://assets/avatars/results/choi_master/player_win.png",
+        "rect": [
+          304.799,
+          180.693,
+          1191.3,
+          1191.3
+        ],
+        "face_rect": [
+          786.347,
+          330.4,
+          127.307,
+          127.307
+        ],
+        "source_alpha_bounds": [
+          303,
+          9,
+          645,
+          1230
+        ],
+        "source_face_rect": [
+          497.979,
+          170.459,
+          127.87,
+          127.87
+        ],
+        "scale": 0.95,
+        "ui_face_rect": [
+          206.961,
+          64.342,
+          54.714,
+          54.714
+        ],
+        "ui_alpha_bounds": [
+          124,
+          4,
+          264,
+          504
+        ],
+        "ui_pixel_scale": 2.32676
+      },
+      "player_lose": {
+        "image": "res://assets/avatars/results/choi_master/player_lose.png",
+        "rect": [
+          300.498,
+          181.673,
+          1065.9,
+          1065.9
+        ],
+        "face_rect": [
+          706.519,
+          320.467,
+          96.962,
+          96.962
+        ],
+        "source_alpha_bounds": [
+          348,
+          13,
+          580,
+          1226
+        ],
+        "source_face_rect": [
+          491.805,
+          163.391,
+          115.026,
+          115.026
+        ],
+        "scale": 0.95,
+        "ui_face_rect": [
+          195.03,
+          66.669,
+          46.575,
+          46.575
+        ],
+        "ui_alpha_bounds": [
+          137,
+          4,
+          238,
+          504
+        ],
+        "ui_pixel_scale": 2.08184
+      }
+    },
+    "wang_queen": {
+      "player_win": {
+        "image": "res://assets/avatars/results/wang_queen/player_win.png",
+        "rect": [
+          460.539,
+          184.085,
+          757.141,
+          757.141
+        ],
+        "face_rect": [
+          780.0,
+          316.971,
+          140.0,
+          140.0
+        ],
+        "source_alpha_bounds": [
+          195,
+          28,
+          872,
+          1214
+        ],
+        "source_face_rect": [
+          548.755,
+          246.949,
+          201.398,
+          201.398
+        ],
+        "scale": 0.69514,
+        "ui_face_rect": [
+          216.029,
+          89.862,
+          94.672,
+          94.672
+        ],
+        "ui_alpha_bounds": [
+          75,
+          4,
+          362,
+          504
+        ],
+        "ui_pixel_scale": 1.47879
+      },
+      "player_lose": {
+        "image": "res://assets/avatars/results/wang_queen/player_lose.png",
+        "rect": [
+          481.558,
+          183.85,
+          787.263,
+          787.263
+        ],
+        "face_rect": [
+          750.0,
+          326.421,
+          140.0,
+          140.0
+        ],
+        "source_alpha_bounds": [
+          202,
+          10,
+          936,
+          1227
+        ],
+        "source_face_rect": [
+          465.909,
+          215.448,
+          234.366,
+          234.366
+        ],
+        "scale": 0.59736,
+        "ui_face_rect": [
+          174.582,
+          92.722,
+          91.05,
+          91.05
+        ],
+        "ui_alpha_bounds": [
+          64,
+          4,
+          384,
+          504
+        ],
+        "ui_pixel_scale": 1.53762
+      }
+    }
+  },
+  "pose_clipping": [
+    600,
+    170,
+    480,
+    620
+  ],
+  "calibration_texture_size": 512
+}

@@ -1,0 +1,59 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+OpenGL API 4.1 Metal - 91.7 - Compatibility - Using Device: Apple - Apple M5
+
+MEASURE 01_start hand=0.19 gap=0.00 floor=0.07 bg=(0.1095, 0.3756, 0.3542, 1.0) bar=(0.0958, 0.1339, 0.1361, 1.0)
+MEASURE 01_start topleft=0.00
+MEASURE 02_mid hand=0.17 gap=0.00 floor=0.10 bg=(0.1095, 0.3756, 0.3542, 1.0) bar=(0.0958, 0.1339, 0.1361, 1.0)
+MEASURE 02_mid oppcap=0.13 mycap=0.07
+MEASURE 03_hints hand=0.23 gap=0.00 floor=0.04 bg=(0.1095, 0.3756, 0.3542, 1.0) bar=(0.0958, 0.1339, 0.1361, 1.0)
+MEASURE 03_hints oppcap=0.12 mycap=0.03
+RENDER-ERROR 03_hints: 내 획득패 구역에 카드가 없음 (0.03)
+MEASURE 03_hints red_tag=145 orange_tag=367 stamp=211
+MEASURE 04_select_floor popup_box=[P: (0.044444, 0.341667), S: (0.911111, 0.316667)]
+MEASURE 04_select_floor card_ratio=0.17 green=0
+MEASURE 05_kookjin popup_box=[P: (0.044444, 0.304167), S: (0.911111, 0.389583)]
+MEASURE 05_kookjin green=1061 red=2201
+MEASURE 06_result popup_box=[P: (0.044444, 0.275), S: (0.911111, 0.447917)]
+MEASURE 06_result gold=1593 green=2721
+MEASURE anim_01_windup strip_before=0.00 strip_now=0.46 pos=(4.0, 1051.0) scale=(1.2, 1.2)
+MEASURE anim sharp_fly=0.1134 sharp_still=0.1564 ratio=0.73 blur=1.050 dust_now=0.889 dust_after=0.744
+MEASURE 10_deal hand empty=0.00 mid=0.08 end=0.19 floor mid=0.03 end=0.07 blurred=5 visible_off_deck=18
+MEASURE 07_lobby lv1 locked=false ink=0.25 lum=0.221
+MEASURE 07_lobby lv2 locked=false ink=0.46 lum=0.326
+MEASURE 07_lobby lv3 locked=false ink=0.32 lum=0.215
+MEASURE 07_lobby lv4 locked=false ink=0.54 lum=0.269
+MEASURE 07_lobby lv5 locked=false ink=0.45 lum=0.252
+MEASURE 07_lobby lv6 locked=false ink=0.39 lum=0.230
+MEASURE 07_lobby gap_spill=0.000
+MEASURE 07_lobby detail_ink=0.92
+MEASURE 07_lobby start_red=2176
+MEASURE select_01_grid lv4 locked=false ink=0.52 lum=0.265
+MEASURE select_01_grid lv5 locked=false ink=0.44 lum=0.250
+MEASURE select_01_grid lv6 locked=false ink=0.37 lum=0.227
+MEASURE select_01_grid lv7 locked=false ink=0.24 lum=0.216
+MEASURE select_01_grid lv8 locked=true ink=0.37 lum=0.204
+MEASURE select_01_grid lv9 locked=true ink=0.21 lum=0.199
+MEASURE select_01_grid lv8 same-card lum locked=0.204 open=0.260
+MEASURE select_01_grid gap_spill=0.000
+MEASURE select_01_grid detail_ink=0.92
+MEASURE select_02_detail lv4 locked=false ink=0.52 lum=0.265
+MEASURE select_02_detail lv5 locked=false ink=0.44 lum=0.250
+MEASURE select_02_detail lv6 locked=false ink=0.37 lum=0.227
+MEASURE select_02_detail lv7 locked=false ink=0.24 lum=0.216
+MEASURE select_02_detail lv8 locked=true ink=0.39 lum=0.221
+MEASURE select_02_detail lv9 locked=true ink=0.21 lum=0.199
+MEASURE select_02_detail gap_spill=0.000
+MEASURE select_02_detail detail_ink=0.96
+MEASURE select_02_detail start_red=3 alpha=0.45
+MEASURE 08_title gold=973 red_start=2851 red_stats=500 chars=(0.5187, 0.3734, 0.2917, 1.0) felt=(0.1264, 0.4563, 0.2899, 1.0)
+MEASURE 09_records gold_heading=349 panel_in=(0.0055, 0.2262, 0.1987, 1.0) ink={ "80,000냥": 689, "38판": 181, "19승  19패  0나가리": 214, "50%": 257, "최고 2고": 85, "최대 획득 1,600냥": 203, "총 획득 12,800냥": 197, "총 손실 9,400냥": 179, "민준  33판 16승": 145 } red_back=299 edge_dim=0.161 edge_lit=0.337
+MEASURE 13_result_lose title_pink=904 delta_pink=635 delta_gold=0 bal=281 btn=330 quit_green=5983 again_red=1139 portrait=(0.2784, 0.2462, 0.2167, 1.0)
+MEASURE 14_result_win title_gold=823 delta_gold=743 delta_pink=0 formula=280
+MEASURE 15_menu_settings fills=[0.34426229508197, 0.72950819672131] on=[(0.9184, 0.7557, 0.2558, 1.0), (0.9069, 0.7454, 0.2514, 1.0)] off=[(0.1526, 0.3217, 0.3187, 1.0), (0.1719, 0.336, 0.3295, 1.0)] continue=2676 leave=5853 panel=[P: (30.0, 229.0), S: (660.0, 822.0)]
+MEASURE 16_end_notice cards=4 lum=[0.46411852508783, 0.3538980743289, 0.3942403742671, 0.35238076120615] button=2479 panel=[P: (29.0, 333.0), S: (662.0, 614.0)]
+MEASURE 17_recharge_popup gold=1235 button=2854 odds=325 panel=[P: (22.1875, 521.875), S: (675.0, 650.0)]
+RENDER shots=20 errors=1
+WARNING: 5 ObjectDB instances were leaked at exit (run with `--verbose` for details).
+   at: cleanup (core/object/object.cpp:2536)
+ERROR: 2 resources still in use at exit (run with --verbose for details).
+   at: clear (core/io/resource.cpp:822)

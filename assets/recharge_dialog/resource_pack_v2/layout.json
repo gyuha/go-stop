@@ -1,0 +1,252 @@
+{
+  "schema_version": 2,
+  "status": "applied_to_recharge_popup",
+  "canvas": {
+    "width": 1137,
+    "height": 2048,
+    "orientation": "portrait",
+    "scaling": "uniform_contain"
+  },
+  "character_slot": {
+    "display_clip_bbox": [
+      0,
+      0,
+      1137,
+      1000
+    ],
+    "anchor": [
+      568.5,
+      515
+    ],
+    "anchor_mode": "head_bbox_center",
+    "target_head_width": 410,
+    "fit": "per_pose_uniform_scale_and_safe_alpha_bounds",
+    "zorder": 20,
+    "scale_formula": "portrait_placements.placements[id/pose].scale",
+    "position_formula": "portrait_placements.placements[id/pose].position",
+    "source": "portrait_placements.json; original PNG unchanged",
+    "production_pose_resolution": "meta/recharge_portrait.gd: last_match.opponent_won => player_lose, else normal; missing pose => normal"
+  },
+  "layers": [
+    {
+      "id": "background",
+      "image": "../resource_pack_v1/source/game_background.png",
+      "bbox": [
+        0,
+        0,
+        1137,
+        2048
+      ],
+      "z": 0
+    },
+    {
+      "id": "dim",
+      "color": "#000000",
+      "opacity": 0.65,
+      "bbox": [
+        0,
+        0,
+        1137,
+        2048
+      ],
+      "z": 1
+    },
+    {
+      "id": "decor_left",
+      "image": "ui/decor_left.png",
+      "bbox": [
+        26,
+        654,
+        283,
+        208
+      ],
+      "z": 10,
+      "status": "ready_generated_reconstruction"
+    },
+    {
+      "id": "decor_right",
+      "image": "ui/decor_right.png",
+      "bbox": [
+        847,
+        664,
+        260,
+        197
+      ],
+      "z": 10,
+      "status": "ready_generated_reconstruction"
+    },
+    {
+      "id": "character",
+      "binding": "selected_character",
+      "z": 20
+    },
+    {
+      "id": "panel",
+      "image": "ui/panel_gold.png",
+      "bbox": [
+        28,
+        835,
+        1080,
+        1040
+      ],
+      "z": 30,
+      "status": "ready_generated_reconstruction"
+    },
+    {
+      "id": "title",
+      "image": "ui/title_plaque_gold.png",
+      "bbox": [
+        215,
+        879,
+        710,
+        132
+      ],
+      "z": 40,
+      "status": "ready_generated_reconstruction"
+    },
+    {
+      "id": "ad_button",
+      "image": "../resource_pack_v1/ui/button_primary.png",
+      "bbox": [
+        80,
+        1431,
+        977,
+        176
+      ],
+      "touch_bbox": [
+        80,
+        1431,
+        977,
+        176
+      ],
+      "z": 40
+    },
+    {
+      "id": "close_button",
+      "image": "../resource_pack_v1/ui/button_secondary.png",
+      "bbox": [
+        80,
+        1610,
+        977,
+        176
+      ],
+      "touch_bbox": [
+        80,
+        1610,
+        977,
+        176
+      ],
+      "z": 40
+    }
+  ],
+  "text_layers": [
+    {
+      "id": "title",
+      "binding": "strings.title",
+      "bbox": [
+        295,
+        901,
+        550,
+        82
+      ],
+      "font_size": 62,
+      "color": "#FFFFFF"
+    },
+    {
+      "id": "hint",
+      "binding": "strings.hint",
+      "bbox": [
+        140,
+        1022,
+        850,
+        64
+      ],
+      "font_size": 37,
+      "color": "#B9C9C9"
+    },
+    {
+      "id": "amount",
+      "binding": "quote.amount",
+      "bbox": [
+        115,
+        1093,
+        910,
+        130
+      ],
+      "font_size": 118,
+      "color": "#FFE14A"
+    },
+    {
+      "id": "multiplier",
+      "binding": "quote.mult + quote.reason_text",
+      "bbox": [
+        120,
+        1238,
+        900,
+        79
+      ],
+      "font_size": 56,
+      "color": "#FFE14A"
+    },
+    {
+      "id": "base",
+      "binding": "quote.base * quote.mult",
+      "bbox": [
+        120,
+        1320,
+        900,
+        52
+      ],
+      "font_size": 36,
+      "color": "#B9C9C9"
+    },
+    {
+      "id": "count",
+      "binding": "DAILY_LIMIT - quote.left / DAILY_LIMIT",
+      "bbox": [
+        120,
+        1372,
+        900,
+        58
+      ],
+      "font_size": 42,
+      "color": "#FFFFFF"
+    },
+    {
+      "id": "ad_label",
+      "binding": "strings.ad_button",
+      "bbox": [
+        210,
+        1473,
+        720,
+        86
+      ],
+      "font_size": 53,
+      "color": "#FFF2CE"
+    },
+    {
+      "id": "close_label",
+      "binding": "strings.close",
+      "bbox": [
+        210,
+        1652,
+        720,
+        86
+      ],
+      "font_size": 53,
+      "color": "#FFF2CE"
+    },
+    {
+      "id": "odds",
+      "binding": "AdRecharge.LUCKY_TABLE",
+      "bbox": [
+        110,
+        1794,
+        916,
+        52
+      ],
+      "font_size": 32,
+      "color": "#B9C9C9"
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+version: "3"
+
+# 사용: task <이름>   (목록: task --list)
+# Godot 실행 파일을 바꾸려면: GODOT=/path/to/godot task run
+
+vars:
+  GODOT: '{{.GODOT | default "godot"}}'
+  GAMES: '{{.GAMES | default "2000"}}'
+  SEED: '{{.SEED | default "1"}}'
+  VERSION:
+    sh: awk '/^\[preset\.1\.options\]/{f=1;next} /^\[/{f=0} f && /^version\/name=/{gsub(/.*="|"$/,"");print;exit}' export_presets.cfg
+
+tasks:
+  default:
+    cmds:
+      - task --list
+    silent: true
+
+  run:
+    desc: 게임 실행 (메인 씬 meta/app.tscn)
+    cmds:
+      - "{{.GODOT}} --path ."
+
+  editor:
+    desc: Godot 에디터로 프로젝트 열기
+    cmds:
+      - "{{.GODOT}} --path . --editor"
+
+  import:
+    desc: 에셋 임포트 (처음 한 번, 에셋을 바꾼 뒤)
+    cmds:
+      - "{{.GODOT}} --headless --path . --import"
+
+  test:
+    desc: 단위·시나리오 전체 테스트
+    cmds:
+      - bash tests/gd.sh -s res://tests/run_all.gd
+
+  sim:
+    desc: "무작위 불변식 시뮬레이션 (GAMES=2000 SEED=1 POLICY=random)"
+    cmds:
+      - bash tests/gd.sh -s res://tests/simulate.gd -- --games {{.GAMES}} --seed {{.SEED}} --policy {{.POLICY | default "random"}}
+
+  bench:
+    desc: NPC 서열 벤치 (L2>L1, L3>L2)
+    cmds:
+      - bash tests/gd.sh -s res://tests/ai_bench.gd -- --games {{.GAMES}} --seed {{.SEED}}
+
+  timing:
+    desc: L3 결정 시간(p95) 측정
+    cmds:
+      - bash tests/gd.sh -s res://tests/ai_bench.gd -- --timing
+
+  e2e:
+    desc: 실제 매치 화면 E2E (NPC끼리 10판)
+    cmds:
+      - bash tests/gd.sh -s res://tests/e2e_autoplay.gd -- --matches 10
+
+  e2e-human:
+    desc: 사람 좌석에 합성 입력을 넣는 E2E (3판)
+    cmds:
+      - bash tests/gd.sh -s res://tests/e2e_autoplay.gd -- --human-script --matches 3
+
+  smoke:
+    desc: 모든 화면 스모크
+    cmds:
+      - bash tests/gd.sh -s res://tests/smoke_scenes.gd
+
+  render:
+    desc: 실제 창을 띄워 화면을 그려 보고 구역별 픽셀 검사 (RENDER shots=N errors=0)
+    cmds:
+      - bash tests/render_check.sh
+
+  shots:
+    desc: 화면 캡처를 docs/ui-shots/ 에 저장 (눈으로 확인용 로컬 자료. .gitignore 로 저장소에는 올리지 않는다)
+    cmds:
+      - bash tests/render_check.sh --save docs/ui-shots
+
+  assets:
+    desc: UI 자산 참조·무결성·출처 기록 검사
+    cmds:
+      - bash tests/gd.sh -s res://tests/asset_check.gd
+
+  avatars:
+    desc: 캐릭터 원본(1254px)을 모바일용 512·256px 로 줄여 assets/avatars/ui/(결과 포즈는 results/ui/)에 만든다 (Pillow 필요)
+    cmds:
+      - python3 tools/make_avatar_ui.py
+
+  title-art:
+    desc: 타이틀 그림을 배치 크기로 줄여 assets/title_screen/ui/ 에 만든다 (Pillow 필요)
+    cmds:
+      - python3 tools/make_title_ui.py
+
+  stage-art:
+    desc: 상대 선택 화면 그림을 줄여 assets/stage_select/ui/ 에 만든다 (Pillow 필요)
+    cmds:
+      - python3 tools/make_stage_ui.py
+
+  result-art:
+    desc: 결과 화면 그림을 줄여 assets/result_screen/ui/ 에 만든다 (Pillow 필요)
+    cmds:
+      - python3 tools/make_result_ui.py
+
+  result-buttons:
+    desc: 결과 화면 하단 두 버튼 그림(504×290, 붉은색·초록)을 타이틀 시작 버튼 그림에서 만든다 (Pillow 필요). 만든 뒤 task import
+    cmds:
+      - python3 tools/make_result_buttons.py
+
+  lint:
+    desc: 모든 .gd 파일 파싱 검사
+    cmds:
+      - bash tests/lint.sh
+
+  selftest:
+    desc: 검증 스크립트가 실패를 실제로 잡는지 자체 시험
+    cmds:
+      - bash tests/check_all.sh --self-test
+
+  check:
+    desc: 전체 검증 C1~C25
+    cmds:
+      - bash tests/check_all.sh
+
+  apk:
+    desc: Android debug APK 를 build/matgo-debug.apk 로 내보낸다 (export_presets.cfg 의 "Android" 프리셋, 내보내기 템플릿·Android SDK 필요)
+    cmds:
+      - mkdir -p build
+      - "{{.GODOT}} --headless --path . --import"
+      - "{{.GODOT}} --headless --path . --export-debug Android build/matgo-debug.apk"
+
+  release:
+    desc: 업로드 키로 서명한 Play 출시용 AAB 를 build/matgo-v<버전>-release.aab 로 내보낸다 (버전은 export_presets.cfg [preset.1], 비밀번호는 android/keystore/release.env)
+    silent: true
+    preconditions:
+      - sh: test -f android/keystore/release.env
+        msg: android/keystore/release.env 가 없습니다
+      - sh: test -n "{{.VERSION}}"
+        msg: export_presets.cfg [preset.1] 에서 version/name 을 읽지 못했습니다
+    cmds:
+      - mkdir -p build
+      - |
+        . ./android/keystore/release.env
+        export GODOT_ANDROID_KEYSTORE_RELEASE_PATH="{{.ROOT_DIR}}/android/keystore/upload.keystore"
+        "{{.GODOT}}" --headless --path "{{.ROOT_DIR}}" --export-release "Android Release AAB" "build/matgo-v{{.VERSION}}-release.aab"
+
+  install:
+    desc: APK 를 빌드해 연결된 기기(무선 디버깅 포함)에 설치·실행 (task install -- --no-build | --reinstall)
+    cmds:
+      - bash tools/install_apk.sh {{.CLI_ARGS}}
+
+  clean:
+    desc: 임포트 캐시(.godot/) 삭제 — 다음 실행 때 다시 만들어진다
+    prompt: ".godot/ 를 삭제할까요?"
+    cmds:
+      - rm -rf .godot

@@ -1,0 +1,93 @@
+{
+  "name": "Matgo Brush Stop",
+  "style": "호쾌한 붓맛",
+  "version": 2,
+  "text": "스톱",
+  "format": "RGBA PNG",
+  "canvas_size": [
+    1024,
+    1024
+  ],
+  "visible_height_target": 832,
+  "visible_baseline_y": 928,
+  "coordinate_system": "top-left origin; xyxy bounds are right/bottom exclusive",
+  "anchor_normalized": [
+    0.5,
+    0.5
+  ],
+  "paint_bottom_anchor_normalized": [
+    0.5,
+    0.90625
+  ],
+  "normalization": "Built-in imagegen redrew 스 from the original pair. Generated alpha preserved through proportional LANCZOS normalization and transparent padding. No morphological erosion, color keying, nonuniform stretching, or whole-glyph scale reduction used to simulate thinner strokes.",
+  "matching_set": "Matgo Brush Go",
+  "files": [
+    {
+      "file": "stop_character_seu.png",
+      "glyph": "스",
+      "unicode": "U+C2A4",
+      "hangul_components": [
+        "ㅅ",
+        "ㅡ"
+      ],
+      "visible_bounds_xyxy": [
+        25,
+        95,
+        998,
+        928
+      ],
+      "alpha_bounds_xyxy": [
+        24,
+        93,
+        1000,
+        934
+      ],
+      "visible_width": 973,
+      "visible_height": 833,
+      "transparent_canvas_fraction": 0.7152,
+      "fully_transparent_edges": true,
+      "sha256": "31bb42aa1819bb0bd00b5178cab29f552464bddb69396c4dd3f855e125fc8664"
+    },
+    {
+      "file": "stop_character_top.png",
+      "glyph": "톱",
+      "unicode": "U+D1B1",
+      "hangul_components": [
+        "ㅌ",
+        "ㅗ",
+        "ㅂ"
+      ],
+      "visible_bounds_xyxy": [
+        131,
+        96,
+        893,
+        928
+      ],
+      "alpha_bounds_xyxy": [
+        125,
+        94,
+        896,
+        933
+      ],
+      "visible_width": 762,
+      "visible_height": 832,
+      "transparent_canvas_fraction": 0.64602,
+      "fully_transparent_edges": true,
+      "sha256": "0cff8d9c61ff4d3dc42498c358498dfa8988f0fdff6fe33f52a06565c7f811f0"
+    }
+  ],
+  "revision_date": "2026-10-05",
+  "revision": "Repainted the strokes of 스 to balance the stroke weight against 톱; 톱 is byte-identical to version 1.",
+  "optical_spacing": {
+    "reference_canvas_px": 1024,
+    "suggested_visible_gap_px": 48,
+    "formula": "next_canvas_x = current_canvas_x + current_visible_right * current_glyph_scale - next_visible_left * next_glyph_scale + gap",
+    "suggested_canvas_origin_separation_px": 815.2,
+    "note": "User optical-size adjustment: 스 uniform scale 0.90, 톱 1.0. Shared paint bottom; center the word on visible ink bounds. Gap is measured at the common canvas scale.",
+    "glyph_scales": {
+      "stop_character_seu": 0.9,
+      "stop_character_top": 1.0
+    }
+  },
+  "render_revision": "Optical size adjustment after stroke weight approval, 2026-10-05. Production PNG pixels unchanged."
+}

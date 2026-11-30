@@ -1,0 +1,646 @@
+{
+	"bae_gentleman/normal": {
+		"alpha_bbox": [
+			321,
+			10,
+			730,
+			1235
+		],
+		"alpha_zero_bbox": [
+			91,
+			0,
+			1119,
+			1254
+		],
+		"image": "res://assets/avatars/bae_gentleman.png",
+		"opaque_canvas_edges": {},
+		"size": [
+			1254,
+			1254
+		],
+		"threshold": 8
+	},
+	"bae_gentleman/player_lose": {
+		"alpha_bbox": [
+			296,
+			8,
+			605,
+			1232
+		],
+		"alpha_zero_bbox": [
+			49,
+			0,
+			1151,
+			1244
+		],
+		"image": "res://assets/avatars/results/bae_gentleman/player_lose.png",
+		"opaque_canvas_edges": {},
+		"size": [
+			1254,
+			1254
+		],
+		"threshold": 8
+	},
+	"bok_sun/normal": {
+		"alpha_bbox": [
+			231,
+			5,
+			874,
+			1223
+		],
+		"alpha_zero_bbox": [
+			0,
+			0,
+			1227,
+			1234
+		],
+		"image": "res://assets/avatars/bok_sun.png",
+		"opaque_canvas_edges": {},
+		"size": [
+			1254,
+			1254
+		],
+		"threshold": 8
+	},
+	"bok_sun/player_lose": {
+		"alpha_bbox": [
+			314,
+			20,
+			621,
+			1215
+		],
+		"alpha_zero_bbox": [
+			61,
+			15,
+			1165,
+			1223
+		],
+		"image": "res://assets/avatars/results/bok_sun/player_lose.png",
+		"opaque_canvas_edges": {},
+		"size": [
+			1254,
+			1254
+		],
+		"threshold": 8
+	},
+	"choi_master/normal": {
+		"alpha_bbox": [
+			366,
+			2,
+			560,
+			1242
+		],
+		"alpha_zero_bbox": [
+			33,
+			0,
+			1189,
+			1254
+		],
+		"image": "res://assets/avatars/choi_master.png",
+		"opaque_canvas_edges": {},
+		"size": [
+			1254,
+			1254
+		],
+		"threshold": 8
+	},
+	"choi_master/player_lose": {
+		"alpha_bbox": [
+			348,
+			13,
+			581,
+			1226
+		],
+		"alpha_zero_bbox": [
+			33,
+			1,
+			1177,
+			1253
+		],
+		"image": "res://assets/avatars/results/choi_master/player_lose.png",
+		"opaque_canvas_edges": {},
+		"size": [
+			1254,
+			1254
+		],
+		"threshold": 8
+	},
+	"hong_player/normal": {
+		"alpha_bbox": [
+			114,
+			13,
+			1078,
+			1230
+		],
+		"alpha_zero_bbox": [
+			39,
+			7,
+			1183,
+			1247
+		],
+		"image": "res://assets/avatars/hong_player.png",
+		"opaque_canvas_edges": {},
+		"size": [
+			1254,
+			1254
+		],
+		"threshold": 8
+	},
+	"hong_player/player_lose": {
+		"alpha_bbox": [
+			310,
+			16,
+			731,
+			1213
+		],
+		"alpha_zero_bbox": [
+			91,
+			14,
+			1123,
+			1240
+		],
+		"image": "res://assets/avatars/results/hong_player/player_lose.png",
+		"opaque_canvas_edges": {},
+		"size": [
+			1254,
+			1254
+		],
+		"threshold": 8
+	},
+	"jang_detective/normal": {
+		"alpha_bbox": [
+			100,
+			7,
+			1084,
+			1215
+		],
+		"alpha_zero_bbox": [
+			17,
+			0,
+			1173,
+			1246
+		],
+		"image": "res://assets/avatars/jang_detective.png",
+		"opaque_canvas_edges": {},
+		"size": [
+			1254,
+			1254
+		],
+		"threshold": 8
+	},
+	"jang_detective/player_lose": {
+		"alpha_bbox": [
+			97,
+			11,
+			1091,
+			1213
+		],
+		"alpha_zero_bbox": [
+			0,
+			0,
+			1191,
+			1226
+		],
+		"image": "res://assets/avatars/results/jang_detective/player_lose.png",
+		"opaque_canvas_edges": {},
+		"size": [
+			1254,
+			1254
+		],
+		"threshold": 8
+	},
+	"jin_chef/normal": {
+		"alpha_bbox": [
+			200,
+			0,
+			931,
+			1244
+		],
+		"alpha_zero_bbox": [
+			37,
+			0,
+			1199,
+			1254
+		],
+		"image": "res://assets/avatars/jin_chef.png",
+		"opaque_canvas_edges": {
+			"top": [
+				691,
+				701
+			]
+		},
+		"size": [
+			1254,
+			1254
+		],
+		"threshold": 8
+	},
+	"jin_chef/player_lose": {
+		"alpha_bbox": [
+			267,
+			4,
+			807,
+			1231
+		],
+		"alpha_zero_bbox": [
+			91,
+			0,
+			1125,
+			1239
+		],
+		"image": "res://assets/avatars/results/jin_chef/player_lose.png",
+		"opaque_canvas_edges": {},
+		"size": [
+			1254,
+			1254
+		],
+		"threshold": 8
+	},
+	"kang_coach/normal": {
+		"alpha_bbox": [
+			214,
+			6,
+			910,
+			1231
+		],
+		"alpha_zero_bbox": [
+			0,
+			0,
+			1127,
+			1240
+		],
+		"image": "res://assets/avatars/kang_coach.png",
+		"opaque_canvas_edges": {},
+		"size": [
+			1254,
+			1254
+		],
+		"threshold": 8
+	},
+	"kang_coach/player_lose": {
+		"alpha_bbox": [
+			304,
+			18,
+			675,
+			1211
+		],
+		"alpha_zero_bbox": [
+			19,
+			16,
+			1205,
+			1222
+		],
+		"image": "res://assets/avatars/results/kang_coach/player_lose.png",
+		"opaque_canvas_edges": {},
+		"size": [
+			1254,
+			1254
+		],
+		"threshold": 8
+	},
+	"lee_professor/normal": {
+		"alpha_bbox": [
+			143,
+			17,
+			1000,
+			1220
+		],
+		"alpha_zero_bbox": [
+			0,
+			14,
+			1145,
+			1225
+		],
+		"image": "res://assets/avatars/lee_professor.png",
+		"opaque_canvas_edges": {},
+		"size": [
+			1254,
+			1254
+		],
+		"threshold": 8
+	},
+	"lee_professor/player_lose": {
+		"alpha_bbox": [
+			145,
+			37,
+			1010,
+			1200
+		],
+		"alpha_zero_bbox": [
+			143,
+			31,
+			1033,
+			1209
+		],
+		"image": "res://assets/avatars/results/lee_professor/player_lose.png",
+		"opaque_canvas_edges": {},
+		"size": [
+			1254,
+			1254
+		],
+		"threshold": 8
+	},
+	"min_jun/normal": {
+		"alpha_bbox": [
+			228,
+			3,
+			839,
+			1238
+		],
+		"alpha_zero_bbox": [
+			0,
+			0,
+			1228,
+			1254
+		],
+		"image": "res://assets/avatars/min_jun.png",
+		"opaque_canvas_edges": {},
+		"size": [
+			1254,
+			1254
+		],
+		"threshold": 8
+	},
+	"min_jun/player_lose": {
+		"alpha_bbox": [
+			273,
+			6,
+			738,
+			1234
+		],
+		"alpha_zero_bbox": [
+			0,
+			0,
+			1202,
+			1254
+		],
+		"image": "res://assets/avatars/results/min_jun/player_lose.png",
+		"opaque_canvas_edges": {},
+		"size": [
+			1254,
+			1254
+		],
+		"threshold": 8
+	},
+	"na_rocker/normal": {
+		"alpha_bbox": [
+			270,
+			13,
+			827,
+			1226
+		],
+		"alpha_zero_bbox": [
+			89,
+			10,
+			1149,
+			1231
+		],
+		"image": "res://assets/avatars/na_rocker.png",
+		"opaque_canvas_edges": {},
+		"size": [
+			1254,
+			1254
+		],
+		"threshold": 8
+	},
+	"na_rocker/player_lose": {
+		"alpha_bbox": [
+			185,
+			24,
+			904,
+			1206
+		],
+		"alpha_zero_bbox": [
+			91,
+			20,
+			1149,
+			1216
+		],
+		"image": "res://assets/avatars/results/na_rocker/player_lose.png",
+		"opaque_canvas_edges": {},
+		"size": [
+			1254,
+			1254
+		],
+		"threshold": 8
+	},
+	"oh_driver/normal": {
+		"alpha_bbox": [
+			190,
+			6,
+			1005,
+			1234
+		],
+		"alpha_zero_bbox": [
+			0,
+			0,
+			1200,
+			1254
+		],
+		"image": "res://assets/avatars/oh_driver.png",
+		"opaque_canvas_edges": {},
+		"size": [
+			1254,
+			1254
+		],
+		"threshold": 8
+	},
+	"oh_driver/player_lose": {
+		"alpha_bbox": [
+			170,
+			19,
+			943,
+			1165
+		],
+		"alpha_zero_bbox": [
+			0,
+			14,
+			1218,
+			1222
+		],
+		"image": "res://assets/avatars/results/oh_driver/player_lose.png",
+		"opaque_canvas_edges": {},
+		"size": [
+			1254,
+			1254
+		],
+		"threshold": 8
+	},
+	"park_boss/normal": {
+		"alpha_bbox": [
+			289,
+			5,
+			714,
+			1243
+		],
+		"alpha_zero_bbox": [
+			33,
+			0,
+			1191,
+			1254
+		],
+		"image": "res://assets/avatars/park_boss.png",
+		"opaque_canvas_edges": {},
+		"size": [
+			1254,
+			1254
+		],
+		"threshold": 8
+	},
+	"park_boss/player_lose": {
+		"alpha_bbox": [
+			290,
+			8,
+			738,
+			1226
+		],
+		"alpha_zero_bbox": [
+			111,
+			0,
+			1099,
+			1238
+		],
+		"image": "res://assets/avatars/results/park_boss/player_lose.png",
+		"opaque_canvas_edges": {},
+		"size": [
+			1254,
+			1254
+		],
+		"threshold": 8
+	},
+	"sun_hee/normal": {
+		"alpha_bbox": [
+			119,
+			17,
+			1061,
+			1204
+		],
+		"alpha_zero_bbox": [
+			105,
+			15,
+			1119,
+			1216
+		],
+		"image": "res://assets/avatars/sun_hee.png",
+		"opaque_canvas_edges": {},
+		"size": [
+			1254,
+			1254
+		],
+		"threshold": 8
+	},
+	"sun_hee/player_lose": {
+		"alpha_bbox": [
+			130,
+			18,
+			1044,
+			1215
+		],
+		"alpha_zero_bbox": [
+			23,
+			15,
+			1189,
+			1221
+		],
+		"image": "res://assets/avatars/results/sun_hee/player_lose.png",
+		"opaque_canvas_edges": {},
+		"size": [
+			1254,
+			1254
+		],
+		"threshold": 8
+	},
+	"wang_queen/normal": {
+		"alpha_bbox": [
+			212,
+			0,
+			950,
+			1254
+		],
+		"alpha_zero_bbox": [
+			97,
+			0,
+			1139,
+			1254
+		],
+		"image": "res://assets/avatars/wang_queen.png",
+		"opaque_canvas_edges": {
+			"bottom": [
+				571,
+				592
+			],
+			"top": [
+				558,
+				580
+			]
+		},
+		"size": [
+			1254,
+			1254
+		],
+		"threshold": 8
+	},
+	"wang_queen/player_lose": {
+		"alpha_bbox": [
+			201,
+			10,
+			937,
+			1227
+		],
+		"alpha_zero_bbox": [
+			97,
+			0,
+			1045,
+			1240
+		],
+		"image": "res://assets/avatars/results/wang_queen/player_lose.png",
+		"opaque_canvas_edges": {},
+		"size": [
+			1254,
+			1254
+		],
+		"threshold": 8
+	},
+	"yoon_madam/normal": {
+		"alpha_bbox": [
+			444,
+			7,
+			445,
+			1240
+		],
+		"alpha_zero_bbox": [
+			65,
+			0,
+			1153,
+			1254
+		],
+		"image": "res://assets/avatars/yoon_madam.png",
+		"opaque_canvas_edges": {},
+		"size": [
+			1254,
+			1254
+		],
+		"threshold": 8
+	},
+	"yoon_madam/player_lose": {
+		"alpha_bbox": [
+			350,
+			10,
+			655,
+			1225
+		],
+		"alpha_zero_bbox": [
+			39,
+			1,
+			1195,
+			1236
+		],
+		"image": "res://assets/avatars/results/yoon_madam/player_lose.png",
+		"opaque_canvas_edges": {},
+		"size": [
+			1254,
+			1254
+		],
+		"threshold": 8
+	}
+}

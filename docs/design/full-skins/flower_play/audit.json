@@ -1,0 +1,47 @@
+{
+  "count": 52,
+  "unique_hashes": 52,
+  "runtime_size": [
+    204,
+    316
+  ],
+  "source_size": [
+    306,
+    474
+  ],
+  "alpha_corner": true,
+  "光": [
+    1,
+    9,
+    29,
+    41,
+    45
+  ],
+  "홍단": [
+    2,
+    6,
+    10
+  ],
+  "청단": [
+    22,
+    34,
+    38
+  ],
+  "ordinary_blank_ribbons": [
+    14,
+    18,
+    26,
+    47
+  ],
+  "representatives_preserved": [
+    1,
+    6,
+    17,
+    22,
+    29,
+    37,
+    43,
+    45
+  ],
+  "manual_review": "All52 full atlas, all52 at102x158,82x126,63x98; species and categories compared to original; missing badges and text corrected using image_gen; month11phoenix,month12rain;49cyan2BONUS50yellow2BONUS51bombbackpattern"
+}

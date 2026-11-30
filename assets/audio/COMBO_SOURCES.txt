@@ -1,0 +1,12 @@
+Scoring combination cues: snd_combo_{godori,chodan,hongdan,cheongdan,samgwang,bisamgwang,sagwang,ogwang}.ogg
+
+Created for this project with original mathematical synthesis, 2026-10-06.
+No third-party recordings, samples, speech, TTS, paid services, or models were used.
+Godori: soft falling sine chirps. Ribbons: damped sine plucks with an inharmonic overtone.
+Lights: short ascending sine/harmonic bell motifs, distinct minor motif for rain-three-lights.
+Dual mono 44.1 kHz OGG Vorbis. Source peak 0.42; smooth attack/release to avoid clicks.
+Authoring source and reproducible command: python3 tools/make_combo_audio.py
+Uses the already-installed ffmpeg native Vorbis encoder (requires two identical channels).
+Dedicated SFX bus; foreground cues are serialized.
+
+Original code and resulting audio may be used and modified with this project's code.

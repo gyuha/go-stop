@@ -1,0 +1,506 @@
+{
+  "schema_version": 2,
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "coordinate_system": "pixels_top_left",
+    "scaling": "uniform_contain",
+    "target_preview": {
+      "width": 540,
+      "height": 960
+    }
+  },
+  "layers": [
+    {
+      "id": "background",
+      "type": "image",
+      "image": "background.png",
+      "x": 0,
+      "y": 0,
+      "width": 1080,
+      "height": 1920,
+      "z": 0,
+      "fit": "cover"
+    },
+    {
+      "id": "dimmer",
+      "type": "rectangle",
+      "x": 0,
+      "y": 0,
+      "width": 1080,
+      "height": 1920,
+      "color": "#000000",
+      "z": 1,
+      "opacity": 0.62
+    },
+    {
+      "id": "hero_glow",
+      "type": "rectangle",
+      "x": 55,
+      "y": 150,
+      "width": 970,
+      "height": 660,
+      "color": "#083A39",
+      "z": 2,
+      "opacity": 0.67,
+      "corner_radius": 50
+    },
+    {
+      "id": "opponent",
+      "type": "image",
+      "image": "characters/wang_queen.png",
+      "x": 500,
+      "y": 148,
+      "width": 650,
+      "height": 650,
+      "z": 12,
+      "fit": "contain",
+      "binding": "room.character → characters.json image",
+      "clipping": {
+        "x": 510,
+        "y": 130,
+        "width": 570,
+        "height": 700
+      },
+      "pose_semantics": "기존 소개 포즈; 승패 반응 아님",
+      "character_fit": "contain; preserve alpha; use full source bounds; clip canvas edge only"
+    },
+    {
+      "id": "perspective",
+      "type": "text",
+      "text": "내 경기 결과",
+      "x": 90,
+      "y": 196,
+      "width": 460,
+      "height": 60,
+      "font_size": 42,
+      "font_weight": "bold",
+      "z": 20,
+      "color": "#D5CBA4",
+      "align": "left"
+    },
+    {
+      "id": "result_title",
+      "type": "text",
+      "text": "졌습니다",
+      "x": 90,
+      "y": 274,
+      "width": 540,
+      "height": 132,
+      "font_size": 104,
+      "font_weight": "bold",
+      "z": 20,
+      "color": "#FF999C",
+      "align": "left",
+      "binding": "states[state].title",
+      "font_size_binding": "states[state].title_font_size or 104"
+    },
+    {
+      "id": "delta",
+      "type": "text",
+      "text": "−180냥",
+      "x": 90,
+      "y": 430,
+      "width": 540,
+      "height": 118,
+      "font_size": 94,
+      "font_weight": "bold",
+      "z": 20,
+      "color": "#FF999C",
+      "align": "left",
+      "binding": "signed(params.delta) + 냥; color from sign, independent of winner",
+      "overflow": "minimum_font_size=72; never abbreviate; two-line amount if needed"
+    },
+    {
+      "id": "opponent_name",
+      "type": "text",
+      "text": "상대  왕언니",
+      "x": 90,
+      "y": 597,
+      "width": 475,
+      "height": 58,
+      "font_size": 44,
+      "font_weight": "bold",
+      "z": 20,
+      "color": "#FFF3CC",
+      "align": "left",
+      "binding": "상대 + room.name"
+    },
+    {
+      "id": "opponent_line",
+      "type": "text",
+      "text": "“판은 내가 깔았지.”",
+      "x": 90,
+      "y": 648,
+      "width": 500,
+      "height": 90,
+      "font_size": 40,
+      "font_weight": "bold",
+      "z": 20,
+      "color": "#E2D4AE",
+      "align": "left",
+      "binding": "room.signature_line",
+      "overflow": "wrap up to 2 lines; use available hero width; hide quote if no metadata"
+    },
+    {
+      "id": "settlement_panel",
+      "type": "image",
+      "image": "settlement_panel.png",
+      "x": 50,
+      "y": 750,
+      "width": 980,
+      "height": 760,
+      "z": 14,
+      "fit": "nine_patch",
+      "nine_patch": {
+        "source_margins": {
+          "left": 227,
+          "right": 227,
+          "top": 266,
+          "bottom": 266
+        },
+        "destination_margins": {
+          "left": 82,
+          "right": 82,
+          "top": 96,
+          "bottom": 96
+        }
+      }
+    },
+    {
+      "id": "balance_label",
+      "type": "text",
+      "text": "정산 후 보유",
+      "x": 130,
+      "y": 834,
+      "width": 450,
+      "height": 65,
+      "font_size": 42,
+      "font_weight": "bold",
+      "z": 20,
+      "color": "#D5CBA4",
+      "align": "left"
+    },
+    {
+      "id": "balance",
+      "type": "text",
+      "text": "26,730냥",
+      "x": 500,
+      "y": 826,
+      "width": 440,
+      "height": 76,
+      "font_size": 58,
+      "font_weight": "bold",
+      "z": 20,
+      "color": "#FFF3CC",
+      "align": "right",
+      "binding": "params.balance"
+    },
+    {
+      "id": "divider",
+      "type": "rectangle",
+      "x": 130,
+      "y": 937,
+      "width": 810,
+      "height": 2,
+      "color": "#967C35",
+      "z": 21
+    },
+    {
+      "id": "formula",
+      "type": "text",
+      "text": "점20냥 × 9점 × 1배",
+      "x": 130,
+      "y": 964,
+      "width": 810,
+      "height": 75,
+      "font_size": 46,
+      "font_weight": "bold",
+      "z": 20,
+      "color": "#F7D970",
+      "align": "center",
+      "binding": "point_value=room.point; base=max(result.base or points,1); multiplier=max(points/base,1)",
+      "visible_when": "result.winner >= 0 && room.point > 0",
+      "fallback": "winner>=0 and point<=0: result.points + 점; nagari: 수식 숨김"
+    },
+    {
+      "id": "detail_heading",
+      "type": "text",
+      "text": "정산 내역",
+      "x": 130,
+      "y": 1064,
+      "width": 520,
+      "height": 64,
+      "font_size": 44,
+      "font_weight": "bold",
+      "z": 20,
+      "color": "#FFF3CC",
+      "align": "left"
+    },
+    {
+      "id": "detail_toggle",
+      "type": "text",
+      "text": "접기  ▴",
+      "x": 715,
+      "y": 1064,
+      "width": 225,
+      "height": 64,
+      "font_size": 40,
+      "font_weight": "bold",
+      "z": 20,
+      "color": "#D8C68E",
+      "align": "right",
+      "action": "toggle_details",
+      "hit_target": {
+        "x": 690,
+        "y": 1050,
+        "width": 260,
+        "height": 88
+      }
+    },
+    {
+      "id": "detail_area",
+      "type": "rectangle",
+      "x": 126,
+      "y": 1145,
+      "width": 828,
+      "height": 218,
+      "color": "#082D2E",
+      "z": 16,
+      "corner_radius": 18
+    },
+    {
+      "id": "detail_score",
+      "type": "text",
+      "text": "점수 내역   피 9",
+      "x": 155,
+      "y": 1162,
+      "width": 760,
+      "height": 66,
+      "font_size": 42,
+      "font_weight": "bold",
+      "z": 20,
+      "color": "#FFF3CC",
+      "align": "left",
+      "binding": "result.items positive values; existing ITEM_NAMES",
+      "scroll_group": "details"
+    },
+    {
+      "id": "detail_mult",
+      "type": "text",
+      "text": "배수         적용 없음",
+      "x": 155,
+      "y": 1245,
+      "width": 760,
+      "height": 65,
+      "font_size": 42,
+      "font_weight": "bold",
+      "z": 20,
+      "color": "#FFF3CC",
+      "align": "left",
+      "binding": "result.go_count + multipliers (shake,pee_bak,kwang_bak,meong_bak,go_bak,nagari)",
+      "scroll_group": "details"
+    },
+    {
+      "id": "all_in",
+      "type": "text",
+      "text": "",
+      "x": 132,
+      "y": 1380,
+      "width": 808,
+      "height": 78,
+      "font_size": 40,
+      "font_weight": "bold",
+      "z": 20,
+      "color": "#E8C5AA",
+      "align": "left",
+      "binding": "params.all_in ? 보유금이 부족해 가진 만큼만 냈어요 : empty",
+      "overflow": "wrap 2 lines"
+    },
+    {
+      "id": "primary",
+      "type": "image",
+      "image": "primary_button.png",
+      "x": 552,
+      "y": 1540,
+      "width": 504,
+      "height": 290,
+      "z": 30,
+      "fit": "contain",
+      "visible_when": "can_again"
+    },
+    {
+      "id": "primary_text",
+      "type": "text",
+      "text": "확인\n다시하기",
+      "x": 677,
+      "y": 1612,
+      "width": 254,
+      "height": 160,
+      "font_size": 56,
+      "font_weight": "bold",
+      "z": 31,
+      "color": "#FFF3CC",
+      "align": "center",
+      "binding": "확인\n다시하기",
+      "visible_when": "can_again"
+    },
+    {
+      "id": "lobby_button",
+      "type": "image",
+      "image": "lobby_button.png",
+      "x": 24,
+      "y": 1540,
+      "width": 504,
+      "height": 290,
+      "z": 35,
+      "fit": "contain",
+      "visible_when": "always",
+      "action": "emit lobby → App.go(lobby)",
+      "hit_target": {
+        "x": 24,
+        "y": 1540,
+        "width": 504,
+        "height": 290
+      }
+    },
+    {
+      "id": "lobby_label",
+      "type": "text",
+      "text": "그만하기",
+      "x": 149,
+      "y": 1652,
+      "width": 254,
+      "height": 80,
+      "font_size": 56,
+      "font_weight": "bold",
+      "z": 36,
+      "color": "#FFF3CC",
+      "align": "center",
+      "visible_when": "always"
+    }
+  ],
+  "states": {
+    "win": {
+      "condition": "result.winner == 0",
+      "title": "이겼습니다!",
+      "title_color": "#F7D970",
+      "title_font_size": 88
+    },
+    "lose": {
+      "condition": "result.winner >= 0 && result.winner != 0",
+      "title": "졌습니다",
+      "title_color": "#FF999C"
+    },
+    "nagari": {
+      "condition": "result.winner < 0",
+      "title": "나가리",
+      "title_color": "#BBDCDF",
+      "formula_visible": false,
+      "details_toggle_visible": false,
+      "detail_text": "내역 없음"
+    }
+  },
+  "amount_rules": {
+    "source": "params.delta (actual wallet settlement, includes side payments and capped payments)",
+    "positive": {
+      "prefix": "+",
+      "color": "#F7D970"
+    },
+    "negative": {
+      "prefix": "−",
+      "color": "#FF999C"
+    },
+    "zero": {
+      "prefix": "",
+      "color": "#FFF3CC"
+    },
+    "nagari": "display actual delta; do not assume zero; title remains 나가리"
+  },
+  "details": {
+    "default_expanded": true,
+    "toggle_labels": [
+      "내역  ▾",
+      "접기  ▴"
+    ],
+    "content_source": "existing result_popup._detail_text(result)",
+    "viewport": {
+      "x": 126,
+      "y": 1185,
+      "width": 828,
+      "height": 218
+    },
+    "scroll": "vertical only when measured content height exceeds viewport; heading/button/balance/actions stay fixed",
+    "font_size": 42,
+    "empty": "내역 없음",
+    "collapsed": "hide detail_area/detail_score/detail_mult; keep rest stationary",
+    "nagari": "display existing _detail_text fallback; no details toggle (same as current behavior)"
+  },
+  "actions": {
+    "primary": {
+      "rect": [
+        552,
+        1540,
+        504,
+        290
+      ],
+      "can_again": "!room.empty && params.balance >= room.money",
+      "true": "emit again → App.again() → same room start_match (recheck unlock)",
+      "false": "hide primary; the left 그만하기 (lobby) button moves to the center as the sole navigation action when balance is insufficient",
+      "visible_when": "can_again"
+    },
+    "bankrupt": "existing app.wallet.is_bankrupt() → app.show_bankrupt(); preserve modal flow; no new action",
+    "lobby": {
+      "rect": [
+        24,
+        1540,
+        504,
+        290
+      ],
+      "visible_when": "always",
+      "action": "emit lobby → App.go(lobby)",
+      "label": "그만하기",
+      "insufficient_balance": "preserves existing lobby-only navigation; no again action when !can_again"
+    }
+  },
+  "character_rules": {
+    "source": "room.character/name/signature_line; Rooms already maps from avatars metadata",
+    "lookup": "characters.json by id",
+    "fallback": "if missing metadata use room.name and no quote; hide portrait rather than showing a different opponent",
+    "draw_order": "portrait z12 above hero, below settlement z14; character extends over hero boundary; original pose never labeled a victory or loss reaction",
+    "long_name": "wrap 2 lines at min40; long quote wrap2lines at min36 and stop before panel top",
+    "all_15_original_pngs_included": true
+  },
+  "sample": {
+    "state": "lose",
+    "result": {
+      "winner": 1,
+      "points": 9,
+      "base": 9,
+      "items": {
+        "pee": 9
+      },
+      "multipliers": {}
+    },
+    "delta": -180,
+    "balance": 26730,
+    "all_in": false,
+    "room": {
+      "character": "wang_queen",
+      "name": "왕언니",
+      "point": 20,
+      "money": 1000
+    },
+    "note": "visual sample only; real values bind to params, never infer opponent ID from point value"
+  },
+  "resource_contract": {
+    "text": "All labels rendered separately at runtime; button PNGs contain no text",
+    "button_original": "stage_select/action_button.png, unmodified RGBA2172x724",
+    "primary_button": "primary_button.png",
+    "lobby_button": "lobby_button.png (byte-identical original copy)",
+    "no_game_code_integration": true,
+    "bottom_buttons": "좌우 반반(화면 폭 가득): 왼쪽 그만하기(lobby_button.png, 초록) · 오른쪽 확인 · 다시하기(primary_button.png, 붉은색), 각 504×290(타이틀 시작 버튼과 같은 높이) · 간격 24 · 줄 y=1540. 그림은 버튼 크기와 같아 늘리지 않는다(tools/make_result_buttons.py)",
+    "no_top_header": "위쪽 '로비로' 버튼과 '대결 결과' 제목은 없다",
+    "panel_no_stretch": "정산 패널은 원래 크기 980×760 로 두고, 나인패치 고정 영역(좌우 82·위아래 96)이 코너 꽃 장식 전체를 덮어 장식이 늘어나지 않는다"
+  }
+}

@@ -1,0 +1,16 @@
+Match event cues: snd_eff_{ppuk,eat_ppuk,bonus,steal_pee,nagari,bak,chongtong}.ogg
+
+Created for this project with original mathematical synthesis, 2026-11-05.
+No third-party recordings, samples, speech, TTS, paid services, or generative AI models were used.
+ppuk: damped inharmonic wooden thud + low-pass noise knock + descending vibrato/tremolo sine wobble.
+eat_ppuk: crisp wooden pitch-drop clack + two ascending glassy bell chimes with inharmonic overtones.
+bonus: two quick high metallic coin/bell notes (D6, G6) with shimmering harmonic decay.
+steal_pee: state-variable bandpass-swept noise cloth whoosh + short damped paper-flick chirp.
+nagari: two-step descending muted-horn motif with time-varying 'wah' formant harmonics and comic vibrato.
+bak: heavy pitch-dropping stamp slam + low-pass impact burst + soft-saturated sub/low drum boom.
+chongtong: deep resonant drum boom + FM bronze gong strike + slow-beating high metallic shimmer cluster.
+Dual mono 44.1 kHz OGG Vorbis; smooth raised-cosine attack/release envelopes to avoid clicks.
+Authoring source and reproducible command: python3 tools/make_event_audio.py assets/audio
+Uses the already-installed ffmpeg native Vorbis encoder (requires two identical channels).
+
+Original code and resulting audio may be used and modified with this project's code.

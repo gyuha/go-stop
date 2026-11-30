@@ -1,0 +1,12 @@
+{
+  "reference": "libfile_a20a89e0700c81918379ac0eafa101c0",
+  "assets": {
+    "panel_gold": "libfile_5b40179bfbcc81919ce88f6db22e3079",
+    "decor_left": "libfile_71d97bfd91408191b9d326b2ff2d729b",
+    "decor_right": "libfile_3e200bd439e08191b7a4e21b58cd06d1",
+    "title_plaque_gold": "libfile_27281a9dfbfc8191a8f916701450c59a"
+  },
+  "generation": "parent worker built-in imagegen; reconstructed from one flat reference; not original layer extraction",
+  "derivation": "Godot prepare_assets.gd removes transparent padding and uniformly resizes into contain canvas; alpha unchanged; source preserved",
+  "runtime": "meta/recharge_gold_view.gd; text separate; game background retained"
+}
