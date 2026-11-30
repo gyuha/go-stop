@@ -1,0 +1,32 @@
+old
+.godot/
+
+# 화면 캡처(task shots): 눈으로 보는 로컬 참고용이라 저장소에 올리지 않는다
+docs/ui-shots/
+
+# Android 내보내기 산출물
+build/
+
+# 로컬 전용 도구·모델(용량이 커서 저장소에 올리지 않는다)
+tools/local/
+
+# Godot-generated Android Gradle template (recreate via editor, then run setup script)
+android/build/
+resource
+resource/generated_images
+.tmp
+
+# 서명 키·키스토어 (절대 커밋 금지)
+android/keystore/
+*.keystore
+*.jks
+
+# macOS 자동 생성 파일
+.DS_Store
+
+# 개인 로컬 Claude Code 설정
+.claude/settings.local.json
+
+# Firebase SDK aar 및 빌드 메타데이터
+android/firebase_*/
+android/.build_version
