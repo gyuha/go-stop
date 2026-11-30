@@ -1,5 +1,5 @@
 # main 에 push 되면 웹 빌드를 만들고, 브라우저 스모크를 통과하면 GitHub Pages 로 배포한다.
-# 주소: https://gyuha.github.io/go-stop/   (저장소 Settings → Pages → Source: GitHub Actions)
+# 주소: https://go-stop.gyuha.com/   (저장소 Settings → Pages → Source: GitHub Actions)
 name: Deploy web build to GitHub Pages
 
 on:

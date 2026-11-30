@@ -5,7 +5,7 @@
 
 `main` 에 push 하면 `.github/workflows/pages.yml` 이 웹 빌드를 만들고 브라우저 스모크를 통과한 뒤 GitHub Pages 로 배포한다.
 
-- 주소: https://gyuha.github.io/go-stop/
+- 주소: https://go-stop.gyuha.com/
 - 처음 한 번만 저장소 **Settings → Pages → Source: GitHub Actions** 로 켠다.
 - 로컬 빌드: `task web-build` → `build/web/` (Godot 4.7.2 + 웹 내보내기 템플릿 필요)
 - 로컬에서 열어 보기: `python3 -m http.server -d build/web 8000` 후 http://localhost:8000/

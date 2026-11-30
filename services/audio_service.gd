@@ -45,6 +45,10 @@ func play_bgm(track: String = "game") -> void:
 	if _bgm_player == null:
 		_bgm_player = AudioStreamPlayer.new()
 		_bgm_player.bus = "BGM"
+		# 웹 샘플 재생은 스트림의 loop 를 무시해 곡이 한 번 끝나면 멈춘다. 끝나면 같은 곡을 다시 튼다(데스크톱은 loop 라 finished 가 오지 않는다).
+		_bgm_player.finished.connect(func() -> void:
+			if _bgm_player.stream != null:
+				_bgm_player.play())
 		add_child(_bgm_player)
 	if _bgm_track == track and _bgm_player.playing:
 		return
