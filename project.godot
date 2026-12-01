@@ -13,7 +13,7 @@ config_version=5
 config/name="우리동네 맞고"
 run/main_scene="res://meta/app.tscn"
 config/features=PackedStringArray("4.7", "GL Compatibility")
-boot_splash/bg_color=Color(0.098, 0.102, 0.102, 1)
+boot_splash/bg_color=Color(0.027, 0.133, 0.114, 1)
 boot_splash/show_image=false
 config/icon="res://assets/app_icon/ios/app-store-1024.png"
 
