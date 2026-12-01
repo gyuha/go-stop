@@ -143,7 +143,7 @@ func test_PRES_banner_uses_other_variant_for_opponent() -> void:
 	parts["pres"].my_seat = 1  # 내가 좌석 1 이면 좌석 0 의 뻑은 상대 것
 	var r := eng.apply(s, GameAction.play_card(0, 0))
 	await parts["pres"].play(r.events)
-	assert_true(paths.any(func(p: String) -> bool: return p.ends_with("bbuk_other.png")), str(paths))
+	assert_true(paths.any(func(p: String) -> bool: return p.ends_with("bbuk_other.webp")), str(paths))
 	_free(parts)
 
 

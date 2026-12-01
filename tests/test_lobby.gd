@@ -386,7 +386,7 @@ func test_LOBBY_minjun_skeleton_selection_lifecycle() -> void:
 func test_LOBBY_minjun_selection_before_entering_tree() -> void:
 	var portrait := TextureRect.new()
 	portrait.size = Vector2(252, 228)
-	portrait.texture = load("res://assets/avatars/ui/min_jun.png")
+	portrait.texture = load("res://assets/avatars/ui/min_jun.webp")
 	var rig := CharacterPortrait.attach(portrait, "min_jun")
 	rig.set_playing(true)
 	_tree().root.add_child(portrait)

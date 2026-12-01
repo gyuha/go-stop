@@ -68,7 +68,7 @@ func _back() -> Texture2D:
 		return null
 	if back_texture_override != null:
 		return back_texture_override
-	return CardSkinService.texture(CardSkinService.current, "back.png")
+	return CardSkinService.texture(CardSkinService.current, "back.webp")
 
 
 func _area() -> Vector2:

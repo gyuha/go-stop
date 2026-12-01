@@ -6,8 +6,8 @@ func test_SKIN_catalog_and_invalid_value_recovery() -> void:
 		assert_eq(CardSkinService.normalize(value), "original")
 	assert_false(CardSkinService.available("missing"))
 	assert_eq(CardSkinService.activate("missing"), "original")
-	assert_not_null(CardSkinService.texture("original", "51.png"))
-	assert_not_null(CardSkinService.texture("original", "back.png"))
+	assert_not_null(CardSkinService.texture("original", "51.webp"))
+	assert_not_null(CardSkinService.texture("original", "back.webp"))
 
 
 func test_SKIN_setting_roundtrip_and_old_profile() -> void:
@@ -45,11 +45,11 @@ func test_SKIN_full_decks_cache_and_immediate_refresh() -> void:
 		# Incomplete assets must fall back for the entire deck, never individual cards.
 		assert_eq(actual, key if CardSkinService.available(key) else "original")
 		CardSkinService.refresh_tree(root)
-		assert_eq(face.texture, CardSkinService.texture(actual, "01.png"))
-		assert_eq(back.texture, CardSkinService.texture(actual, "back.png"))
-		assert_eq(CardSkinService.texture(actual, "01.png"), CardSkinService.texture(actual, "01.png"))
+		assert_eq(face.texture, CardSkinService.texture(actual, "01.webp"))
+		assert_eq(back.texture, CardSkinService.texture(actual, "back.webp"))
+		assert_eq(CardSkinService.texture(actual, "01.webp"), CardSkinService.texture(actual, "01.webp"))
 		for i in range(1, 52):
-			assert_not_null(CardSkinService.texture(actual, "%02d.png" % i))
+			assert_not_null(CardSkinService.texture(actual, "%02d.webp" % i))
 	root.free()
 	CardSkinService.activate("original")
 
@@ -79,8 +79,8 @@ func test_SKIN_installed_decks_are_complete() -> void:
 			continue
 		assert_eq(CardSkinService.activate(key), key, "%s: every texture must decode" % key)
 		for i in range(1, 52):
-			assert_not_null(CardSkinService.texture(key, "%02d.png" % i), "%s/%02d.png" % [key, i])
-		assert_not_null(CardSkinService.texture(key, "back.png"), "%s/back.png" % key)
+			assert_not_null(CardSkinService.texture(key, "%02d.webp" % i), "%s/%02d.webp" % [key, i])
+		assert_not_null(CardSkinService.texture(key, "back.webp"), "%s/back.webp" % key)
 	CardSkinService.activate("original")
 
 
@@ -88,7 +88,7 @@ func test_SKIN_removed_theme_recovers_without_losing_settings() -> void:
 	assert_false(CardSkinService.SKINS.has("night"))
 	assert_false(CardSkinService.available("night"))
 	assert_eq(CardSkinService.activate("night"), "original")
-	assert_eq(CardSkinService.path_for("night", "01.png"), CardSkinService.path_for("original", "01.png"))
+	assert_eq(CardSkinService.path_for("night", "01.webp"), CardSkinService.path_for("original", "01.webp"))
 	var save := SaveService.new()
 	save.root = "user://tests/removed_skin/"
 	DirAccess.make_dir_recursive_absolute(ProjectSettings.globalize_path(save.root))

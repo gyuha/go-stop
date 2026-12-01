@@ -10,7 +10,7 @@
     {
       "id": "background",
       "type": "image",
-      "image": "background.png",
+      "image": "background.webp",
       "x": 0,
       "y": 0,
       "width": 1080,
@@ -66,7 +66,7 @@
     {
       "id": "min_jun_frame",
       "type": "image",
-      "image": "card_frame.png",
+      "image": "card_frame.webp",
       "x": 90,
       "y": 250,
       "width": 288,
@@ -129,7 +129,7 @@
     {
       "id": "min_jun_portrait",
       "type": "image",
-      "image": "characters/min_jun.png",
+      "image": "characters/min_jun.webp",
       "x": 108,
       "y": 298,
       "width": 252,
@@ -195,7 +195,7 @@
     {
       "id": "lee_professor_frame",
       "type": "image",
-      "image": "card_frame.png",
+      "image": "card_frame.webp",
       "x": 396,
       "y": 250,
       "width": 288,
@@ -258,7 +258,7 @@
     {
       "id": "lee_professor_portrait",
       "type": "image",
-      "image": "characters/lee_professor.png",
+      "image": "characters/lee_professor.webp",
       "x": 414,
       "y": 298,
       "width": 252,
@@ -324,7 +324,7 @@
     {
       "id": "na_rocker_frame",
       "type": "image",
-      "image": "card_frame.png",
+      "image": "card_frame.webp",
       "x": 702,
       "y": 250,
       "width": 288,
@@ -387,7 +387,7 @@
     {
       "id": "na_rocker_portrait",
       "type": "image",
-      "image": "characters/na_rocker.png",
+      "image": "characters/na_rocker.webp",
       "x": 720,
       "y": 298,
       "width": 252,
@@ -453,7 +453,7 @@
     {
       "id": "oh_driver_frame",
       "type": "image",
-      "image": "card_frame.png",
+      "image": "card_frame.webp",
       "x": 90,
       "y": 615,
       "width": 288,
@@ -516,7 +516,7 @@
     {
       "id": "oh_driver_portrait",
       "type": "image",
-      "image": "characters/oh_driver.png",
+      "image": "characters/oh_driver.webp",
       "x": 108,
       "y": 663,
       "width": 252,
@@ -582,7 +582,7 @@
     {
       "id": "sun_hee_frame",
       "type": "image",
-      "image": "card_frame.png",
+      "image": "card_frame.webp",
       "x": 396,
       "y": 615,
       "width": 288,
@@ -645,7 +645,7 @@
     {
       "id": "sun_hee_portrait",
       "type": "image",
-      "image": "characters/sun_hee.png",
+      "image": "characters/sun_hee.webp",
       "x": 414,
       "y": 663,
       "width": 252,
@@ -711,7 +711,7 @@
     {
       "id": "bok_sun_frame",
       "type": "image",
-      "image": "card_frame.png",
+      "image": "card_frame.webp",
       "x": 702,
       "y": 615,
       "width": 288,
@@ -774,7 +774,7 @@
     {
       "id": "bok_sun_portrait",
       "type": "image",
-      "image": "characters/bok_sun.png",
+      "image": "characters/bok_sun.webp",
       "x": 720,
       "y": 663,
       "width": 252,
@@ -840,7 +840,7 @@
     {
       "id": "jin_chef_frame",
       "type": "image",
-      "image": "card_frame.png",
+      "image": "card_frame.webp",
       "x": 90,
       "y": 980,
       "width": 288,
@@ -903,7 +903,7 @@
     {
       "id": "jin_chef_portrait",
       "type": "image",
-      "image": "characters/jin_chef.png",
+      "image": "characters/jin_chef.webp",
       "x": 108,
       "y": 1028,
       "width": 252,
@@ -969,7 +969,7 @@
     {
       "id": "kang_coach_frame",
       "type": "image",
-      "image": "card_frame.png",
+      "image": "card_frame.webp",
       "x": 396,
       "y": 980,
       "width": 288,
@@ -1032,7 +1032,7 @@
     {
       "id": "kang_coach_portrait",
       "type": "image",
-      "image": "characters/kang_coach.png",
+      "image": "characters/kang_coach.webp",
       "x": 414,
       "y": 1028,
       "width": 252,
@@ -1120,7 +1120,7 @@
     {
       "id": "park_boss_frame",
       "type": "image",
-      "image": "card_frame.png",
+      "image": "card_frame.webp",
       "x": 702,
       "y": 980,
       "width": 288,
@@ -1183,7 +1183,7 @@
     {
       "id": "park_boss_portrait",
       "type": "image",
-      "image": "characters/park_boss.png",
+      "image": "characters/park_boss.webp",
       "x": 720,
       "y": 1028,
       "width": 252,
@@ -1271,7 +1271,7 @@
     {
       "id": "bae_gentleman_frame",
       "type": "image",
-      "image": "card_frame.png",
+      "image": "card_frame.webp",
       "x": 90,
       "y": 1345,
       "width": 288,
@@ -1334,7 +1334,7 @@
     {
       "id": "bae_gentleman_portrait",
       "type": "image",
-      "image": "characters/bae_gentleman.png",
+      "image": "characters/bae_gentleman.webp",
       "x": 108,
       "y": 1393,
       "width": 252,
@@ -1422,7 +1422,7 @@
     {
       "id": "jang_detective_frame",
       "type": "image",
-      "image": "card_frame.png",
+      "image": "card_frame.webp",
       "x": 396,
       "y": 1345,
       "width": 288,
@@ -1485,7 +1485,7 @@
     {
       "id": "jang_detective_portrait",
       "type": "image",
-      "image": "characters/jang_detective.png",
+      "image": "characters/jang_detective.webp",
       "x": 414,
       "y": 1393,
       "width": 252,
@@ -1573,7 +1573,7 @@
     {
       "id": "hong_player_frame",
       "type": "image",
-      "image": "card_frame.png",
+      "image": "card_frame.webp",
       "x": 702,
       "y": 1345,
       "width": 288,
@@ -1636,7 +1636,7 @@
     {
       "id": "hong_player_portrait",
       "type": "image",
-      "image": "characters/hong_player.png",
+      "image": "characters/hong_player.webp",
       "x": 720,
       "y": 1393,
       "width": 252,
@@ -1724,7 +1724,7 @@
     {
       "id": "yoon_madam_frame",
       "type": "image",
-      "image": "card_frame.png",
+      "image": "card_frame.webp",
       "x": 90,
       "y": 1710,
       "width": 288,
@@ -1787,7 +1787,7 @@
     {
       "id": "yoon_madam_portrait",
       "type": "image",
-      "image": "characters/yoon_madam.png",
+      "image": "characters/yoon_madam.webp",
       "x": 108,
       "y": 1758,
       "width": 252,
@@ -1875,7 +1875,7 @@
     {
       "id": "choi_master_frame",
       "type": "image",
-      "image": "card_frame.png",
+      "image": "card_frame.webp",
       "x": 396,
       "y": 1710,
       "width": 288,
@@ -1938,7 +1938,7 @@
     {
       "id": "choi_master_portrait",
       "type": "image",
-      "image": "characters/choi_master.png",
+      "image": "characters/choi_master.webp",
       "x": 414,
       "y": 1758,
       "width": 252,
@@ -2026,7 +2026,7 @@
     {
       "id": "wang_queen_frame",
       "type": "image",
-      "image": "card_frame.png",
+      "image": "card_frame.webp",
       "x": 702,
       "y": 1710,
       "width": 288,
@@ -2089,7 +2089,7 @@
     {
       "id": "wang_queen_portrait",
       "type": "image",
-      "image": "characters/wang_queen.png",
+      "image": "characters/wang_queen.webp",
       "x": 720,
       "y": 1758,
       "width": 252,
@@ -2199,7 +2199,7 @@
     {
       "id": "detail_panel",
       "type": "image",
-      "image": "ui/detail_paper.png",
+      "image": "ui/detail_paper.webp",
       "x": 70,
       "y": 1150,
       "width": 940,
@@ -2226,7 +2226,7 @@
     {
       "id": "detail_portrait",
       "type": "image",
-      "image": "characters/min_jun.png",
+      "image": "characters/min_jun.webp",
       "x": 35,
       "y": 1138,
       "width": 430,
@@ -2298,7 +2298,7 @@
     {
       "id": "start_button",
       "type": "image",
-      "image": "action_button.png",
+      "image": "action_button.webp",
       "x": 130,
       "y": 1645,
       "width": 820,
@@ -2329,7 +2329,7 @@
     {
       "id": "back_button",
       "type": "image",
-      "image": "action_button.png",
+      "image": "action_button.webp",
       "x": 35,
       "y": 35,
       "width": 300,
@@ -2447,7 +2447,7 @@
     {
       "id": "wallet_panel",
       "type": "image",
-      "image": "ui/wallet_paper.png",
+      "image": "ui/wallet_paper.webp",
       "x": 45,
       "y": 175,
       "width": 990,
@@ -2456,7 +2456,7 @@
     {
       "id": "grid_panel",
       "type": "image",
-      "image": "ui/scroll_teal.png",
+      "image": "ui/scroll_teal.webp",
       "x": 45,
       "y": 430,
       "width": 990,
@@ -2491,7 +2491,7 @@
       "signature_line": "어? 이게 왜 여기서 나와?",
       "point": 10,
       "entry_money": 1000,
-      "image": "characters/min_jun.png",
+      "image": "characters/min_jun.webp",
       "preview_locked": false,
       "preview_selected": true,
       "content_rect": {
@@ -2511,7 +2511,7 @@
       "signature_line": "계산은 맞는데… 왜 불안하지?",
       "point": 20,
       "entry_money": 2000,
-      "image": "characters/lee_professor.png",
+      "image": "characters/lee_professor.webp",
       "preview_locked": false,
       "preview_selected": false,
       "content_rect": {
@@ -2531,7 +2531,7 @@
       "signature_line": "앵콜! 이번엔 내가 고!",
       "point": 30,
       "entry_money": 3000,
-      "image": "characters/na_rocker.png",
+      "image": "characters/na_rocker.webp",
       "preview_locked": false,
       "preview_selected": false,
       "content_rect": {
@@ -2551,7 +2551,7 @@
       "signature_line": "하하! 한 판 더 갑시다!",
       "point": 50,
       "entry_money": 5000,
-      "image": "characters/oh_driver.png",
+      "image": "characters/oh_driver.webp",
       "preview_locked": false,
       "preview_selected": false,
       "content_rect": {
@@ -2571,7 +2571,7 @@
       "signature_line": "웃다가 한 장 놓쳤죠?",
       "point": 100,
       "entry_money": 10000,
-      "image": "characters/sun_hee.png",
+      "image": "characters/sun_hee.webp",
       "preview_locked": false,
       "preview_selected": false,
       "content_rect": {
@@ -2591,7 +2591,7 @@
       "signature_line": "됐다! 오늘 감 좋다!",
       "point": 150,
       "entry_money": 15000,
-      "image": "characters/bok_sun.png",
+      "image": "characters/bok_sun.webp",
       "preview_locked": false,
       "preview_selected": false,
       "content_rect": {
@@ -2611,7 +2611,7 @@
       "signature_line": "이 패가 오늘의 비법!",
       "point": 250,
       "entry_money": 25000,
-      "image": "characters/jin_chef.png",
+      "image": "characters/jin_chef.webp",
       "preview_locked": false,
       "preview_selected": false,
       "content_rect": {
@@ -2631,7 +2631,7 @@
       "signature_line": "자, 리듬 타고 한 장!",
       "point": 400,
       "entry_money": 40000,
-      "image": "characters/kang_coach.png",
+      "image": "characters/kang_coach.webp",
       "preview_locked": true,
       "preview_selected": false,
       "content_rect": {
@@ -2651,7 +2651,7 @@
       "signature_line": "이 판, 계약 끝났어!",
       "point": 600,
       "entry_money": 60000,
-      "image": "characters/park_boss.png",
+      "image": "characters/park_boss.webp",
       "preview_locked": true,
       "preview_selected": false,
       "content_rect": {
@@ -2671,7 +2671,7 @@
       "signature_line": "먼저 하시죠, 후회 없이.",
       "point": 1000,
       "entry_money": 100000,
-      "image": "characters/bae_gentleman.png",
+      "image": "characters/bae_gentleman.webp",
       "preview_locked": true,
       "preview_selected": false,
       "content_rect": {
@@ -2691,7 +2691,7 @@
       "signature_line": "그 패, 수상한데?",
       "point": 1500,
       "entry_money": 150000,
-      "image": "characters/jang_detective.png",
+      "image": "characters/jang_detective.webp",
       "preview_locked": true,
       "preview_selected": false,
       "content_rect": {
@@ -2711,7 +2711,7 @@
       "signature_line": "받아라, 내 한 방!",
       "point": 2500,
       "entry_money": 250000,
-      "image": "characters/hong_player.png",
+      "image": "characters/hong_player.webp",
       "preview_locked": true,
       "preview_selected": false,
       "content_rect": {
@@ -2731,7 +2731,7 @@
       "signature_line": "내 미소도 읽어 봐요.",
       "point": 4000,
       "entry_money": 400000,
-      "image": "characters/yoon_madam.png",
+      "image": "characters/yoon_madam.webp",
       "preview_locked": true,
       "preview_selected": false,
       "content_rect": {
@@ -2751,7 +2751,7 @@
       "signature_line": "패보다 마음을 읽지.",
       "point": 6000,
       "entry_money": 600000,
-      "image": "characters/choi_master.png",
+      "image": "characters/choi_master.webp",
       "preview_locked": true,
       "preview_selected": false,
       "content_rect": {
@@ -2771,7 +2771,7 @@
       "signature_line": "판은 내가 깔았지.",
       "point": 10000,
       "entry_money": 1000000,
-      "image": "characters/wang_queen.png",
+      "image": "characters/wang_queen.webp",
       "preview_locked": true,
       "preview_selected": false,
       "content_rect": {
@@ -2854,11 +2854,11 @@
     "이름·레벨·별칭을 독립 Label로 분리하고 점당 금액과 입장료도 두 개의 별도 영역으로 표시한다."
   ],
   "reference": {
-    "image": "current_stage_reference.png"
+    "image": "current_stage_reference.webp"
   },
   "preview": {
-    "image": "preview.png",
-    "small_image": "preview_540.png"
+    "image": "preview.webp",
+    "small_image": "preview_540.webp"
   },
   "data_sources": {
     "characters": "characters.json",
@@ -2961,14 +2961,14 @@
     "safe_width_fraction": 0.56,
     "capsule_height": 112,
     "non_interactive": true,
-    "asset": "ui/multiplier_coin.png",
+    "asset": "ui/multiplier_coin.webp",
     "font": {
       "path": "res://assets/fonts/TmoneyRoundWindExtraBold.otf",
       "existing_project_font": true,
       "base": 44,
       "min": 34
     },
-    "button_asset": "ui/recharge_button_coin.png",
+    "button_asset": "ui/recharge_button_coin.webp",
     "anchor_y_rule": "policy mult <=10: visual coin center on button red-face top-right; future expanded/capsule: bottom at charge_label.top - 8",
     "charge_red_center_local": [
       187.5,

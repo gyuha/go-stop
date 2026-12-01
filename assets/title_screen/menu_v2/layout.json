@@ -17,7 +17,7 @@
     {
       "id": "background",
       "z": 0,
-      "image": "background.png",
+      "image": "background.webp",
       "x": 0,
       "y": 0,
       "width": 1080,
@@ -29,7 +29,7 @@
     {
       "id": "choi_master",
       "z": 13,
-      "image": "characters/choi_master.png",
+      "image": "characters/choi_master.webp",
       "x": 380,
       "y": 900,
       "width": 1000,
@@ -49,7 +49,7 @@
     {
       "id": "park_boss",
       "z": 10,
-      "image": "characters/park_boss.png",
+      "image": "characters/park_boss.webp",
       "x": -260,
       "y": 520,
       "width": 1050,
@@ -69,7 +69,7 @@
     {
       "id": "bok_sun",
       "z": 11,
-      "image": "characters/bok_sun.png",
+      "image": "characters/bok_sun.webp",
       "x": 390,
       "y": 530,
       "width": 900,
@@ -89,7 +89,7 @@
     {
       "id": "kang_coach",
       "z": 12,
-      "image": "characters/kang_coach.png",
+      "image": "characters/kang_coach.webp",
       "x": -320,
       "y": 790,
       "width": 930,
@@ -109,7 +109,7 @@
     {
       "id": "wang_queen",
       "z": 20,
-      "image": "characters/wang_queen.png",
+      "image": "characters/wang_queen.webp",
       "x": 20,
       "y": 730,
       "width": 960,
@@ -129,7 +129,7 @@
     {
       "id": "title_logo",
       "z": 30,
-      "image": "title_logo.png",
+      "image": "title_logo.webp",
       "x": 150,
       "y": 75,
       "width": 780,
@@ -156,7 +156,7 @@
     {
       "id": "start_button",
       "z": 40,
-      "image": "buttons/primary.png",
+      "image": "buttons/primary.webp",
       "x": 100,
       "y": 1430,
       "width": 880,
@@ -187,7 +187,7 @@
     {
       "id": "stats_button",
       "z": 44,
-      "image": "buttons/secondary.png",
+      "image": "buttons/secondary.webp",
       "x": 125,
       "y": 1685,
       "width": 390,
@@ -218,7 +218,7 @@
     {
       "id": "settings_button",
       "z": 46,
-      "image": "buttons/secondary.png",
+      "image": "buttons/secondary.webp",
       "x": 565,
       "y": 1685,
       "width": 390,
@@ -275,15 +275,15 @@
     "씬과 게임 로직은 변경하지 않았다."
   ],
   "reference": {
-    "image": "title_reference.png",
+    "image": "title_reference.webp",
     "usage": "원본 생성 콘셉트"
   },
   "current_menu_reference": {
-    "image": "current_menu_reference.png",
+    "image": "current_menu_reference.webp",
     "usage": "사용자가 제공한 기존 메뉴"
   },
   "preview": {
-    "image": "preview.png",
+    "image": "preview.webp",
     "usage": "큰 시작 버튼과 전적·설정의 하단 2단 배치 미리보기"
   },
   "responsive": {

@@ -45,7 +45,7 @@ func _step(effect: GoEffect, seconds: float) -> void:
 
 func test_GO_production_assets_have_transparency_and_no_clipped_ink() -> void:
 	for name in ["go_digit_1", "go_digit_2", "go_digit_3", "go_digit_4", "go_digit_5", "go_digit_6", "go_digit_7", "go_digit_8", "go_digit_9", "go_character"]:
-		var path: String = GoEffect.ASSET_DIR + name + ".png"
+		var path: String = GoEffect.ASSET_DIR + name + ".webp"
 		assert_true(ResourceLoader.exists(path), path)
 		if not ResourceLoader.exists(path):
 			continue
@@ -216,7 +216,7 @@ func test_GO_8_and_9_restore_then_confirm_once_and_use_their_own_texture() -> vo
 		assert_true(screen.go_effect.visible)
 		assert_false(screen._banner_rect.visible, "8/9 uses the new independent sprite path")
 		if screen.go_effect.number.texture is AtlasTexture:
-			assert_true((screen.go_effect.number.texture as AtlasTexture).atlas.resource_path.ends_with("go_digit_%d.png" % count))
+			assert_true((screen.go_effect.number.texture as AtlasTexture).atlas.resource_path.ends_with("go_digit_%d.webp" % count))
 		await _drop(screen)
 
 

@@ -28,7 +28,7 @@
       "id": "go",
       "glyph": "고",
       "unicode": "U+ACE0",
-      "file": "event_character_go.png",
+      "file": "event_character_go.webp",
       "canvas_size": [
         1024,
         1024
@@ -49,14 +49,14 @@
       "visible_height": 833,
       "transparent_canvas_fraction": 0.60561,
       "fully_transparent_edges": true,
-      "sha256": "e43660960644a19a0fc3537bda9ac84f30a45a7b1cb0ea9ad637d0db728928b2",
+      "sha256": "4987f65fa5fc61140ad2bdc97bfdaa817547d6a7352664016d0ba46ea99b2538",
       "optical_scale": 0.9988
     },
     {
       "id": "do",
       "glyph": "도",
       "unicode": "U+B3C4",
-      "file": "event_character_do.png",
+      "file": "event_character_do.webp",
       "canvas_size": [
         1024,
         1024
@@ -77,14 +77,14 @@
       "visible_height": 806,
       "transparent_canvas_fraction": 0.64772,
       "fully_transparent_edges": true,
-      "sha256": "1b4f60d8cd2bfd3308886917de5cad055d0f92f67a04d2733a1bc9db4ac068eb",
+      "sha256": "1b0b259c24fcfb0811532b57aed05494632761dda4e5053138466358f3c949fc",
       "optical_scale": 1.032258
     },
     {
       "id": "ri",
       "glyph": "리",
       "unicode": "U+B9AC",
-      "file": "event_character_ri.png",
+      "file": "event_character_ri.webp",
       "canvas_size": [
         1024,
         1024
@@ -105,14 +105,14 @@
       "visible_height": 832,
       "transparent_canvas_fraction": 0.59126,
       "fully_transparent_edges": true,
-      "sha256": "67717a4c744df8480ae0785b54da3ea447997d278e9a12150789184f8a087510",
+      "sha256": "f24162f3cb1a2d263a3c9e8afca9f094f5dec7097caf17eb9893a9cbb49321a1",
       "optical_scale": 1.0
     },
     {
       "id": "cho",
       "glyph": "초",
       "unicode": "U+CD08",
-      "file": "event_character_cho.png",
+      "file": "event_character_cho.webp",
       "canvas_size": [
         1024,
         1024
@@ -133,14 +133,14 @@
       "visible_height": 832,
       "transparent_canvas_fraction": 0.65129,
       "fully_transparent_edges": true,
-      "sha256": "8246d347e6eec4797dc4528df273c19ff573d4f044ecf892916a656d615530e9",
+      "sha256": "6148566dc8b43fcf45040a4c0076a5f35a1b861cc6ab810212d2ece2c9e0d7b8",
       "optical_scale": 1.0
     },
     {
       "id": "dan",
       "glyph": "단",
       "unicode": "U+B2E8",
-      "file": "event_character_dan.png",
+      "file": "event_character_dan.webp",
       "canvas_size": [
         1024,
         1024
@@ -161,14 +161,14 @@
       "visible_height": 832,
       "transparent_canvas_fraction": 0.63752,
       "fully_transparent_edges": true,
-      "sha256": "67494b2baaeec5cdc422e00d92291a908f75b6547bf2e3fd04ef5b59809f2d1c",
+      "sha256": "8b93f44a388c8ef20b11c5ff1c58f9cbdc708113cbc70b00d1f4617ee823261b",
       "optical_scale": 1.0
     },
     {
       "id": "hong",
       "glyph": "홍",
       "unicode": "U+D64D",
-      "file": "event_character_hong.png",
+      "file": "event_character_hong.webp",
       "canvas_size": [
         1024,
         1024
@@ -189,14 +189,14 @@
       "visible_height": 832,
       "transparent_canvas_fraction": 0.72711,
       "fully_transparent_edges": true,
-      "sha256": "cfe7762c0866a9aca8b7a5ffb1067252eac1ba3604fec2d9156eba502705307f",
+      "sha256": "c578b9daa5c3108367a24227f5176a80ddbaf25bb0ae68326e5798ad4dc26fcf",
       "optical_scale": 1.0
     },
     {
       "id": "cheong",
       "glyph": "청",
       "unicode": "U+CCAD",
-      "file": "event_character_cheong.png",
+      "file": "event_character_cheong.webp",
       "canvas_size": [
         1024,
         1024
@@ -217,14 +217,14 @@
       "visible_height": 832,
       "transparent_canvas_fraction": 0.68747,
       "fully_transparent_edges": true,
-      "sha256": "9cc7ea4efd8ccab5b73cfd0a504ae0ebaf61b4626a0a81c9e7fba517fe553de6",
+      "sha256": "353f9d5b040210046f3c7828ae043d1c428372edb82e0042b2345f51260ce945",
       "optical_scale": 1.0
     },
     {
       "id": "sam",
       "glyph": "삼",
       "unicode": "U+C0BC",
-      "file": "event_character_sam.png",
+      "file": "event_character_sam.webp",
       "canvas_size": [
         1024,
         1024
@@ -245,14 +245,14 @@
       "visible_height": 832,
       "transparent_canvas_fraction": 0.70123,
       "fully_transparent_edges": true,
-      "sha256": "d775720b8f1b36d1b26537bb8d5e95b9d7559b905b905790d23bf1b9c789852a",
+      "sha256": "db02c8bd8e97b3d2cb7be9c8ca0312d57808e69b88e7ad07b555de12d9f42e4b",
       "optical_scale": 1.0
     },
     {
       "id": "gwang",
       "glyph": "광",
       "unicode": "U+AD11",
-      "file": "event_character_gwang.png",
+      "file": "event_character_gwang.webp",
       "canvas_size": [
         1024,
         1024
@@ -273,14 +273,14 @@
       "visible_height": 832,
       "transparent_canvas_fraction": 0.66337,
       "fully_transparent_edges": true,
-      "sha256": "c7fa91997a5062d5737c6c44c9fb0aa4a3ccc23b68eae9b2d8782638e7a97541",
+      "sha256": "b74332f332446fa42780194d2d0881cc89042d01cb47db6f999afcbb3257acbd",
       "optical_scale": 1.0
     },
     {
       "id": "bi",
       "glyph": "비",
       "unicode": "U+BE44",
-      "file": "event_character_bi.png",
+      "file": "event_character_bi.webp",
       "canvas_size": [
         1024,
         1024
@@ -301,14 +301,14 @@
       "visible_height": 832,
       "transparent_canvas_fraction": 0.67864,
       "fully_transparent_edges": true,
-      "sha256": "a541e8e640236e49d1e090f8eb770995abe4f2185f15883a41944f675e01f26c",
+      "sha256": "2ed490e4882ad7b84c5a3834fc1c8970718b153f76c6bd92ced181b0ee208edd",
       "optical_scale": 1.0
     },
     {
       "id": "sa",
       "glyph": "사",
       "unicode": "U+C0AC",
-      "file": "event_character_sa.png",
+      "file": "event_character_sa.webp",
       "canvas_size": [
         1024,
         1024
@@ -329,14 +329,14 @@
       "visible_height": 804,
       "transparent_canvas_fraction": 0.72831,
       "fully_transparent_edges": true,
-      "sha256": "599a87edbb910c99f8d472f3e061550019c8e4fbc632e869711ffe17c4557637",
+      "sha256": "360f5242aa6767b897f3c4758c7192351d2a1795d0c4dafa551e34c3e58cca2a",
       "optical_scale": 1.034826
     },
     {
       "id": "o",
       "glyph": "오",
       "unicode": "U+C624",
-      "file": "event_character_o.png",
+      "file": "event_character_o.webp",
       "canvas_size": [
         1024,
         1024
@@ -357,7 +357,7 @@
       "visible_height": 831,
       "transparent_canvas_fraction": 0.64681,
       "fully_transparent_edges": true,
-      "sha256": "9950c9399a8690feb3e976a47f7d74fd7c1504a1ea085ce35cdcaf3a70c3d1be",
+      "sha256": "a766553d12d16eb1e2408821a803eebf8b602dd853311cb61f4e1e6fb94ff5f3",
       "optical_scale": 1.001203
     }
   ],
@@ -371,11 +371,11 @@
         "ri"
       ],
       "glyph_files": [
-        "event_character_go.png",
-        "event_character_do.png",
-        "event_character_ri.png"
+        "event_character_go.webp",
+        "event_character_do.webp",
+        "event_character_ri.webp"
       ],
-      "static_label_file": "event_label_godori.png",
+      "static_label_file": "event_label_godori.webp",
       "static_label_stats": {
         "canvas_size": [
           960,
@@ -409,10 +409,10 @@
         "dan"
       ],
       "glyph_files": [
-        "event_character_cho.png",
-        "event_character_dan.png"
+        "event_character_cho.webp",
+        "event_character_dan.webp"
       ],
-      "static_label_file": "event_label_chodan.png",
+      "static_label_file": "event_label_chodan.webp",
       "static_label_stats": {
         "canvas_size": [
           581,
@@ -446,10 +446,10 @@
         "dan"
       ],
       "glyph_files": [
-        "event_character_hong.png",
-        "event_character_dan.png"
+        "event_character_hong.webp",
+        "event_character_dan.webp"
       ],
-      "static_label_file": "event_label_hongdan.png",
+      "static_label_file": "event_label_hongdan.webp",
       "static_label_stats": {
         "canvas_size": [
           537,
@@ -483,10 +483,10 @@
         "dan"
       ],
       "glyph_files": [
-        "event_character_cheong.png",
-        "event_character_dan.png"
+        "event_character_cheong.webp",
+        "event_character_dan.webp"
       ],
-      "static_label_file": "event_label_cheongdan.png",
+      "static_label_file": "event_label_cheongdan.webp",
       "static_label_stats": {
         "canvas_size": [
           557,
@@ -520,10 +520,10 @@
         "gwang"
       ],
       "glyph_files": [
-        "event_character_sam.png",
-        "event_character_gwang.png"
+        "event_character_sam.webp",
+        "event_character_gwang.webp"
       ],
-      "static_label_file": "event_label_samgwang.png",
+      "static_label_file": "event_label_samgwang.webp",
       "static_label_stats": {
         "canvas_size": [
           607,
@@ -558,11 +558,11 @@
         "gwang"
       ],
       "glyph_files": [
-        "event_character_bi.png",
-        "event_character_sam.png",
-        "event_character_gwang.png"
+        "event_character_bi.webp",
+        "event_character_sam.webp",
+        "event_character_gwang.webp"
       ],
-      "static_label_file": "event_label_bisamgwang.png",
+      "static_label_file": "event_label_bisamgwang.webp",
       "static_label_stats": {
         "canvas_size": [
           862,
@@ -596,10 +596,10 @@
         "gwang"
       ],
       "glyph_files": [
-        "event_character_sa.png",
-        "event_character_gwang.png"
+        "event_character_sa.webp",
+        "event_character_gwang.webp"
       ],
-      "static_label_file": "event_label_sagwang.png",
+      "static_label_file": "event_label_sagwang.webp",
       "static_label_stats": {
         "canvas_size": [
           649,
@@ -633,10 +633,10 @@
         "gwang"
       ],
       "glyph_files": [
-        "event_character_o.png",
-        "event_character_gwang.png"
+        "event_character_o.webp",
+        "event_character_gwang.webp"
       ],
-      "static_label_file": "event_label_ogwang.png",
+      "static_label_file": "event_label_ogwang.webp",
       "static_label_stats": {
         "canvas_size": [
           625,

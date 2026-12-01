@@ -11,10 +11,10 @@
             "name": "장 형사",
             "state": "player_win",
             "opponent_emotion": "defeat",
-            "path": "/workspace/scratch/324a6d04ac22/result_poses/jang_detective/player_win.png",
-            "source": "/workspace/scratch/324a6d04ac22/generated_images/exec-5d8d24ca-6686-41a5-a737-afa1aec09e52.png",
+            "path": "/workspace/scratch/324a6d04ac22/result_poses/jang_detective/player_win.webp",
+            "source": "/workspace/scratch/324a6d04ac22/generated_images/exec-5d8d24ca-6686-41a5-a737-afa1aec09e52.webp",
             "prompt": "Use case: identity-preserve. Create one polished Korean Matgo game result character sprite using the attached image as the exact identity and visual style reference. Preserve face identity, age, hairstyle, hair color, clothing colors, outfit, jewelry, footwear, and detailed cartoon rendering. Change only expression and pose. Full body entirely visible, all fingers and footwear inside canvas. Square 1:1 composition, centrally framed with 5% safe transparent margin, large readable face, no extreme perspective. Genuine alpha transparent background. No text, speech bubbles, frame, scene, extra people, confetti, glow, or ground shadow. Friendly PG card-game emotion, not distress or violence. Character 장 형사. Defeated, comic disbelief: squatting with slumped shoulders, one palm against forehead, rueful open-mouthed frown, other hand loosely holding lowered hwatu cards.",
-            "reference": "/workspace/scratch/324a6d04ac22/result_poses/references_three/exec-b557334d-0351-4a1c-b923-d09cc33af4bc.png",
+            "reference": "/workspace/scratch/324a6d04ac22/result_poses/references_three/exec-b557334d-0351-4a1c-b923-d09cc33af4bc.webp",
             "reference_library_id": "libfile_1f58981682f88191ae0554310d49652c"
           },
           {
@@ -22,10 +22,10 @@
             "name": "장 형사",
             "state": "player_lose",
             "opponent_emotion": "victory",
-            "path": "/workspace/scratch/324a6d04ac22/result_poses/jang_detective/player_lose.png",
-            "source": "/workspace/scratch/324a6d04ac22/generated_images/exec-efbf969f-8d61-494f-8629-2c831ce5e34f.png",
+            "path": "/workspace/scratch/324a6d04ac22/result_poses/jang_detective/player_lose.webp",
+            "source": "/workspace/scratch/324a6d04ac22/generated_images/exec-efbf969f-8d61-494f-8629-2c831ce5e34f.webp",
             "prompt": "Use case: identity-preserve. Create one polished Korean Matgo game result character sprite using the attached image as the exact identity and visual style reference. Preserve face identity, age, hairstyle, hair color, clothing colors, outfit, jewelry, footwear, and detailed cartoon rendering. Change only expression and pose. Full body entirely visible, all fingers and footwear inside canvas. Square 1:1 composition, centrally framed with 5% safe transparent margin, large readable face, no extreme perspective. Genuine alpha transparent background. No text, speech bubbles, frame, scene, extra people, confetti, glow, or ground shadow. Friendly PG card-game emotion, not distress or violence. Character 장 형사. Victorious: squatting upright, broad knowing grin, small celebratory fist near shoulder, other hand proudly holding hwatu cards.",
-            "reference": "/workspace/scratch/324a6d04ac22/result_poses/references_three/exec-b557334d-0351-4a1c-b923-d09cc33af4bc.png",
+            "reference": "/workspace/scratch/324a6d04ac22/result_poses/references_three/exec-b557334d-0351-4a1c-b923-d09cc33af4bc.webp",
             "reference_library_id": "libfile_1f58981682f88191ae0554310d49652c"
           },
           {
@@ -33,10 +33,10 @@
             "name": "홍 여사",
             "state": "player_win",
             "opponent_emotion": "defeat",
-            "path": "/workspace/scratch/324a6d04ac22/result_poses/hong_player/player_win.png",
-            "source": "/workspace/scratch/324a6d04ac22/generated_images/exec-dbaf6352-b27f-436b-a484-c3dae08f0fa1.png",
+            "path": "/workspace/scratch/324a6d04ac22/result_poses/hong_player/player_win.webp",
+            "source": "/workspace/scratch/324a6d04ac22/generated_images/exec-dbaf6352-b27f-436b-a484-c3dae08f0fa1.webp",
             "prompt": "Use case: identity-preserve. Create one polished Korean Matgo game result character sprite using the attached image as the exact identity and visual style reference. Preserve face identity, age, hairstyle, hair color, clothing colors, outfit, jewelry, footwear, and detailed cartoon rendering. Change only expression and pose. Full body entirely visible, all fingers and footwear inside canvas. Square 1:1 composition, centrally framed with 5% safe transparent margin, large readable face, no extreme perspective. Genuine alpha transparent background. No text, speech bubbles, frame, scene, extra people, confetti, glow, or ground shadow. Friendly PG card-game emotion, not distress or violence.  Keep face and expressive hands in the upper central area so a lower result panel cannot obscure them. Allow about 10% safe margin at right and bottom. Character 홍 여사. Defeated: kneeling on one knee, shoulders lowered, an expressive annoyed pout, one hand on hip, other hand holding lowered hwatu cards. Funny competitive frustration.",
-            "reference": "/workspace/scratch/324a6d04ac22/result_poses/references_three/exec-e5ccd1b5-4446-413a-ae75-780022d5b25a.png",
+            "reference": "/workspace/scratch/324a6d04ac22/result_poses/references_three/exec-e5ccd1b5-4446-413a-ae75-780022d5b25a.webp",
             "reference_library_id": "libfile_14f4663dea4c8191a29137d58d933287"
           },
           {
@@ -44,10 +44,10 @@
             "name": "홍 여사",
             "state": "player_lose",
             "opponent_emotion": "victory",
-            "path": "/workspace/scratch/324a6d04ac22/result_poses/hong_player/player_lose.png",
-            "source": "/workspace/scratch/324a6d04ac22/generated_images/exec-3f6aefc1-aa8f-46ab-b8a3-cfb37634092f.png",
+            "path": "/workspace/scratch/324a6d04ac22/result_poses/hong_player/player_lose.webp",
+            "source": "/workspace/scratch/324a6d04ac22/generated_images/exec-3f6aefc1-aa8f-46ab-b8a3-cfb37634092f.webp",
             "prompt": "Use case: identity-preserve. Create one polished Korean Matgo game result character sprite using the attached image as the exact identity and visual style reference. Preserve face identity, age, hairstyle, hair color, clothing colors, outfit, jewelry, footwear, and detailed cartoon rendering. Change only expression and pose. Full body entirely visible, all fingers and footwear inside canvas. Square 1:1 composition, centrally framed with 5% safe transparent margin, large readable face, no extreme perspective. Genuine alpha transparent background. No text, speech bubbles, frame, scene, extra people, confetti, glow, or ground shadow. Friendly PG card-game emotion, not distress or violence.  Keep face and expressive hands in the upper central area so a lower result panel cannot obscure them. Allow about 10% safe margin at right and bottom. Character 홍 여사. Victorious: energetic one-knee kneeling celebration, confident wide smile and one raised fist, other hand holding hwatu cards.",
-            "reference": "/workspace/scratch/324a6d04ac22/result_poses/references_three/exec-e5ccd1b5-4446-413a-ae75-780022d5b25a.png",
+            "reference": "/workspace/scratch/324a6d04ac22/result_poses/references_three/exec-e5ccd1b5-4446-413a-ae75-780022d5b25a.webp",
             "reference_library_id": "libfile_14f4663dea4c8191a29137d58d933287"
           },
           {
@@ -55,10 +55,10 @@
             "name": "윤 마담",
             "state": "player_win",
             "opponent_emotion": "defeat",
-            "path": "/workspace/scratch/324a6d04ac22/result_poses/yoon_madam/player_win.png",
-            "source": "/workspace/scratch/324a6d04ac22/generated_images/exec-574beb33-8525-4784-8866-cdf257bd5688.png",
+            "path": "/workspace/scratch/324a6d04ac22/result_poses/yoon_madam/player_win.webp",
+            "source": "/workspace/scratch/324a6d04ac22/generated_images/exec-574beb33-8525-4784-8866-cdf257bd5688.webp",
             "prompt": "Use case: identity-preserve. Create one polished Korean Matgo game result character sprite using the attached image as the exact identity and visual style reference. Preserve face identity, age, hairstyle, hair color, clothing colors, outfit, jewelry, footwear, and detailed cartoon rendering. Change only expression and pose. Full body entirely visible, all fingers and footwear inside canvas. Square 1:1 composition, centrally framed with 5% safe transparent margin, large readable face, no extreme perspective. Genuine alpha transparent background. No text, speech bubbles, frame, scene, extra people, confetti, glow, or ground shadow. Friendly PG card-game emotion, not distress or violence.  Keep face and expressive hands in the upper central area so a lower result panel cannot obscure them. Allow about 10% safe margin at right and bottom. Character 윤 마담. Defeated: standing elegantly but shoulders lowered, incredulous raised eyebrows and disappointed pursed lips, one hand lightly against cheek, cards lowered in other hand.",
-            "reference": "/workspace/scratch/324a6d04ac22/result_poses/references_three/exec-df6097f0-66a1-4953-9ae2-983628dcd3c4.png",
+            "reference": "/workspace/scratch/324a6d04ac22/result_poses/references_three/exec-df6097f0-66a1-4953-9ae2-983628dcd3c4.webp",
             "reference_library_id": "libfile_86843684c29c81919db5965c400c1a20"
           },
           {
@@ -66,10 +66,10 @@
             "name": "윤 마담",
             "state": "player_lose",
             "opponent_emotion": "victory",
-            "path": "/workspace/scratch/324a6d04ac22/result_poses/yoon_madam/player_lose.png",
-            "source": "/workspace/scratch/324a6d04ac22/generated_images/exec-860007c7-2b4c-4a0c-8fa4-9246797cf749.png",
+            "path": "/workspace/scratch/324a6d04ac22/result_poses/yoon_madam/player_lose.webp",
+            "source": "/workspace/scratch/324a6d04ac22/generated_images/exec-860007c7-2b4c-4a0c-8fa4-9246797cf749.webp",
             "prompt": "Use case: identity-preserve. Create one polished Korean Matgo game result character sprite using the attached image as the exact identity and visual style reference. Preserve face identity, age, hairstyle, hair color, clothing colors, outfit, jewelry, footwear, and detailed cartoon rendering. Change only expression and pose. Full body entirely visible, all fingers and footwear inside canvas. Square 1:1 composition, centrally framed with 5% safe transparent margin, large readable face, no extreme perspective. Genuine alpha transparent background. No text, speech bubbles, frame, scene, extra people, confetti, glow, or ground shadow. Friendly PG card-game emotion, not distress or violence.  Keep face and expressive hands in the upper central area so a lower result panel cannot obscure them. Allow about 10% safe margin at right and bottom. Character 윤 마담. Victorious: elegant standing pose, chin raised with delighted knowing smile, one palm gracefully presented outward and cards fanned in the other hand.",
-            "reference": "/workspace/scratch/324a6d04ac22/result_poses/references_three/exec-df6097f0-66a1-4953-9ae2-983628dcd3c4.png",
+            "reference": "/workspace/scratch/324a6d04ac22/result_poses/references_three/exec-df6097f0-66a1-4953-9ae2-983628dcd3c4.webp",
             "reference_library_id": "libfile_86843684c29c81919db5965c400c1a20"
           },
           {
@@ -77,10 +77,10 @@
             "name": "최 도사",
             "state": "player_win",
             "opponent_emotion": "defeat",
-            "path": "/workspace/scratch/324a6d04ac22/result_poses/choi_master/player_win.png",
-            "source": "/workspace/scratch/324a6d04ac22/generated_images/exec-27d2e930-e854-48a8-bf38-02cd9b29fa72.png",
+            "path": "/workspace/scratch/324a6d04ac22/result_poses/choi_master/player_win.webp",
+            "source": "/workspace/scratch/324a6d04ac22/generated_images/exec-27d2e930-e854-48a8-bf38-02cd9b29fa72.webp",
             "prompt": "Use case: identity-preserve. Create one polished Korean Matgo game result character sprite using the attached image as the exact identity and visual style reference. Preserve face identity, age, hairstyle, hair color, clothing colors, outfit, jewelry, footwear, and detailed cartoon rendering. Change only expression and pose. Full body entirely visible, all fingers and footwear inside canvas. Square 1:1 composition, centrally framed with 5% safe transparent margin, large readable face, no extreme perspective. Genuine alpha transparent background. No text, speech bubbles, frame, scene, extra people, confetti, glow, or ground shadow. Friendly PG card-game emotion, not distress or violence.  Keep face and expressive hands in the upper central area so a lower result panel cannot obscure them. Allow about 10% safe margin at right and bottom. Character 최 도사. Defeated: standing with shoulders slumped, eyes widened behind glasses, rueful open-mouth sigh, one hand scratching the back of his head, cards lowered in other hand.",
-            "reference": "/workspace/scratch/324a6d04ac22/result_poses/references_three/exec-6801b415-40a1-4d40-8c71-470a5f3c5c63.png",
+            "reference": "/workspace/scratch/324a6d04ac22/result_poses/references_three/exec-6801b415-40a1-4d40-8c71-470a5f3c5c63.webp",
             "reference_library_id": "libfile_9cd925edabbc8191970ea05b401ae579"
           },
           {
@@ -88,10 +88,10 @@
             "name": "최 도사",
             "state": "player_lose",
             "opponent_emotion": "victory",
-            "path": "/workspace/scratch/324a6d04ac22/result_poses/choi_master/player_lose.png",
-            "source": "/workspace/scratch/324a6d04ac22/generated_images/exec-2cccdd1b-bde8-4f15-aeaf-eff7e90730ba.png",
+            "path": "/workspace/scratch/324a6d04ac22/result_poses/choi_master/player_lose.webp",
+            "source": "/workspace/scratch/324a6d04ac22/generated_images/exec-2cccdd1b-bde8-4f15-aeaf-eff7e90730ba.webp",
             "prompt": "Use case: identity-preserve. Create one polished Korean Matgo game result character sprite using the attached image as the exact identity and visual style reference. Preserve face identity, age, hairstyle, hair color, clothing colors, outfit, jewelry, footwear, and detailed cartoon rendering. Change only expression and pose. Full body entirely visible, all fingers and footwear inside canvas. Square 1:1 composition, centrally framed with 5% safe transparent margin, large readable face, no extreme perspective. Genuine alpha transparent background. No text, speech bubbles, frame, scene, extra people, confetti, glow, or ground shadow. Friendly PG card-game emotion, not distress or violence.  Keep face and expressive hands in the upper central area so a lower result panel cannot obscure them. Allow about 10% safe margin at right and bottom. Character 최 도사. Victorious: standing upright with a warm mischievous laugh, eyes pleasantly narrowed, one thumb raised and cards in the other hand.",
-            "reference": "/workspace/scratch/324a6d04ac22/result_poses/references_three/exec-6801b415-40a1-4d40-8c71-470a5f3c5c63.png",
+            "reference": "/workspace/scratch/324a6d04ac22/result_poses/references_three/exec-6801b415-40a1-4d40-8c71-470a5f3c5c63.webp",
             "reference_library_id": "libfile_9cd925edabbc8191970ea05b401ae579"
           },
           {
@@ -99,10 +99,10 @@
             "name": "왕언니",
             "state": "player_win",
             "opponent_emotion": "defeat",
-            "path": "/workspace/scratch/324a6d04ac22/result_poses/wang_queen/player_win.png",
-            "source": "/workspace/scratch/324a6d04ac22/generated_images/exec-954beded-c025-4819-9837-fb0c9315e114.png",
+            "path": "/workspace/scratch/324a6d04ac22/result_poses/wang_queen/player_win.webp",
+            "source": "/workspace/scratch/324a6d04ac22/generated_images/exec-954beded-c025-4819-9837-fb0c9315e114.webp",
             "prompt": "Use case: identity-preserve. Create one polished Korean Matgo game result character sprite using the attached image as the exact identity and visual style reference. Preserve face identity, age, hairstyle, hair color, clothing colors, outfit, jewelry, footwear, and detailed cartoon rendering. Change only expression and pose. Full body entirely visible, all fingers and footwear inside canvas. Square 1:1 composition, centrally framed with 5% safe transparent margin, large readable face, no extreme perspective. Genuine alpha transparent background. No text, speech bubbles, frame, scene, extra people, confetti, glow, or ground shadow. Friendly PG card-game emotion, not distress or violence.  Keep face and expressive hands in the upper central area so a lower result panel cannot obscure them. Allow about 10% safe margin at right and bottom. Character 왕언니. Defeated: seated cross-legged, shoulders slumped, eyebrows raised and lips pouting in comic disbelief, one hand on cheek, other hand holding lowered hwatu cards.",
-            "reference": "/workspace/scratch/324a6d04ac22/result_poses/references_three/exec-43ffc61a-f393-4638-8d05-e939b3367636.png",
+            "reference": "/workspace/scratch/324a6d04ac22/result_poses/references_three/exec-43ffc61a-f393-4638-8d05-e939b3367636.webp",
             "reference_library_id": "libfile_e32756c5b69c81919df4d26fd8112b17"
           },
           {
@@ -110,10 +110,10 @@
             "name": "왕언니",
             "state": "player_lose",
             "opponent_emotion": "victory",
-            "path": "/workspace/scratch/324a6d04ac22/result_poses/wang_queen/player_lose.png",
-            "source": "/workspace/scratch/324a6d04ac22/generated_images/exec-0883f507-712d-48cb-a1d0-1f3bb997f9de.png",
+            "path": "/workspace/scratch/324a6d04ac22/result_poses/wang_queen/player_lose.webp",
+            "source": "/workspace/scratch/324a6d04ac22/generated_images/exec-0883f507-712d-48cb-a1d0-1f3bb997f9de.webp",
             "prompt": "Use case: identity-preserve. Create one polished Korean Matgo game result character sprite using the attached image as the exact identity and visual style reference. Preserve face identity, age, hairstyle, hair color, clothing colors, outfit, jewelry, footwear, and detailed cartoon rendering. Change only expression and pose. Full body entirely visible, all fingers and footwear inside canvas. Square 1:1 composition, centrally framed with 5% safe transparent margin, large readable face, no extreme perspective. Genuine alpha transparent background. No text, speech bubbles, frame, scene, extra people, confetti, glow, or ground shadow. Friendly PG card-game emotion, not distress or violence.  Keep face and expressive hands in the upper central area so a lower result panel cannot obscure them. Allow about 10% safe margin at right and bottom. Character 왕언니. Victorious: seated cross-legged, hearty triumphant laugh, one hand raised in a compact celebratory fist, other hand proudly fanning hwatu cards.",
-            "reference": "/workspace/scratch/324a6d04ac22/result_poses/references_three/exec-43ffc61a-f393-4638-8d05-e939b3367636.png",
+            "reference": "/workspace/scratch/324a6d04ac22/result_poses/references_three/exec-43ffc61a-f393-4638-8d05-e939b3367636.webp",
             "reference_library_id": "libfile_e32756c5b69c81919df4d26fd8112b17"
           }
         ]

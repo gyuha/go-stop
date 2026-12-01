@@ -72,7 +72,7 @@ func build_ui() -> void:
 		return
 	_built = true
 	set_anchors_preset(Control.PRESET_FULL_RECT)
-	background = _picture(load(UI_DIR + "background.png"))
+	background = _picture(load(UI_DIR + "background.webp"))
 	background.set_anchors_preset(Control.PRESET_FULL_RECT)
 	background.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
 	add_child(background)
@@ -90,7 +90,7 @@ func build_ui() -> void:
 	back_label.position = Vector2(30, 28)
 	back_button.add_child(back_label)
 	# 최신 시안: 보유 라벨·금액·정확액은 왼쪽 한 묶음, 큰 충전 버튼은 같은 한지 카드 오른쪽.
-	wallet_panel = _design_panel("wallet_paper.png", Rect2(45, 175, 990, 245))
+	wallet_panel = _design_panel("wallet_paper.webp", Rect2(45, 175, 990, 245))
 	stage.add_child(wallet_panel)
 	balance_caption = _text("보유", 30, Rect2(95, 190, 510, 42), Color("143d37"))
 	balance_caption.add_theme_constant_override("outline_size", 0)
@@ -116,7 +116,7 @@ func build_ui() -> void:
 	recharge_button.remove_child(old_charge_art)
 	old_charge_art.queue_free()
 	var charge_art := NinePatchRect.new()
-	charge_art.texture = load(UI_DIR + "recharge_button_coin.png")
+	charge_art.texture = load(UI_DIR + "recharge_button_coin.webp")
 	charge_art.patch_margin_left = 300
 	charge_art.patch_margin_right = 300
 	charge_art.scale = Vector2(0.5, 0.5)
@@ -131,7 +131,7 @@ func build_ui() -> void:
 	recharge_label.size = recharge_label.get_combined_minimum_size().max(Vector2(RECHARGE_RECT.size.x - 40.0, 68))
 	recharge_label.position = red_center - recharge_label.size / 2.0
 	recharge_coin = RechargeMultiplierBadge.new()
-	recharge_coin.build(load(UI_DIR + "multiplier_coin.png"))
+	recharge_coin.build(load(UI_DIR + "multiplier_coin.webp"))
 	recharge_coin.corner_center = RECHARGE_RECT.position + Vector2(RECHARGE_RECT.size.x - 2.5, charge_art.position.y + 2.0)
 	recharge_coin.large_badge_bottom = RECHARGE_RECT.position.y + recharge_label.position.y - 8.0
 	stage.add_child(recharge_coin)
@@ -216,7 +216,7 @@ func _action_button(rect: Rect2) -> Button:
 	b.focus_mode = Control.FOCUS_NONE
 	b.position = rect.position
 	b.size = rect.size
-	var art := _picture(load(UI_DIR + "action_button.png"))
+	var art := _picture(load(UI_DIR + "action_button.webp"))
 	art.set_anchors_preset(Control.PRESET_FULL_RECT)
 	b.add_child(art)
 	b.button_down.connect(func() -> void: b.modulate.v = 0.78)
@@ -226,7 +226,7 @@ func _action_button(rect: Rect2) -> Button:
 
 
 func _build_grid() -> void:
-	grid_panel = _design_panel("scroll_teal.png", Rect2(45, 430, 990, 705))
+	grid_panel = _design_panel("scroll_teal.webp", Rect2(45, 430, 990, 705))
 	stage.add_child(grid_panel)
 	scroll = ScrollContainer.new()
 	scroll.position = VIEWPORT.position
@@ -275,7 +275,7 @@ func _update_thumb() -> void:
 
 func _build_detail() -> void:
 	detail_panel = NinePatchRect.new()
-	detail_panel.texture = load(UI_DIR + "detail_paper.png")
+	detail_panel.texture = load(UI_DIR + "detail_paper.webp")
 	detail_panel.patch_margin_left = PANEL_MARGIN.x
 	detail_panel.patch_margin_right = PANEL_MARGIN.x
 	detail_panel.patch_margin_top = PANEL_MARGIN.y

@@ -45,7 +45,7 @@ func _glyph() -> TextureRect:
 
 ## 투명 여백은 런타임 atlas로 제외하고 잉크 범위·기준선을 보존한다. 원본 픽셀은 그대로 둔다.
 func _texture(file: String, asset_dir: String = ASSET_DIR) -> Texture2D:
-	var path := asset_dir + file + ".png"
+	var path := asset_dir + file + ".webp"
 	if _textures.has(path):
 		return _textures[path]
 	if not ResourceLoader.exists(path):
@@ -59,7 +59,7 @@ func _texture(file: String, asset_dir: String = ASSET_DIR) -> Texture2D:
 	var visible_bounds := Rect2i(region)
 	# manifest의 alpha bounds로 여백만 제외한다. 안착 기준선은 별도로 보존한다.
 	for item in manifest.get("files", []):
-		if item["file"] == file + ".png":
+		if item["file"] == file + ".webp":
 			var b: Array = item["alpha_bounds_xyxy"]
 			region = Rect2i(int(b[0]), int(b[1]), int(b[2]) - int(b[0]), int(b[3]) - int(b[1]))
 			var v: Array = item.get("visible_bounds_xyxy", b)

@@ -12,72 +12,72 @@
             "state": "player_lose",
             "prompt": "Create a single transparent PNG square game result character illustration. Reference image is exact character identity and artstyle reference. Preserve face, hairstyle, outfit, accessories, colors, age and polished richly shaded Korean casual card-game cartoon style. Entire body including hands and footwear must be uncropped, centered, small safe margin, head size about one quarter image height. No background, floor, shadow platform, text, lettering, frames, decorative effects, extra people or confetti. Friendly PG. Change pose and expression clearly from reference. The depicted young man has WON: kneeling on one knee, jubilant broad smile, one clenched fist raised beside shoulder, other hand holds small hwatu fan against chest. Clearly delighted but recognizably same nervous novice.",
             "reference_library_id": "libfile_42c44664bad481919d008a24929a3049",
-            "reference_path": "/workspace/scratch/324a6d04ac22/result_refs_one/exec-b9e43d1c-aa3a-4cc7-8283-0a7707377cbc.png",
-            "path": "/workspace/scratch/324a6d04ac22/result_poses/min_jun/player_lose.png"
+            "reference_path": "/workspace/scratch/324a6d04ac22/result_refs_one/exec-b9e43d1c-aa3a-4cc7-8283-0a7707377cbc.webp",
+            "path": "/workspace/scratch/324a6d04ac22/result_poses/min_jun/player_lose.webp"
           },
           {
             "id": "min_jun",
             "state": "player_win",
             "prompt": "Create a single transparent PNG square game result character illustration. Reference image is exact character identity and artstyle reference. Preserve face, hairstyle, outfit, accessories, colors, age and polished richly shaded Korean casual card-game cartoon style. Entire body including hands and footwear must be uncropped, centered, small safe margin, head size about one quarter image height. No background, floor, shadow platform, text, lettering, frames, decorative effects, extra people or confetti. Friendly PG. Change pose and expression clearly from reference. The depicted young man has LOST: seated with bent legs and slumped shoulders, hand scratching back of tousled hair, other hand lowered with small hwatu fan, embarrassed disappointed pout and raised inner eyebrows. Face clearly visible, no tears or injury.",
             "reference_library_id": "libfile_42c44664bad481919d008a24929a3049",
-            "reference_path": "/workspace/scratch/324a6d04ac22/result_refs_one/exec-b9e43d1c-aa3a-4cc7-8283-0a7707377cbc.png",
-            "path": "/workspace/scratch/324a6d04ac22/result_poses/min_jun/player_win.png"
+            "reference_path": "/workspace/scratch/324a6d04ac22/result_refs_one/exec-b9e43d1c-aa3a-4cc7-8283-0a7707377cbc.webp",
+            "path": "/workspace/scratch/324a6d04ac22/result_poses/min_jun/player_win.webp"
           },
           {
             "id": "sun_hee",
             "state": "player_win",
             "prompt": "Create a single transparent PNG square game result character illustration. Reference image is exact character identity and artstyle reference. Preserve face, hairstyle, outfit, accessories, colors, age and polished richly shaded Korean casual card-game cartoon style. Entire body including hands and footwear must be uncropped, centered, small safe margin, head size about one quarter image height. No background, floor, shadow platform, text, lettering, frames, decorative effects, extra people or confetti. Friendly PG. Change pose and expression clearly from reference. The depicted short-haired woman has LOST: side-seated folded legs, chin supported by hand, elbows close to body, disappointed pursed mouth and wistful eyebrows, other hand with lowered cards on lap, face unobscured. Keep face and expressive hands in central upper region, about 5 percent top/left and 12 percent right/bottom breathing room. Fullbody remains entirely visible.",
             "reference_library_id": "libfile_a0954b55cc308191869cdf3b83f31712",
-            "path": "/workspace/scratch/324a6d04ac22/result_poses/sun_hee/player_win.png"
+            "path": "/workspace/scratch/324a6d04ac22/result_poses/sun_hee/player_win.webp"
           },
           {
             "id": "na_rocker",
             "state": "player_win",
             "prompt": "Create a single transparent PNG square game result character illustration. Reference image is exact character identity and artstyle reference. Preserve face, hairstyle, outfit, accessories, colors, age and polished richly shaded Korean casual card-game cartoon style. Entire body including hands and footwear must be uncropped, centered, small safe margin, head size about one quarter image height. No background, floor, shadow platform, text, lettering, frames, decorative effects, extra people or confetti. Friendly PG. Change pose and expression clearly from reference. The depicted red-haired rocker woman has LOST. She sits on one bent knee, shoulders dropped, with disappointed pursed lips and worried eyebrows. Exactly TWO arms and TWO hands: her RIGHT HAND supports her cheek; her LEFT HAND loosely holds small hwatu cards resting on her knee. NO hand on hip. Clearly show each complete anatomically correct arm from shoulder to hand. Same sunglasses atop hair, hoop earrings, necklace, studded bracelets, black jacket, magenta shirt, jeans and boots. No extra limbs. Face unobscured. Keep both feet and whole body uncropped.",
             "reference_library_id": "libfile_87b80e61b9248191a308c47a1377bc3d",
-            "path": "/workspace/scratch/324a6d04ac22/result_poses/na_rocker/player_win.png"
+            "path": "/workspace/scratch/324a6d04ac22/result_poses/na_rocker/player_win.webp"
           },
           {
             "id": "oh_driver",
             "state": "player_win",
             "prompt": "Create a single transparent PNG square game result character illustration. Reference image is exact character identity and artstyle reference. Preserve face, hairstyle, outfit, accessories, colors, age and polished richly shaded Korean casual card-game cartoon style. Entire body including hands and footwear must be uncropped, centered, small safe margin, head size about one quarter image height. No background, floor, shadow platform, text, lettering, frames, decorative effects, extra people or confetti. Friendly PG. Change pose and expression clearly from reference. The depicted older mustached driver has LOST: sitting cross-legged, left hand scratching beneath brown flat cap, right hand lowered cards, eyebrows curved upward and sheepish rueful frown, warm comic disappointment. Keep face and expressive hands in central upper region, about 5 percent top/left and 12 percent right/bottom breathing room. Fullbody remains entirely visible.",
             "reference_library_id": "libfile_36d83a8a7b6481919ae576f9a91d4510",
-            "path": "/workspace/scratch/324a6d04ac22/result_poses/oh_driver/player_win.png"
+            "path": "/workspace/scratch/324a6d04ac22/result_poses/oh_driver/player_win.webp"
           },
           {
             "id": "lee_professor",
             "state": "player_win",
             "prompt": "Create a single transparent PNG square game result character illustration. Reference image is exact character identity and artstyle reference. Preserve face, hairstyle, outfit, accessories, colors, age and polished richly shaded Korean casual card-game cartoon style. Entire body including hands and footwear must be uncropped, centered, small safe margin, head size about one quarter image height. No background, floor, shadow platform, text, lettering, frames, decorative effects, extra people or confetti. Friendly PG. Change pose and expression clearly from reference. The depicted professor has LOST: seated cross-legged shoulders slumped, one hand resting against his cheek, lips in a rueful pout, worried eyebrows, other hand loosely holding hwatu cards on lap. Face clearly visible, comical scholarly disappointment. Keep face and expressive hands in central upper region, about 5 percent top/left and 12 percent right/bottom breathing room. Fullbody remains entirely visible.",
             "reference_library_id": "libfile_9d55c445f8c4819188d864f3bec87e4c",
-            "path": "/workspace/scratch/324a6d04ac22/result_poses/lee_professor/player_win.png"
+            "path": "/workspace/scratch/324a6d04ac22/result_poses/lee_professor/player_win.webp"
           },
           {
             "id": "sun_hee",
             "state": "player_lose",
             "prompt": "Create a single transparent PNG square game result character illustration. Reference image is exact character identity and artstyle reference. Preserve face, hairstyle, outfit, accessories, colors, age and polished richly shaded Korean casual card-game cartoon style. Entire body including hands and footwear must be uncropped, centered, small safe margin, head size about one quarter image height. No background, floor, shadow platform, text, lettering, frames, decorative effects, extra people or confetti. Friendly PG. Change pose and expression clearly from reference. The depicted short-haired woman has WON: side-seated with folded legs, bright delighted smile and playful wink, one hand making a small V sign beside shoulder, the other fan of hwatu near chest. Same amber earrings and polished appearance. Keep face and expressive hands in central upper region, about 5 percent top/left and 12 percent right/bottom breathing room. Fullbody remains entirely visible.",
             "reference_library_id": "libfile_a0954b55cc308191869cdf3b83f31712",
-            "path": "/workspace/scratch/324a6d04ac22/result_poses/sun_hee/player_lose.png"
+            "path": "/workspace/scratch/324a6d04ac22/result_poses/sun_hee/player_lose.webp"
           },
           {
             "id": "na_rocker",
             "state": "player_lose",
             "prompt": "Create a single transparent PNG square game result character illustration. Reference image is exact character identity and artstyle reference. Preserve face, hairstyle, outfit, accessories, colors, age and polished richly shaded Korean casual card-game cartoon style. Entire body including hands and footwear must be uncropped, centered, small safe margin, head size about one quarter image height. No background, floor, shadow platform, text, lettering, frames, decorative effects, extra people or confetti. Friendly PG. Change pose and expression clearly from reference. The depicted red-haired rocker woman has WON: energetic kneeling pose with celebratory rock hand gesture beside her shoulder, victorious open-mouth smile, other hand fan of hwatu close to chest. Same sunglasses on head, hoops and bracelets. Keep face and expressive hands in central upper region, about 5 percent top/left and 12 percent right/bottom breathing room. Fullbody remains entirely visible.",
             "reference_library_id": "libfile_87b80e61b9248191a308c47a1377bc3d",
-            "path": "/workspace/scratch/324a6d04ac22/result_poses/na_rocker/player_lose.png"
+            "path": "/workspace/scratch/324a6d04ac22/result_poses/na_rocker/player_lose.webp"
           },
           {
             "id": "oh_driver",
             "state": "player_lose",
             "prompt": "Create a single transparent PNG square game result character illustration. Reference image is exact character identity and artstyle reference. Preserve face, hairstyle, outfit, accessories, colors, age and polished richly shaded Korean casual card-game cartoon style. Entire body including hands and footwear must be uncropped, centered, small safe margin, head size about one quarter image height. No background, floor, shadow platform, text, lettering, frames, decorative effects, extra people or confetti. Friendly PG. Change pose and expression clearly from reference. The depicted older mustached driver has WON: sitting cross-legged leaning forward joyfully, hearty eyes-closed laugh and broad toothy grin, one hand giving thumbs-up beside his shoulder, other hand showing cards against chest. Keep face and expressive hands in central upper region, about 5 percent top/left and 12 percent right/bottom breathing room. Fullbody remains entirely visible.",
             "reference_library_id": "libfile_36d83a8a7b6481919ae576f9a91d4510",
-            "path": "/workspace/scratch/324a6d04ac22/result_poses/oh_driver/player_lose.png"
+            "path": "/workspace/scratch/324a6d04ac22/result_poses/oh_driver/player_lose.webp"
           },
           {
             "id": "lee_professor",
             "state": "player_lose",
             "prompt": "Create a single transparent PNG square game result character illustration. Reference image is exact character identity and artstyle reference. Preserve face, hairstyle, outfit, accessories, colors, age and polished richly shaded Korean casual card-game cartoon style. Entire body including hands and footwear must be uncropped, centered, small safe margin, head size about one quarter image height. No background, floor, shadow platform, text, lettering, frames, decorative effects, extra people or confetti. Friendly PG. Change pose and expression clearly from reference. The depicted professor has WON: seated cross-legged with a pleased knowing grin, one finger raised in a small triumphant insight gesture beside his head, other hand proudly holding hwatu cards. Warm self-satisfied celebration. Keep face and expressive hands in central upper region, about 5 percent top/left and 12 percent right/bottom breathing room. Fullbody remains entirely visible.",
             "reference_library_id": "libfile_9d55c445f8c4819188d864f3bec87e4c",
-            "path": "/workspace/scratch/324a6d04ac22/result_poses/lee_professor/player_lose.png"
+            "path": "/workspace/scratch/324a6d04ac22/result_poses/lee_professor/player_lose.webp"
           }
         ]
       }

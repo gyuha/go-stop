@@ -23,7 +23,7 @@
   "matching_set": "Matgo Brush Go",
   "files": [
     {
-      "file": "stop_character_seu.png",
+      "file": "stop_character_seu.webp",
       "glyph": "스",
       "unicode": "U+C2A4",
       "hangul_components": [
@@ -46,10 +46,10 @@
       "visible_height": 833,
       "transparent_canvas_fraction": 0.7152,
       "fully_transparent_edges": true,
-      "sha256": "31bb42aa1819bb0bd00b5178cab29f552464bddb69396c4dd3f855e125fc8664"
+      "sha256": "4dcd40c9ed3fa4256900da3bbef42886f23a842150f07bc86e610bd9cb362154"
     },
     {
-      "file": "stop_character_top.png",
+      "file": "stop_character_top.webp",
       "glyph": "톱",
       "unicode": "U+D1B1",
       "hangul_components": [
@@ -73,7 +73,7 @@
       "visible_height": 832,
       "transparent_canvas_fraction": 0.64602,
       "fully_transparent_edges": true,
-      "sha256": "0cff8d9c61ff4d3dc42498c358498dfa8988f0fdff6fe33f52a06565c7f811f0"
+      "sha256": "34f3178ff7c96b0c9de88bba846444eb9fd3c7340823c0fb45a7332c3c824c0f"
     }
   ],
   "revision_date": "2026-10-05",

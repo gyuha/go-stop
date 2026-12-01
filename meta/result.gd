@@ -6,7 +6,7 @@ extends Control
 const ResultPopupScript := preload("res://game/popups/result_popup.gd")
 const LAYOUT_PATH := "res://assets/result_screen/layout.json"
 const IMAGE_DIR := "res://assets/result_screen/ui/"
-const RESULT_AVATAR_DIR := "res://assets/avatars/results/ui/"  # 승패에 따른 상대 포즈 <캐릭터>_player_win|player_lose.png
+const RESULT_AVATAR_DIR := "res://assets/avatars/results/ui/"  # 승패에 따른 상대 포즈 <캐릭터>_player_win|player_lose.webp
 const DESIGN := Vector2(1080, 1920)
 const POSE_LAYOUT_PATH := "res://assets/avatars/results/display.json"
 const CREAM := Color("fff3cc")
@@ -99,7 +99,7 @@ func _r(id: String) -> Rect2:
 func _picture(id: String) -> TextureRect:
 	var t := TextureRect.new()
 	if id != "":
-		t.texture = load(IMAGE_DIR + "%s.png" % id)
+		t.texture = load(IMAGE_DIR + "%s.webp" % id)
 	t.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 	t.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 	t.mouse_filter = Control.MOUSE_FILTER_IGNORE
@@ -165,7 +165,7 @@ func _build_hero() -> void:
 
 func _build_panel() -> void:
 	panel = NinePatchRect.new()
-	panel.texture = load(IMAGE_DIR + "settlement_panel.png")
+	panel.texture = load(IMAGE_DIR + "settlement_panel.webp")
 	# 고정 모서리 영역은 레이아웃 계약의 값: 코너 꽃·꽃봉오리·소용돌이 장식 전체를 덮어 장식이 늘어나지 않게 한다.
 	var pm: Dictionary = _layers["settlement_panel"]["nine_patch"]["destination_margins"]
 	panel.patch_margin_left = int(pm["left"])
@@ -414,7 +414,7 @@ func _portrait_path(room: Dictionary, winner: int) -> String:
 	var intro := str(room.get("portrait", ""))
 	var state := "player_win" if winner == 0 else ("player_lose" if winner > 0 else "")
 	if state != "" and room.has("character"):
-		var path := "%s%s_%s.png" % [RESULT_AVATAR_DIR, str(room["character"]), state]
+		var path := "%s%s_%s.webp" % [RESULT_AVATAR_DIR, str(room["character"]), state]
 		if ResourceLoader.exists(path):
 			return path
 	return intro if ResourceLoader.exists(intro) else ""

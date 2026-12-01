@@ -184,7 +184,7 @@ func test_STAGE_back_and_wallet() -> void:
 
 func test_STAGE_runtime_images_small() -> void:
 	for f in ["background", "card_frame", "detail_panel", "action_button"]:
-		var img := Image.load_from_file(ProjectSettings.globalize_path("res://assets/stage_select/ui/%s.png" % f))
+		var img := Image.load_from_file(ProjectSettings.globalize_path("res://assets/stage_select/ui/%s.webp" % f))
 		assert_not_null(img, "%s 줄인 그림" % f)
 		if img == null:
 			continue

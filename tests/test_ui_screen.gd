@@ -204,7 +204,7 @@ func test_UI_layout_background_and_icons_use_generated_assets() -> void:
 			bg = c
 			break
 	assert_not_null(bg)
-	assert_true(bg.texture != null and bg.texture.resource_path.ends_with("assets/ui/bg_felt.png"), "배경은 생성한 펠트 이미지")
-	assert_true(scr.my_row.bell_icon.texture.resource_path.ends_with("assets/ui/icon_bell.png"))
-	assert_true(scr.my_row.puff_icon.texture.resource_path.ends_with("assets/ui/icon_puff.png"))
+	assert_true(bg.texture != null and bg.texture.resource_path.ends_with("assets/ui/bg_felt.webp"), "배경은 생성한 펠트 이미지")
+	assert_true(scr.my_row.bell_icon.texture.resource_path.ends_with("assets/ui/icon_bell.webp"))
+	assert_true(scr.my_row.puff_icon.texture.resource_path.ends_with("assets/ui/icon_puff.webp"))
 	await _free(scr)

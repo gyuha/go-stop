@@ -46,9 +46,9 @@ func test_CHAR_roster_matches_characters_json() -> void:
 
 func test_CHAR_no_old_avatars() -> void:
 	for i in 12:
-		assert_false(FileAccess.file_exists("res://assets/avatars/%02d.png" % i), "옛 얼굴 %02d.png 는 지웠다" % i)
+		assert_false(FileAccess.file_exists("res://assets/avatars/%02d.webp" % i), "옛 얼굴 %02d.webp 는 지웠다" % i)
 	var re := RegEx.new()
-	re.compile("avatars/[0-9]{2}\\.png")
+	re.compile("avatars/[0-9]{2}\\.webp")
 	var files: Array = []
 	for d in ["res://game", "res://meta", "res://data", "res://services"]:
 		_source_files(d, files)
@@ -102,7 +102,7 @@ func test_CHAR_runtime_images_small() -> void:
 				assert_eq(img.get_pixelv(pt).a, 0.0, "%s 모서리 투명" % r[key])
 	# 코드는 1254 원본을 직접 읽지 않는다(모바일 메모리).
 	var re := RegEx.new()
-	re.compile("avatars/[a-z_]+\\.png")
+	re.compile("avatars/[a-z_]+\\.webp")
 	var files: Array = []
 	for d in ["res://game", "res://meta", "res://services"]:
 		_source_files(d, files)

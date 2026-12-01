@@ -14,7 +14,7 @@ func _init() -> void:
 func play(path: String, speed: float) -> void:
 	cancel()
 	texture = load(path)
-	modulate = Color(0.72, 0.8, 0.86) if path.ends_with("_other.png") else Color.WHITE
+	modulate = Color(0.72, 0.8, 0.86) if path.ends_with("_other.webp") else Color.WHITE
 	var entry: Dictionary = MANIFEST.data.get(path.get_file(), {})
 	visible = speed > 0.0
 	if not visible or entry.is_empty():

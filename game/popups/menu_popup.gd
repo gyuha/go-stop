@@ -206,7 +206,7 @@ func _add_skin_picker() -> void:
 		var previews := HBoxContainer.new()
 		previews.mouse_filter = Control.MOUSE_FILTER_IGNORE
 		previews.alignment = BoxContainer.ALIGNMENT_CENTER
-		for filename in ["01.png", "06.png", "29.png"]:
+		for filename in ["01.webp", "06.webp", "29.webp"]:
 			var image := TextureRect.new()
 			image.mouse_filter = Control.MOUSE_FILTER_IGNORE
 			image.texture = CardSkinService.texture(key, filename)

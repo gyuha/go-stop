@@ -17,7 +17,7 @@
     {
       "id": "background",
       "type": "image",
-      "image": "background.png",
+      "image": "background.webp",
       "x": 0,
       "y": 0,
       "width": 1080,
@@ -41,7 +41,7 @@
     {
       "id": "stats_panel",
       "type": "image",
-      "image": "stats_panel.png",
+      "image": "stats_panel.webp",
       "x": 110,
       "y": 340,
       "width": 860,
@@ -53,7 +53,7 @@
     {
       "id": "heading",
       "type": "image",
-      "image": "records_heading.png",
+      "image": "records_heading.webp",
       "x": 220,
       "y": 110,
       "width": 640,
@@ -271,7 +271,7 @@
     {
       "id": "back_button",
       "type": "image",
-      "image": "back_button.png",
+      "image": "back_button.webp",
       "x": 190,
       "y": 1620,
       "width": 700,
@@ -352,11 +352,11 @@
     "배경 원본은 변경하지 않고 별도 검정 ColorRect opacity=0.52로 어둡게 한다."
   ],
   "reference": {
-    "image": "current_records_reference.png",
+    "image": "current_records_reference.webp",
     "usage": "현재 전적 화면"
   },
   "preview": {
-    "image": "preview.png",
+    "image": "preview.webp",
     "usage": "새 레이어 배치 확인용"
   }
 }

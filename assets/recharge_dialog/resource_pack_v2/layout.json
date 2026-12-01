@@ -30,7 +30,7 @@
   "layers": [
     {
       "id": "background",
-      "image": "../resource_pack_v1/source/game_background.png",
+      "image": "../resource_pack_v1/source/game_background.webp",
       "bbox": [
         0,
         0,
@@ -53,7 +53,7 @@
     },
     {
       "id": "decor_left",
-      "image": "ui/decor_left.png",
+      "image": "ui/decor_left.webp",
       "bbox": [
         26,
         654,
@@ -65,7 +65,7 @@
     },
     {
       "id": "decor_right",
-      "image": "ui/decor_right.png",
+      "image": "ui/decor_right.webp",
       "bbox": [
         847,
         664,
@@ -82,7 +82,7 @@
     },
     {
       "id": "panel",
-      "image": "ui/panel_gold.png",
+      "image": "ui/panel_gold.webp",
       "bbox": [
         28,
         835,
@@ -94,7 +94,7 @@
     },
     {
       "id": "title",
-      "image": "ui/title_plaque_gold.png",
+      "image": "ui/title_plaque_gold.webp",
       "bbox": [
         215,
         879,
@@ -106,7 +106,7 @@
     },
     {
       "id": "ad_button",
-      "image": "../resource_pack_v1/ui/button_primary.png",
+      "image": "../resource_pack_v1/ui/button_primary.webp",
       "bbox": [
         80,
         1431,
@@ -123,7 +123,7 @@
     },
     {
       "id": "close_button",
-      "image": "../resource_pack_v1/ui/button_secondary.png",
+      "image": "../resource_pack_v1/ui/button_secondary.webp",
       "bbox": [
         80,
         1610,

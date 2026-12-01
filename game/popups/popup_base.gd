@@ -100,7 +100,7 @@ func add_control(c: Control) -> void:
 func add_card_image(card: Card, scale: float = 1.6) -> TextureRect:
 	var t := TextureRect.new()
 	t.texture = CardView.texture_for(card)
-	t.set_meta("skin_card_filename", "51.png" if card.is_bomb_dummy() else "%02d.png" % (card.id + 1))
+	t.set_meta("skin_card_filename", "51.webp" if card.is_bomb_dummy() else "%02d.webp" % (card.id + 1))
 	t.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 	t.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 	t.custom_minimum_size = CardView.SIZE * scale
@@ -144,7 +144,7 @@ func add_card_choices(cards: Array, scale: float = 1.75) -> Array:
 	for c in cards:
 		var b := Button.new()
 		b.icon = CardView.texture_for(c)
-		b.set_meta("skin_card_filename", "51.png" if c.is_bomb_dummy() else "%02d.png" % (c.id + 1))
+		b.set_meta("skin_card_filename", "51.webp" if c.is_bomb_dummy() else "%02d.webp" % (c.id + 1))
 		b.expand_icon = true
 		b.custom_minimum_size = CardView.SIZE * scale
 		b.focus_mode = Control.FOCUS_NONE
@@ -257,7 +257,7 @@ func add_card_preview(cards: Array) -> void:
 	for card in cards:
 		var image := TextureRect.new()
 		image.texture = CardView.texture_for(card)
-		image.set_meta("skin_card_filename", "51.png" if card.is_bomb_dummy() else "%02d.png" % (card.id + 1))
+		image.set_meta("skin_card_filename", "51.webp" if card.is_bomb_dummy() else "%02d.webp" % (card.id + 1))
 		image.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 		image.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 		image.custom_minimum_size = CardView.SIZE * 1.35

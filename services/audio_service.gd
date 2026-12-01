@@ -12,7 +12,10 @@ var _bgm_track: String = ""
 func _init() -> void:
 	for b in BUSES:
 		if AudioServer.get_bus_index(b) == -1:
-			AudioServer.add_bus()
+			# Godot 웹(샘플 재생)에서 AudioServer.add_bus()는 내부적으로 JS Bus.addAt(-1) -> move(id, -1)를
+			# 호출해 새 버스를 0번에 끼워 넣어 Master가 destination에서 끊기는 버그가 있다.
+			# bus_count 증가(set_bus_count -> JS Bus.setCount)는 Bus.create()만 호출해 [Master, BGM, SFX] 순서를 지킨다.
+			AudioServer.bus_count += 1
 			var idx := AudioServer.bus_count - 1
 			AudioServer.set_bus_name(idx, b)
 			AudioServer.set_bus_send(idx, "Master")

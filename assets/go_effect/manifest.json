@@ -17,7 +17,7 @@
   "normalization": "Original generated alpha preserved; crop based on alpha > 1, with 8px source padding, proportionally resampled and placed on transparent canvas. No color-keying or glyph repainting.",
   "files": [
     {
-      "file": "go_digit_1.png",
+      "file": "go_digit_1.webp",
       "glyph": "1",
       "visible_bounds_xyxy": [
         177,
@@ -33,10 +33,10 @@
       ],
       "visible_width": 670,
       "visible_height": 832,
-      "sha256": "a550f735a55a2b5f1e87527951e15c98054bd3361b6228bf7ee8520cc1f7596e"
+      "sha256": "b4afcfbbb61c73e048cd59fdec9690e0469adef66395b6fe1adb25e3d0612df5"
     },
     {
-      "file": "go_digit_2.png",
+      "file": "go_digit_2.webp",
       "glyph": "2",
       "visible_bounds_xyxy": [
         108,
@@ -52,10 +52,10 @@
       ],
       "visible_width": 809,
       "visible_height": 831,
-      "sha256": "62e1d59a55c97716978918b19dead30e2b8556e5e145e87fcaca545426bd23a9"
+      "sha256": "fc7914ddec0ba90b3f6578ca977e84f9a1e6914011ff2c1dc382a6289ace2627"
     },
     {
-      "file": "go_digit_3.png",
+      "file": "go_digit_3.webp",
       "glyph": "3",
       "visible_bounds_xyxy": [
         143,
@@ -71,10 +71,10 @@
       ],
       "visible_width": 737,
       "visible_height": 832,
-      "sha256": "05bbedf90e9bc97a991da6135091fafa30f786c7a71608311b4c25804a932770"
+      "sha256": "b1e33956e487ca46ce3525e8d65028396baf75b38306efc1d1169135da2f09ce"
     },
     {
-      "file": "go_digit_4.png",
+      "file": "go_digit_4.webp",
       "glyph": "4",
       "visible_bounds_xyxy": [
         137,
@@ -90,10 +90,10 @@
       ],
       "visible_width": 750,
       "visible_height": 832,
-      "sha256": "d89ece4f0abc167db7b8c35dafbc8ec3c7af1e02cbf2cfefc485849446027872"
+      "sha256": "877ca114e84bd692bbdcf09554c97b970298daad16343d9a286c05fa4856de0b"
     },
     {
-      "file": "go_digit_5.png",
+      "file": "go_digit_5.webp",
       "glyph": "5",
       "visible_bounds_xyxy": [
         150,
@@ -109,10 +109,10 @@
       ],
       "visible_width": 723,
       "visible_height": 832,
-      "sha256": "50b45ab7adb8630fd6a4b52d4af4ba9e2a7d74f20f32765372b751e840927647"
+      "sha256": "b69c805ae8de625d65dab056dd7cc001b4c6154d9af98ef8161f28c5615e3b47"
     },
     {
-      "file": "go_digit_6.png",
+      "file": "go_digit_6.webp",
       "glyph": "6",
       "visible_bounds_xyxy": [
         220,
@@ -128,10 +128,10 @@
       ],
       "visible_width": 584,
       "visible_height": 833,
-      "sha256": "6f74c83762f6b5f9dc114b917fcf6d3343870fe2309d45cc376d5d1a882af28e"
+      "sha256": "ac79c1aeb5d954a58950579a89b87d496fe546fd04123aa58152fd1c663493d1"
     },
     {
-      "file": "go_digit_7.png",
+      "file": "go_digit_7.webp",
       "glyph": "7",
       "visible_bounds_xyxy": [
         109,
@@ -147,10 +147,10 @@
       ],
       "visible_width": 805,
       "visible_height": 833,
-      "sha256": "79a66b7a00075b3e6a46b631ef615daf1f11a4fb1780b440a084af697ca7f96c"
+      "sha256": "8e100ff4659dc579f45302a9df921fd4fa7a996f855e2a3901da08d880ba3298"
     },
     {
-      "file": "go_digit_8.png",
+      "file": "go_digit_8.webp",
       "glyph": "8",
       "visible_bounds_xyxy": [
         172,
@@ -174,7 +174,7 @@
         0.5,
         0.90625
       ],
-      "sha256": "d707403a932fd075dc296edd383dbdaf1d7d49fed0b01214a00721c6610322ee",
+      "sha256": "469a63eb61a2710d46163a99b8da4c934bb2592e2790750ced0619b9a2221ba2",
       "qa": {
         "mode": "RGBA",
         "transparent_pixels": 663576,
@@ -184,7 +184,7 @@
       }
     },
     {
-      "file": "go_digit_9.png",
+      "file": "go_digit_9.webp",
       "glyph": "9",
       "visible_bounds_xyxy": [
         174,
@@ -208,7 +208,7 @@
         0.5,
         0.90625
       ],
-      "sha256": "2e7130c35d2bbac655ef99912f6b8edb29d0aa8b197259bc544816612e05cd6e",
+      "sha256": "9eed77934e5b3dcfeba6d0292c64ca725889fe0a7bca324a4edadfe426bdf219",
       "qa": {
         "mode": "RGBA",
         "transparent_pixels": 725831,
@@ -218,7 +218,7 @@
       }
     },
     {
-      "file": "go_character.png",
+      "file": "go_character.webp",
       "glyph": "고",
       "visible_bounds_xyxy": [
         58,
@@ -234,7 +234,7 @@
       ],
       "visible_width": 908,
       "visible_height": 833,
-      "sha256": "e43660960644a19a0fc3537bda9ac84f30a45a7b1cb0ea9ad637d0db728928b2"
+      "sha256": "4987f65fa5fc61140ad2bdc97bfdaa817547d6a7352664016d0ba46ea99b2538"
     }
   ]
 }

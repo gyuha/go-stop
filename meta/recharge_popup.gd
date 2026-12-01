@@ -40,7 +40,7 @@ func open(data: Variant) -> void:
 	mascot = TextureRect.new()
 	mascot.name = "BokSun"
 	var portrait := AtlasTexture.new()
-	portrait.atlas = preload("res://assets/avatars/ui/bok_sun.png")
+	portrait.atlas = preload("res://assets/avatars/ui/bok_sun.webp")
 	# 얼굴과 두 손이 잘 보이도록 투명 원본의 상반신만 표시한다.
 	portrait.region = Rect2(64, 0, 384, 320)
 	mascot.texture = portrait

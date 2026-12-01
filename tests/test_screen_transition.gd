@@ -130,7 +130,7 @@ func test_WIPE_duration_depends_on_route_and_game_speed() -> void:
 func test_WIPE_strips_use_the_current_card_skin_back() -> void:
 	var a := _app("skin", true)
 	a.go("lobby")
-	var expected := CardSkinService.texture(CardSkinService.current, "back.png")
+	var expected := CardSkinService.texture(CardSkinService.current, "back.webp")
 	assert_not_null(expected)
 	assert_eq(a.wipe.card.texture, expected, "카드가 현재 스킨의 뒷면을 쓴다")
 	await _drop(a)

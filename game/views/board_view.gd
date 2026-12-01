@@ -93,7 +93,7 @@ func _init() -> void:
 	for i in DECK_LAYERS:  # i = 0 이 맨 아래
 		var t := TextureRect.new()
 		t.texture = CardView.back_texture()
-		t.set_meta("skin_card_filename", "back.png")
+		t.set_meta("skin_card_filename", "back.webp")
 		t.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 		t.stretch_mode = TextureRect.STRETCH_SCALE
 		t.size = CardView.SIZE

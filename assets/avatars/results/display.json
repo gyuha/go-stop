@@ -5,7 +5,7 @@
   "poses": {
     "min_jun": {
       "player_win": {
-        "image": "res://assets/avatars/results/min_jun/player_win.png",
+        "image": "res://assets/avatars/results/min_jun/player_win.webp",
         "rect": [
           398.104,
           182.804,
@@ -46,7 +46,7 @@
         "ui_pixel_scale": 1.79901
       },
       "player_lose": {
-        "image": "res://assets/avatars/results/min_jun/player_lose.png",
+        "image": "res://assets/avatars/results/min_jun/player_lose.webp",
         "rect": [
           262.784,
           180.215,
@@ -89,7 +89,7 @@
     },
     "lee_professor": {
       "player_win": {
-        "image": "res://assets/avatars/results/lee_professor/player_win.png",
+        "image": "res://assets/avatars/results/lee_professor/player_win.webp",
         "rect": [
           591.741,
           187.111,
@@ -130,7 +130,7 @@
         "ui_pixel_scale": 1.14776
       },
       "player_lose": {
-        "image": "res://assets/avatars/results/lee_professor/player_lose.png",
+        "image": "res://assets/avatars/results/lee_professor/player_lose.webp",
         "rect": [
           558.806,
           209.208,
@@ -173,7 +173,7 @@
     },
     "na_rocker": {
       "player_win": {
-        "image": "res://assets/avatars/results/na_rocker/player_win.png",
+        "image": "res://assets/avatars/results/na_rocker/player_win.webp",
         "rect": [
           537.357,
           183.695,
@@ -214,7 +214,7 @@
         "ui_pixel_scale": 1.5762
       },
       "player_lose": {
-        "image": "res://assets/avatars/results/na_rocker/player_lose.png",
+        "image": "res://assets/avatars/results/na_rocker/player_lose.webp",
         "rect": [
           285.001,
           182.931,
@@ -257,7 +257,7 @@
     },
     "oh_driver": {
       "player_win": {
-        "image": "res://assets/avatars/results/oh_driver/player_win.png",
+        "image": "res://assets/avatars/results/oh_driver/player_win.webp",
         "rect": [
           492.496,
           205.748,
@@ -298,7 +298,7 @@
         "ui_pixel_scale": 1.33633
       },
       "player_lose": {
-        "image": "res://assets/avatars/results/oh_driver/player_lose.png",
+        "image": "res://assets/avatars/results/oh_driver/player_lose.webp",
         "rect": [
           444.054,
           191.611,
@@ -341,7 +341,7 @@
     },
     "sun_hee": {
       "player_win": {
-        "image": "res://assets/avatars/results/sun_hee/player_win.png",
+        "image": "res://assets/avatars/results/sun_hee/player_win.webp",
         "rect": [
           368.024,
           183.664,
@@ -382,7 +382,7 @@
         "ui_pixel_scale": 1.58399
       },
       "player_lose": {
-        "image": "res://assets/avatars/results/sun_hee/player_lose.png",
+        "image": "res://assets/avatars/results/sun_hee/player_lose.webp",
         "rect": [
           378.072,
           181.643,
@@ -425,7 +425,7 @@
     },
     "bok_sun": {
       "player_win": {
-        "image": "res://assets/avatars/results/bok_sun/player_win.png",
+        "image": "res://assets/avatars/results/bok_sun/player_win.webp",
         "rect": [
           432.599,
           180.937,
@@ -466,7 +466,7 @@
         "ui_pixel_scale": 1.81251
       },
       "player_lose": {
-        "image": "res://assets/avatars/results/bok_sun/player_lose.png",
+        "image": "res://assets/avatars/results/bok_sun/player_lose.webp",
         "rect": [
           327.808,
           182.219,
@@ -509,7 +509,7 @@
     },
     "jin_chef": {
       "player_win": {
-        "image": "res://assets/avatars/results/jin_chef/player_win.png",
+        "image": "res://assets/avatars/results/jin_chef/player_win.webp",
         "rect": [
           389.614,
           178.366,
@@ -550,7 +550,7 @@
         "ui_pixel_scale": 2.32676
       },
       "player_lose": {
-        "image": "res://assets/avatars/results/jin_chef/player_lose.png",
+        "image": "res://assets/avatars/results/jin_chef/player_lose.webp",
         "rect": [
           322.141,
           180.693,
@@ -593,7 +593,7 @@
     },
     "kang_coach": {
       "player_win": {
-        "image": "res://assets/avatars/results/kang_coach/player_win.png",
+        "image": "res://assets/avatars/results/kang_coach/player_win.webp",
         "rect": [
           523.219,
           213.275,
@@ -634,7 +634,7 @@
         "ui_pixel_scale": 1.21721
       },
       "player_lose": {
-        "image": "res://assets/avatars/results/kang_coach/player_lose.png",
+        "image": "res://assets/avatars/results/kang_coach/player_lose.webp",
         "rect": [
           368.629,
           216.752,
@@ -677,7 +677,7 @@
     },
     "park_boss": {
       "player_win": {
-        "image": "res://assets/avatars/results/park_boss/player_win.png",
+        "image": "res://assets/avatars/results/park_boss/player_win.webp",
         "rect": [
           408.8,
           181.88,
@@ -718,7 +718,7 @@
         "ui_pixel_scale": 2.02998
       },
       "player_lose": {
-        "image": "res://assets/avatars/results/park_boss/player_lose.png",
+        "image": "res://assets/avatars/results/park_boss/player_lose.webp",
         "rect": [
           347.919,
           187.408,
@@ -761,7 +761,7 @@
     },
     "bae_gentleman": {
       "player_win": {
-        "image": "res://assets/avatars/results/bae_gentleman/player_win.png",
+        "image": "res://assets/avatars/results/bae_gentleman/player_win.webp",
         "rect": [
           393.916,
           181.428,
@@ -802,7 +802,7 @@
         "ui_pixel_scale": 2.14307
       },
       "player_lose": {
-        "image": "res://assets/avatars/results/bae_gentleman/player_lose.png",
+        "image": "res://assets/avatars/results/bae_gentleman/player_lose.webp",
         "rect": [
           313.094,
           202.984,
@@ -845,7 +845,7 @@
     },
     "jang_detective": {
       "player_win": {
-        "image": "res://assets/avatars/results/jang_detective/player_win.png",
+        "image": "res://assets/avatars/results/jang_detective/player_win.webp",
         "rect": [
           544.85,
           183.996,
@@ -886,7 +886,7 @@
         "ui_pixel_scale": 1.50088
       },
       "player_lose": {
-        "image": "res://assets/avatars/results/jang_detective/player_lose.png",
+        "image": "res://assets/avatars/results/jang_detective/player_lose.webp",
         "rect": [
           365.635,
           183.356,
@@ -929,7 +929,7 @@
     },
     "hong_player": {
       "player_win": {
-        "image": "res://assets/avatars/results/hong_player/player_win.png",
+        "image": "res://assets/avatars/results/hong_player/player_win.webp",
         "rect": [
           407.534,
           182.821,
@@ -970,7 +970,7 @@
         "ui_pixel_scale": 1.7948
       },
       "player_lose": {
-        "image": "res://assets/avatars/results/hong_player/player_lose.png",
+        "image": "res://assets/avatars/results/hong_player/player_lose.webp",
         "rect": [
           342.631,
           182.117,
@@ -1013,7 +1013,7 @@
     },
     "yoon_madam": {
       "player_win": {
-        "image": "res://assets/avatars/results/yoon_madam/player_win.png",
+        "image": "res://assets/avatars/results/yoon_madam/player_win.webp",
         "rect": [
           327.115,
           180.693,
@@ -1054,7 +1054,7 @@
         "ui_pixel_scale": 2.32676
       },
       "player_lose": {
-        "image": "res://assets/avatars/results/yoon_madam/player_lose.png",
+        "image": "res://assets/avatars/results/yoon_madam/player_lose.webp",
         "rect": [
           353.944,
           182.474,
@@ -1097,7 +1097,7 @@
     },
     "choi_master": {
       "player_win": {
-        "image": "res://assets/avatars/results/choi_master/player_win.png",
+        "image": "res://assets/avatars/results/choi_master/player_win.webp",
         "rect": [
           304.799,
           180.693,
@@ -1138,7 +1138,7 @@
         "ui_pixel_scale": 2.32676
       },
       "player_lose": {
-        "image": "res://assets/avatars/results/choi_master/player_lose.png",
+        "image": "res://assets/avatars/results/choi_master/player_lose.webp",
         "rect": [
           300.498,
           181.673,
@@ -1181,7 +1181,7 @@
     },
     "wang_queen": {
       "player_win": {
-        "image": "res://assets/avatars/results/wang_queen/player_win.png",
+        "image": "res://assets/avatars/results/wang_queen/player_win.webp",
         "rect": [
           460.539,
           184.085,
@@ -1222,7 +1222,7 @@
         "ui_pixel_scale": 1.47879
       },
       "player_lose": {
-        "image": "res://assets/avatars/results/wang_queen/player_lose.png",
+        "image": "res://assets/avatars/results/wang_queen/player_lose.webp",
         "rect": [
           481.558,
           183.85,

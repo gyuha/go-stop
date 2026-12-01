@@ -82,8 +82,8 @@ func build_ui() -> void:
 		return
 	set_anchors_preset(Control.PRESET_FULL_RECT)
 	var bg := TextureRect.new()
-	if ResourceLoader.exists("res://assets/ui/bg_felt.png"):
-		bg.texture = load("res://assets/ui/bg_felt.png")
+	if ResourceLoader.exists("res://assets/ui/bg_felt.webp"):
+		bg.texture = load("res://assets/ui/bg_felt.webp")
 	bg.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 	bg.stretch_mode = TextureRect.STRETCH_SCALE
 	bg.set_anchors_preset(Control.PRESET_FULL_RECT)

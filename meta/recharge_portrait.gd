@@ -7,12 +7,12 @@ const PLACEMENTS := "res://assets/recharge_dialog/resource_pack_v2/portrait_plac
 static func resolve(data: Dictionary, result_root: String = "res://assets/avatars/results/") -> Dictionary:
 	var room: Dictionary = data.get("room", Rooms.all()[0])
 	var id := str(room.get("character", ""))
-	var normal := "res://assets/avatars/%s.png" % id
+	var normal := "res://assets/avatars/%s.webp" % id
 	var won := bool(data.get("opponent_won", false))
 	if not ResourceLoader.exists(normal):
 		room = Rooms.all()[0]
 		id = str(room["character"])
-		normal = "res://assets/avatars/%s.png" % id
+		normal = "res://assets/avatars/%s.webp" % id
 		won = false
 	var records: Array = JSON.parse_string(FileAccess.get_file_as_string(CALIBRATION))["characters"]
 	var head := Rect2(0, 0, 512, 512)
@@ -24,7 +24,7 @@ static func resolve(data: Dictionary, result_root: String = "res://assets/avatar
 	var path := normal
 	var pose := "normal"
 	var target_width := 410.0
-	var result_path := "%s%s/player_lose.png" % [result_root,id]
+	var result_path := "%s%s/player_lose.webp" % [result_root,id]
 	if won and ResourceLoader.exists(result_path):
 		var all_poses: Dictionary = JSON.parse_string(FileAccess.get_file_as_string(POSES))["poses"]
 		if all_poses.has(id) and all_poses[id].has("player_lose"):

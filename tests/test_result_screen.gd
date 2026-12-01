@@ -231,10 +231,10 @@ func test_RESULT_pose_follows_outcome() -> void:
 	var room := Rooms.by_id("lv3")
 	var base := "res://assets/avatars/results/ui/%s_" % str(room["character"])
 	var o := await _open(_p(_win(), 800, 30800, "lv3"))
-	assert_eq(o[2].portrait.texture.resource_path, base + "player_win.png", "내가 이기면 상대의 패배 포즈")
+	assert_eq(o[2].portrait.texture.resource_path, base + "player_win.webp", "내가 이기면 상대의 패배 포즈")
 	await _close(o[0])
 	o = await _open(_p(_lose(), -800, 29200, "lv3"))
-	assert_eq(o[2].portrait.texture.resource_path, base + "player_lose.png", "내가 지면 상대의 승리 포즈")
+	assert_eq(o[2].portrait.texture.resource_path, base + "player_lose.webp", "내가 지면 상대의 승리 포즈")
 	await _close(o[0])
 	o = await _open(_p(_nagari(), 0, 30000, "lv3"))
 	assert_eq(o[2].portrait.texture.resource_path, str(room["portrait"]), "나가리는 소개 그림")
@@ -244,7 +244,7 @@ func test_RESULT_pose_follows_outcome() -> void:
 func test_RESULT_every_character_has_both_poses() -> void:
 	for r in Rooms.all():
 		for state in ["player_win", "player_lose"]:
-			var path := "res://assets/avatars/results/ui/%s_%s.png" % [str(r["character"]), state]
+			var path := "res://assets/avatars/results/ui/%s_%s.webp" % [str(r["character"]), state]
 			assert_true(ResourceLoader.exists(path), "%s 결과 그림 %s" % [str(r["name"]), state])
 			var tex: Texture2D = load(path)
 			assert_true(tex != null and tex.get_width() == 512 and tex.get_height() == 512, "512 정사각 %s" % path)
@@ -257,7 +257,7 @@ func test_RESULT_all_pose_mapping_sign_independence_and_fallback() -> void:
 		var base := "res://assets/avatars/results/ui/%s_" % room["character"]
 		for pair in [[_win(),-123,"player_win"],[_lose(),123,"player_lose"]]:
 			screen.setup({"result":pair[0],"delta":pair[1],"balance":30000,"room":room})
-			assert_eq(screen.portrait.texture.resource_path,base+pair[2]+".png", "금액 부호가 반대여도 result.winner 기준")
+			assert_eq(screen.portrait.texture.resource_path,base+pair[2]+".webp", "금액 부호가 반대여도 result.winner 기준")
 			assert_eq(screen.portrait.stretch_mode,TextureRect.STRETCH_KEEP_ASPECT_CENTERED)
 			var face: Array = screen._pose_layout[room["character"]][pair[2]]["face_rect"]
 			var face_rect := Rect2(float(face[0]),float(face[1]),float(face[2]),float(face[3]))
@@ -375,8 +375,8 @@ func test_RESULT_panel_corners_cover_the_ornaments_so_nothing_stretches() -> voi
 func test_RESULT_button_art_fits_without_stretch_and_quit_is_green() -> void:
 	var o := await _open(_p(_win(), 800, 30800))
 	var s: Control = o[2]
-	var again_tex: Texture2D = load("res://assets/result_screen/ui/primary_button.png")
-	var quit_tex: Texture2D = load("res://assets/result_screen/ui/lobby_button.png")
+	var again_tex: Texture2D = load("res://assets/result_screen/ui/primary_button.webp")
+	var quit_tex: Texture2D = load("res://assets/result_screen/ui/lobby_button.webp")
 	assert_eq(Vector2(again_tex.get_size()), s.again_button.size, "확인·다시하기 그림 크기 = 버튼 크기(늘리지 않는다)")
 	assert_eq(Vector2(quit_tex.get_size()), s.lobby_button.size, "그만하기 그림 크기 = 버튼 크기")
 	# 몸통 한가운데(글자 자리) 색: 확인 · 다시하기는 붉고, 그만하기는 초록 쪽이다.

@@ -10,99 +10,99 @@
             "id": "bok_sun",
             "state": "player_win",
             "prompt": "Use case: identity-preserve. Make a new full-body game result pose of EXACTLY the referenced Korean Matgo character Bok Sun, keeping face identity, age, dark curly perm, red floral headband, gold hoop earrings, coral floral shirt, plum floral apron, brown trousers, embroidered red slippers and polished detailed cartoon rendering. Single isolated character, 1:1 square transparent PNG, centered full body entirely visible including all hair and shoes, small safe margin, consistent generous head scale about 23% of canvas height. No scene, text, frame, confetti or other characters. The depicted opponent has LOST: comical crestfallen pout, raised inner eyebrows, slumped shoulders, both hands on her cheeks, slightly bent knees, looking at viewer. Clearly disappointed, not smiling.",
-            "source_generated": "/workspace/scratch/324a6d04ac22/generated_images/exec-1a383316-a48d-4fd3-bae7-8e124af33177.png",
+            "source_generated": "/workspace/scratch/324a6d04ac22/generated_images/exec-1a383316-a48d-4fd3-bae7-8e124af33177.webp",
             "reference_library_id": "libfile_2313f5e272c881919b7d2ab2983fde55",
-            "reference_path": "/workspace/scratch/324a6d04ac22/result_poses/refs_two/exec-83183974-99a2-4223-91e0-b96c2d7b35f8.png",
-            "output_path": "/workspace/scratch/324a6d04ac22/result_poses/bok_sun/player_win.png"
+            "reference_path": "/workspace/scratch/324a6d04ac22/result_poses/refs_two/exec-83183974-99a2-4223-91e0-b96c2d7b35f8.webp",
+            "output_path": "/workspace/scratch/324a6d04ac22/result_poses/bok_sun/player_win.webp"
           },
           {
             "id": "bok_sun",
             "state": "player_lose",
             "prompt": "Use case: identity-preserve. Make a new full-body game result pose of EXACTLY the referenced Korean Matgo character Bok Sun, keeping face identity, age, dark curly perm, red floral headband, gold hoop earrings, coral floral shirt, plum floral apron, brown trousers, embroidered red slippers and polished detailed cartoon rendering. Single isolated character, 1:1 square transparent PNG, centered full body entirely visible including all hair and shoes, small safe margin, consistent generous head scale about 23% of canvas height. No scene, text, frame, confetti or other characters. The depicted opponent has WON: infectious beaming smile, one fist raised beside head and other hand proudly on hip, grounded upright celebratory pose. Clearly joyful and triumphant.",
-            "source_generated": "/workspace/scratch/324a6d04ac22/generated_images/exec-93f21774-8ac1-47bf-aef4-56b651c1c39b.png",
+            "source_generated": "/workspace/scratch/324a6d04ac22/generated_images/exec-93f21774-8ac1-47bf-aef4-56b651c1c39b.webp",
             "reference_library_id": "libfile_2313f5e272c881919b7d2ab2983fde55",
-            "reference_path": "/workspace/scratch/324a6d04ac22/result_poses/refs_two/exec-83183974-99a2-4223-91e0-b96c2d7b35f8.png",
-            "output_path": "/workspace/scratch/324a6d04ac22/result_poses/bok_sun/player_lose.png"
+            "reference_path": "/workspace/scratch/324a6d04ac22/result_poses/refs_two/exec-83183974-99a2-4223-91e0-b96c2d7b35f8.webp",
+            "output_path": "/workspace/scratch/324a6d04ac22/result_poses/bok_sun/player_lose.webp"
           },
           {
             "id": "jin_chef",
             "state": "player_win",
-            "ref": "exec-39560e3a-7765-4110-88b0-c66182414c41.png",
+            "ref": "exec-39560e3a-7765-4110-88b0-c66182414c41.webp",
             "prompt": "Use case: identity-preserve. Create one new result-screen pose of EXACTLY the reference character. Keep exact Jin Chef: Korean woman with high messy black bun, burgundy tied headband, gold earrings, white chef shirt, black apron and trousers, red sneakers. She has LOST: lips in disappointed pout, brows furrowed, one hand on forehead while other hand rests on hip, shoulders slumped, face clearly visible. Preserve reference identity, age, body proportions, outfit details and polished detailed cartoon art style. Single character fullbody isolated on actual transparent background, square 1:1 PNG. Entire hair,hands and shoes inside frame. Central face and hands in upper half, 5% top/left safe margins, 12% right/bottom safe margins. Consistent headscale roughly 23% of canvas height. No scene, text, letters, frame, other people, confetti or additional props.",
-            "source_generated": "/workspace/scratch/324a6d04ac22/generated_images/exec-3a8dffd0-2eba-4c34-8215-f0219efc63bb.png",
+            "source_generated": "/workspace/scratch/324a6d04ac22/generated_images/exec-3a8dffd0-2eba-4c34-8215-f0219efc63bb.webp",
             "reference_library_id": "libfile_f5967a2adda4819187829adceae4d3c1",
-            "reference_path": "/workspace/scratch/324a6d04ac22/result_poses/refs_two/exec-39560e3a-7765-4110-88b0-c66182414c41.png",
-            "output_path": "/workspace/scratch/324a6d04ac22/result_poses/jin_chef/player_win.png"
+            "reference_path": "/workspace/scratch/324a6d04ac22/result_poses/refs_two/exec-39560e3a-7765-4110-88b0-c66182414c41.webp",
+            "output_path": "/workspace/scratch/324a6d04ac22/result_poses/jin_chef/player_win.webp"
           },
           {
             "id": "jin_chef",
             "state": "player_lose",
-            "ref": "exec-39560e3a-7765-4110-88b0-c66182414c41.png",
+            "ref": "exec-39560e3a-7765-4110-88b0-c66182414c41.webp",
             "prompt": "Use case: identity-preserve. Create one new result-screen pose of EXACTLY the reference character. Keep exact Jin Chef: Korean woman with high messy black bun, burgundy tied headband, gold earrings, white chef shirt, black apron and trousers, red sneakers. She has WON: confident radiant grin, one hand makes a small victory V beside face, other hand rests on hip, upright proud stance. Preserve reference identity, age, body proportions, outfit details and polished detailed cartoon art style. Single character fullbody isolated on actual transparent background, square 1:1 PNG. Entire hair,hands and shoes inside frame. Central face and hands in upper half, 5% top/left safe margins, 12% right/bottom safe margins. Consistent headscale roughly 23% of canvas height. No scene, text, letters, frame, other people, confetti or additional props.",
-            "source_generated": "/workspace/scratch/324a6d04ac22/generated_images/exec-3ef8a21d-e893-49db-975e-d30fa22378f0.png",
+            "source_generated": "/workspace/scratch/324a6d04ac22/generated_images/exec-3ef8a21d-e893-49db-975e-d30fa22378f0.webp",
             "reference_library_id": "libfile_f5967a2adda4819187829adceae4d3c1",
-            "reference_path": "/workspace/scratch/324a6d04ac22/result_poses/refs_two/exec-39560e3a-7765-4110-88b0-c66182414c41.png",
-            "output_path": "/workspace/scratch/324a6d04ac22/result_poses/jin_chef/player_lose.png"
+            "reference_path": "/workspace/scratch/324a6d04ac22/result_poses/refs_two/exec-39560e3a-7765-4110-88b0-c66182414c41.webp",
+            "output_path": "/workspace/scratch/324a6d04ac22/result_poses/jin_chef/player_lose.webp"
           },
           {
             "id": "kang_coach",
             "state": "player_win",
-            "ref": "exec-6a37ca0d-a2cc-46f3-8915-99529f1f0a77.png",
+            "ref": "exec-6a37ca0d-a2cc-46f3-8915-99529f1f0a77.webp",
             "prompt": "Use case: identity-preserve. Create one new result-screen pose of EXACTLY the reference character. Keep exact Kang Coach: Korean athletic man, buzzcut, cobalt blue tracksuit with cream double stripes, white towel around neck, blue white shoes. He has LOST: squat with drooping shoulders, one hand rubbing back of head, other resting on knee, embarrassed frustrated grimace. Preserve reference identity, age, body proportions, outfit details and polished detailed cartoon art style. Single character fullbody isolated on actual transparent background, square 1:1 PNG. Entire hair,hands and shoes inside frame. Central face and hands in upper half, 5% top/left safe margins, 12% right/bottom safe margins. Consistent headscale roughly 23% of canvas height. No scene, text, letters, frame, other people, confetti or additional props.",
-            "source_generated": "/workspace/scratch/324a6d04ac22/generated_images/exec-663d2055-de63-42b8-be8e-83a821636d7e.png",
+            "source_generated": "/workspace/scratch/324a6d04ac22/generated_images/exec-663d2055-de63-42b8-be8e-83a821636d7e.webp",
             "reference_library_id": "libfile_57baa78422f48191b1056c32393bd022",
-            "reference_path": "/workspace/scratch/324a6d04ac22/result_poses/refs_two/exec-6a37ca0d-a2cc-46f3-8915-99529f1f0a77.png",
-            "output_path": "/workspace/scratch/324a6d04ac22/result_poses/kang_coach/player_win.png"
+            "reference_path": "/workspace/scratch/324a6d04ac22/result_poses/refs_two/exec-6a37ca0d-a2cc-46f3-8915-99529f1f0a77.webp",
+            "output_path": "/workspace/scratch/324a6d04ac22/result_poses/kang_coach/player_win.webp"
           },
           {
             "id": "kang_coach",
             "state": "player_lose",
-            "ref": "exec-6a37ca0d-a2cc-46f3-8915-99529f1f0a77.png",
+            "ref": "exec-6a37ca0d-a2cc-46f3-8915-99529f1f0a77.webp",
             "prompt": "Use case: identity-preserve. Create one new result-screen pose of EXACTLY the reference character. Keep exact Kang Coach: Korean athletic man, buzzcut, cobalt blue tracksuit with cream double stripes, white towel around neck, blue white shoes. He has WON: proud wide grin, a celebratory compact fist pump beside shoulder, other hand on hip, athletic upright stance. Preserve reference identity, age, body proportions, outfit details and polished detailed cartoon art style. Single character fullbody isolated on actual transparent background, square 1:1 PNG. Entire hair,hands and shoes inside frame. Central face and hands in upper half, 5% top/left safe margins, 12% right/bottom safe margins. Consistent headscale roughly 23% of canvas height. No scene, text, letters, frame, other people, confetti or additional props.",
-            "source_generated": "/workspace/scratch/324a6d04ac22/generated_images/exec-9f6bbcae-5b23-4183-8483-4309f404ff1e.png",
+            "source_generated": "/workspace/scratch/324a6d04ac22/generated_images/exec-9f6bbcae-5b23-4183-8483-4309f404ff1e.webp",
             "reference_library_id": "libfile_57baa78422f48191b1056c32393bd022",
-            "reference_path": "/workspace/scratch/324a6d04ac22/result_poses/refs_two/exec-6a37ca0d-a2cc-46f3-8915-99529f1f0a77.png",
-            "output_path": "/workspace/scratch/324a6d04ac22/result_poses/kang_coach/player_lose.png"
+            "reference_path": "/workspace/scratch/324a6d04ac22/result_poses/refs_two/exec-6a37ca0d-a2cc-46f3-8915-99529f1f0a77.webp",
+            "output_path": "/workspace/scratch/324a6d04ac22/result_poses/kang_coach/player_lose.webp"
           },
           {
             "id": "park_boss",
             "state": "player_win",
-            "ref": "exec-ef45313d-f4ee-4404-9bf0-0b95552f0ac1.png",
+            "ref": "exec-ef45313d-f4ee-4404-9bf0-0b95552f0ac1.webp",
             "prompt": "Use case: identity-preserve. Create one new result-screen pose of EXACTLY the reference character. Keep exact Park Boss: stout middle-aged Korean man, slick black hair silver at temples, thin black mustache, navy floral short-sleeved shirt, cream trousers, brown loafers, gold wristwatch. He has LOST: astonished frown, one palm pressed to cheek, other arm hanging and slumped shoulders, dignified but comically defeated. Preserve reference identity, age, body proportions, outfit details and polished detailed cartoon art style. Single character fullbody isolated on actual transparent background, square 1:1 PNG. Entire hair,hands and shoes inside frame. Central face and hands in upper half, 5% top/left safe margins, 12% right/bottom safe margins. Consistent headscale roughly 23% of canvas height. No scene, text, letters, frame, other people, confetti or additional props.",
-            "source_generated": "/workspace/scratch/324a6d04ac22/generated_images/exec-ac431da4-5369-4db9-ae5a-cf1c24d70d58.png",
+            "source_generated": "/workspace/scratch/324a6d04ac22/generated_images/exec-ac431da4-5369-4db9-ae5a-cf1c24d70d58.webp",
             "reference_library_id": "libfile_61b108587a8881918b7124dd3b69d98f",
-            "reference_path": "/workspace/scratch/324a6d04ac22/result_poses/refs_two/exec-ef45313d-f4ee-4404-9bf0-0b95552f0ac1.png",
-            "output_path": "/workspace/scratch/324a6d04ac22/result_poses/park_boss/player_win.png"
+            "reference_path": "/workspace/scratch/324a6d04ac22/result_poses/refs_two/exec-ef45313d-f4ee-4404-9bf0-0b95552f0ac1.webp",
+            "output_path": "/workspace/scratch/324a6d04ac22/result_poses/park_boss/player_win.webp"
           },
           {
             "id": "park_boss",
             "state": "player_lose",
-            "ref": "exec-ef45313d-f4ee-4404-9bf0-0b95552f0ac1.png",
+            "ref": "exec-ef45313d-f4ee-4404-9bf0-0b95552f0ac1.webp",
             "prompt": "Use case: identity-preserve. Create one new result-screen pose of EXACTLY the reference character. Keep exact Park Boss: stout middle-aged Korean man, slick black hair silver at temples, thin black mustache, navy floral short-sleeved shirt, cream trousers, brown loafers, gold wristwatch. He has WON: smug delighted grin, arms folded proudly and chin raised slightly, confident wide stance. Preserve reference identity, age, body proportions, outfit details and polished detailed cartoon art style. Single character fullbody isolated on actual transparent background, square 1:1 PNG. Entire hair,hands and shoes inside frame. Central face and hands in upper half, 5% top/left safe margins, 12% right/bottom safe margins. Consistent headscale roughly 23% of canvas height. No scene, text, letters, frame, other people, confetti or additional props.",
-            "source_generated": "/workspace/scratch/324a6d04ac22/generated_images/exec-3529b06d-3f52-41ea-a363-6a2867af96ad.png",
+            "source_generated": "/workspace/scratch/324a6d04ac22/generated_images/exec-3529b06d-3f52-41ea-a363-6a2867af96ad.webp",
             "reference_library_id": "libfile_61b108587a8881918b7124dd3b69d98f",
-            "reference_path": "/workspace/scratch/324a6d04ac22/result_poses/refs_two/exec-ef45313d-f4ee-4404-9bf0-0b95552f0ac1.png",
-            "output_path": "/workspace/scratch/324a6d04ac22/result_poses/park_boss/player_lose.png"
+            "reference_path": "/workspace/scratch/324a6d04ac22/result_poses/refs_two/exec-ef45313d-f4ee-4404-9bf0-0b95552f0ac1.webp",
+            "output_path": "/workspace/scratch/324a6d04ac22/result_poses/park_boss/player_lose.webp"
           },
           {
             "id": "bae_gentleman",
             "state": "player_win",
-            "ref": "exec-827436c3-ed45-40bc-b56b-978ee8e6e9eb.png",
+            "ref": "exec-827436c3-ed45-40bc-b56b-978ee8e6e9eb.webp",
             "prompt": "Use case: identity-preserve. Create one new result-screen pose of EXACTLY the reference character. Keep exact Bae Gentleman: silver swept hair, gold round glasses, curled dark mustache, forest green three piece suit, ivory shirt, plum bowtie and pocket square, gold watchchain, brown brogues. He has LOST: downcast eyebrows and rueful pout, one hand adjusting glasses, other hand at chest, slightly bowed shoulders, defeated gentleman. Preserve reference identity, age, body proportions, outfit details and polished detailed cartoon art style. Single character fullbody isolated on actual transparent background, square 1:1 PNG. Entire hair,hands and shoes inside frame. Central face and hands in upper half, 5% top/left safe margins, 12% right/bottom safe margins. Consistent headscale roughly 23% of canvas height. No scene, text, letters, frame, other people, confetti or additional props.",
-            "source_generated": "/workspace/scratch/324a6d04ac22/generated_images/exec-7cca7cee-498f-45e0-89a5-91591015aecd.png",
+            "source_generated": "/workspace/scratch/324a6d04ac22/generated_images/exec-7cca7cee-498f-45e0-89a5-91591015aecd.webp",
             "reference_library_id": "libfile_fd82c4a4e3b481918ff2279de0a33772",
-            "reference_path": "/workspace/scratch/324a6d04ac22/result_poses/refs_two/exec-827436c3-ed45-40bc-b56b-978ee8e6e9eb.png",
-            "output_path": "/workspace/scratch/324a6d04ac22/result_poses/bae_gentleman/player_win.png"
+            "reference_path": "/workspace/scratch/324a6d04ac22/result_poses/refs_two/exec-827436c3-ed45-40bc-b56b-978ee8e6e9eb.webp",
+            "output_path": "/workspace/scratch/324a6d04ac22/result_poses/bae_gentleman/player_win.webp"
           },
           {
             "id": "bae_gentleman",
             "state": "player_lose",
-            "ref": "exec-827436c3-ed45-40bc-b56b-978ee8e6e9eb.png",
+            "ref": "exec-827436c3-ed45-40bc-b56b-978ee8e6e9eb.webp",
             "prompt": "Use case: identity-preserve. Create one new result-screen pose of EXACTLY the reference character. Keep exact Bae Gentleman: silver swept hair, gold round glasses, curled dark mustache, forest green three piece suit, ivory shirt, plum bowtie and pocket square, gold watchchain, brown brogues. He has WON: elegant triumphant smile, one hand extending in theatrical flourish beside chest, other behind back, upright elegant stance. Preserve reference identity, age, body proportions, outfit details and polished detailed cartoon art style. Single character fullbody isolated on actual transparent background, square 1:1 PNG. Entire hair,hands and shoes inside frame. Central face and hands in upper half, 5% top/left safe margins, 12% right/bottom safe margins. Consistent headscale roughly 23% of canvas height. No scene, text, letters, frame, other people, confetti or additional props.",
-            "source_generated": "/workspace/scratch/324a6d04ac22/generated_images/exec-1741df71-984f-45ba-a642-5695fc1e9529.png",
+            "source_generated": "/workspace/scratch/324a6d04ac22/generated_images/exec-1741df71-984f-45ba-a642-5695fc1e9529.webp",
             "reference_library_id": "libfile_fd82c4a4e3b481918ff2279de0a33772",
-            "reference_path": "/workspace/scratch/324a6d04ac22/result_poses/refs_two/exec-827436c3-ed45-40bc-b56b-978ee8e6e9eb.png",
-            "output_path": "/workspace/scratch/324a6d04ac22/result_poses/bae_gentleman/player_lose.png"
+            "reference_path": "/workspace/scratch/324a6d04ac22/result_poses/refs_two/exec-827436c3-ed45-40bc-b56b-978ee8e6e9eb.webp",
+            "output_path": "/workspace/scratch/324a6d04ac22/result_poses/bae_gentleman/player_lose.webp"
           }
         ]
       }

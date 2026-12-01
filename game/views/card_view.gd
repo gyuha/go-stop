@@ -56,7 +56,7 @@ static func _load_art() -> void:
 
 static func back_texture() -> Texture2D:
 	_load_art()
-	return CardSkinService.texture(CardSkinService.current, "back.png")
+	return CardSkinService.texture(CardSkinService.current, "back.webp")
 
 
 static func texture_for(c: Card) -> Texture2D:
@@ -83,7 +83,7 @@ func set_marker(kind: int) -> void:
 	_icon_kind = kind
 	_icon.visible = kind == 4 or kind == 5
 	if _icon.visible:
-		_icon.texture = load("res://assets/ui/icon_bell.png" if kind == 4 else "res://assets/ui/icon_bomb.png")
+		_icon.texture = load("res://assets/ui/icon_bell.webp" if kind == 4 else "res://assets/ui/icon_bomb.webp")
 		var side := 36.0 if kind == 4 else 46.0  # 폭탄은 몸통이 작아 보여 조금 키운다
 		_icon.size = Vector2(side, side)
 		_icon.position = Vector2(SIZE.x * 0.5 - side * 0.5, -8.0 - side)

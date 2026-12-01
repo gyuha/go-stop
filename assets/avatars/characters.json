@@ -40,7 +40,7 @@
         "축하해, 정말 대단해!"
       ],
       "level_reason": "흔들림 없는 미소와 느긋한 자세가 최고수의 압도적인 여유를 연출한다.",
-      "image": "wang_queen.png"
+      "image": "wang_queen.webp"
     },
     {
       "id": "park_boss",
@@ -76,7 +76,7 @@
         "오늘은 이만 퇴근이다!"
       ],
       "level_reason": "팔짱과 자신만만한 표정에서 중상급 승부사의 여유가 드러난다.",
-      "image": "park_boss.png"
+      "image": "park_boss.webp"
     },
     {
       "id": "hong_player",
@@ -112,7 +112,7 @@
         "복수는 다음 판이다!"
       ],
       "level_reason": "과감한 패치기와 단호한 눈빛이 높은 숙련도를 연출한다.",
-      "image": "hong_player.png"
+      "image": "hong_player.webp"
     },
     {
       "id": "choi_master",
@@ -148,7 +148,7 @@
         "다음엔 산에서 더 닦고 오리다."
       ],
       "level_reason": "사색하는 표정과 절제된 자세가 최상급 통찰력을 암시한다.",
-      "image": "choi_master.png"
+      "image": "choi_master.webp"
     },
     {
       "id": "bok_sun",
@@ -184,7 +184,7 @@
         "져도 기분은 좋구나!"
       ],
       "level_reason": "활기찬 축하 자세가 경험은 있으나 감정에 흔들리는 중급 인상을 준다.",
-      "image": "bok_sun.png"
+      "image": "bok_sun.webp"
     },
     {
       "id": "kang_coach",
@@ -220,7 +220,7 @@
         "네 실력, 인정한다!"
       ],
       "level_reason": "안정적인 패 제시와 활달한 자신감이 중상급 노련함을 보여준다.",
-      "image": "kang_coach.png"
+      "image": "kang_coach.webp"
     },
     {
       "id": "yoon_madam",
@@ -256,7 +256,7 @@
         "당신, 꽤 재밌는 사람이네요."
       ],
       "level_reason": "통제된 몸짓과 여유로운 표정이 고도의 심리전 숙련을 연출한다.",
-      "image": "yoon_madam.png"
+      "image": "yoon_madam.webp"
     },
     {
       "id": "min_jun",
@@ -292,7 +292,7 @@
         "재밌었어요, 또 해요!"
       ],
       "level_reason": "크게 당황한 표정과 불안정한 자세가 입문자 캐릭터의 인상을 만든다.",
-      "image": "min_jun.png"
+      "image": "min_jun.webp"
     },
     {
       "id": "jang_detective",
@@ -328,7 +328,7 @@
         "자네, 만만치 않군."
       ],
       "level_reason": "상대를 겨냥한 손짓과 예리한 표정이 숙련된 관찰력을 보여준다.",
-      "image": "jang_detective.png"
+      "image": "jang_detective.webp"
     },
     {
       "id": "sun_hee",
@@ -364,7 +364,7 @@
         "졌지만 웃음은 제 거예요!"
       ],
       "level_reason": "익살스러운 윙크와 편한 자세가 가볍게 판을 즐기는 중급 초반 인상을 준다.",
-      "image": "sun_hee.png"
+      "image": "sun_hee.webp"
     },
     {
       "id": "oh_driver",
@@ -400,7 +400,7 @@
         "기분 좋게 졌소이다!"
       ],
       "level_reason": "웃음에 몰입한 자세가 전략적 긴장감보다 즐거움을 앞세우는 인상을 준다.",
-      "image": "oh_driver.png"
+      "image": "oh_driver.webp"
     },
     {
       "id": "jin_chef",
@@ -436,7 +436,7 @@
         "쓴맛도 요리의 일부죠!"
       ],
       "level_reason": "능숙한 패 튕기기와 균형 잡힌 자세가 중급 이상의 손맛을 연출한다.",
-      "image": "jin_chef.png"
+      "image": "jin_chef.webp"
     },
     {
       "id": "bae_gentleman",
@@ -472,7 +472,7 @@
         "모자를 벗어 경의를 표합니다."
       ],
       "level_reason": "패를 숨긴 채 초대하는 여유로운 동작이 상급 심리전의 인상을 만든다.",
-      "image": "bae_gentleman.png"
+      "image": "bae_gentleman.webp"
     },
     {
       "id": "na_rocker",
@@ -508,7 +508,7 @@
         "한 곡 졌다고 안 죽어!"
       ],
       "level_reason": "격한 승리 동작이 노련한 절제보다 기세를 앞세우는 초급 인상을 준다.",
-      "image": "na_rocker.png"
+      "image": "na_rocker.webp"
     },
     {
       "id": "lee_professor",
@@ -544,7 +544,7 @@
         "기록해 두겠습니다, 패인."
       ],
       "level_reason": "걱정스러운 표정과 깊은 고민이 실전 자신감이 아직 부족한 초급 인상을 만든다.",
-      "image": "lee_professor.png"
+      "image": "lee_professor.webp"
     }
   ]
 }

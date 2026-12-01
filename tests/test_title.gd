@@ -120,7 +120,7 @@ func test_TITLE_images_are_runtime_sized() -> void:
 	for l in _layout():
 		if l["type"] != "image" or l["id"] == "settings_button":  # 설정 버튼은 만들지 않는다(타이틀에서 제거)
 			continue
-		var img := Image.load_from_file(ProjectSettings.globalize_path("res://assets/title_screen/ui/%s.png" % l["id"]))
+		var img := Image.load_from_file(ProjectSettings.globalize_path("res://assets/title_screen/ui/%s.webp" % l["id"]))
 		assert_not_null(img, "%s 줄인 그림" % l["id"])
 		if img == null:
 			continue

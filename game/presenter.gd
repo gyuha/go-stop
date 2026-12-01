@@ -277,8 +277,8 @@ func _special(e: GameEvent) -> void:
 ## 상대 시점 배너는 _other 가 있으면 그것을 쓴다.
 func _banner_path(base: String, seat: int) -> String:
 	if seat >= 0 and seat != my_seat:
-		var other := "res://assets/banners/%s_other.png" % base
+		var other := "res://assets/banners/%s_other.webp" % base
 		if ResourceLoader.exists(other):
 			return other
-	var p := "res://assets/banners/%s.png" % base
+	var p := "res://assets/banners/%s.webp" % base
 	return p if ResourceLoader.exists(p) else ""

@@ -27,9 +27,9 @@ func _init() -> void:
 	name_label = _text(Vector2(8, 0), UiTheme.FONT_BIG, UiTheme.TEXT)
 	# 한 줄(46px)에 이름과 보조 글을 나란히 둔다. 두 줄로 쌓으면 겹친다.
 	sub_label = _text(Vector2(8, 12), UiTheme.FONT_SMALL, UiTheme.TEXT_DIM)
-	bell_icon = _icon("res://assets/ui/icon_bell.png", Vector2(440, 5))
+	bell_icon = _icon("res://assets/ui/icon_bell.webp", Vector2(440, 5))
 	bell_label = _text(Vector2(478, 4), UiTheme.FONT_NORMAL, UiTheme.TEXT)
-	puff_icon = _icon("res://assets/ui/icon_puff.png", Vector2(520, 5))
+	puff_icon = _icon("res://assets/ui/icon_puff.webp", Vector2(520, 5))
 	puff_label = _text(Vector2(560, 4), UiTheme.FONT_NORMAL, UiTheme.TEXT)
 	score_label = Label.new()
 	score_label.position = Vector2(607, 0)

@@ -188,7 +188,7 @@ func test_REC_runtime_images_small() -> void:
 	for l in _layout()["layers"]:
 		if l["type"] != "image":
 			continue
-		var img := Image.load_from_file(ProjectSettings.globalize_path("res://assets/records_screen/ui/%s.png" % l["id"]))
+		var img := Image.load_from_file(ProjectSettings.globalize_path("res://assets/records_screen/ui/%s.webp" % l["id"]))
 		assert_not_null(img, "%s 줄인 그림" % l["id"])
 		if img == null:
 			continue

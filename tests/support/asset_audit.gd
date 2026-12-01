@@ -15,7 +15,7 @@ static func audit(dir_path: String, code_paths: Array, sources_text: String) -> 
 	var names := Array(dir.get_files())
 	names.sort()
 	for n in names:
-		if not n.ends_with(".png"):
+		if not (n.ends_with(".png") or n.ends_with(".webp")):
 			continue
 		out["files"] += 1
 		var img := Image.load_from_file(ProjectSettings.globalize_path(dir_path.path_join(n)))
@@ -33,7 +33,7 @@ static func audit(dir_path: String, code_paths: Array, sources_text: String) -> 
 ## 코드에 "btn_%s.png" 같은 형식 문자열이 있고 파일 이름이 그 틀에 맞으면 참조로 본다.
 static func _matches_template(code: String, file_name: String) -> bool:
 	var finder := RegEx.new()
-	finder.compile("\"([A-Za-z0-9_]*%s[A-Za-z0-9_]*\\.png)\"")
+	finder.compile("\"([A-Za-z0-9_]*%s[A-Za-z0-9_]*\\.(?:png|webp))\"")
 	for m in finder.search_all(code):
 		var tmpl: String = m.get_string(1)
 		var pattern := "^" + tmpl.replace(".", "\\.").replace("%s", "[A-Za-z0-9_]+") + "$"

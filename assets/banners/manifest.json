@@ -1,5 +1,5 @@
 {
-	"bankruptcy.png": {
+	"bankruptcy.webp": {
 		"regions": [
 			[
 				16,
@@ -16,7 +16,7 @@
 		],
 		"text": "파산"
 	},
-	"bbuk.png": {
+	"bbuk.webp": {
 		"regions": [
 			[
 				16,
@@ -27,7 +27,7 @@
 		],
 		"text": "뻑"
 	},
-	"bbuk_other.png": {
+	"bbuk_other.webp": {
 		"regions": [
 			[
 				16,
@@ -38,7 +38,7 @@
 		],
 		"text": "뻑"
 	},
-	"chongtong.png": {
+	"chongtong.webp": {
 		"regions": [
 			[
 				16,
@@ -55,7 +55,7 @@
 		],
 		"text": "총통"
 	},
-	"chongtong_other.png": {
+	"chongtong_other.webp": {
 		"regions": [
 			[
 				16,
@@ -72,7 +72,7 @@
 		],
 		"text": "총통"
 	},
-	"dan_cho.png": {
+	"dan_cho.webp": {
 		"regions": [
 			[
 				16,
@@ -89,7 +89,7 @@
 		],
 		"text": "초단"
 	},
-	"dan_cho_other.png": {
+	"dan_cho_other.webp": {
 		"regions": [
 			[
 				16,
@@ -106,7 +106,7 @@
 		],
 		"text": "초단"
 	},
-	"dan_chung.png": {
+	"dan_chung.webp": {
 		"regions": [
 			[
 				16,
@@ -123,7 +123,7 @@
 		],
 		"text": "청단"
 	},
-	"dan_chung_other.png": {
+	"dan_chung_other.webp": {
 		"regions": [
 			[
 				16,
@@ -140,7 +140,7 @@
 		],
 		"text": "청단"
 	},
-	"dan_hong.png": {
+	"dan_hong.webp": {
 		"regions": [
 			[
 				16,
@@ -157,7 +157,7 @@
 		],
 		"text": "홍단"
 	},
-	"dan_hong_other.png": {
+	"dan_hong_other.webp": {
 		"regions": [
 			[
 				16,
@@ -174,7 +174,7 @@
 		],
 		"text": "홍단"
 	},
-	"ddadak.png": {
+	"ddadak.webp": {
 		"regions": [
 			[
 				16,
@@ -191,7 +191,7 @@
 		],
 		"text": "따닥"
 	},
-	"ddadak_other.png": {
+	"ddadak_other.webp": {
 		"regions": [
 			[
 				16,
@@ -208,7 +208,7 @@
 		],
 		"text": "따닥"
 	},
-	"first_bbuk.png": {
+	"first_bbuk.webp": {
 		"regions": [
 			[
 				16,
@@ -225,7 +225,7 @@
 		],
 		"text": "첫뻑"
 	},
-	"first_bbuk_other.png": {
+	"first_bbuk_other.webp": {
 		"regions": [
 			[
 				16,
@@ -242,7 +242,7 @@
 		],
 		"text": "첫뻑"
 	},
-	"first_bomb.png": {
+	"first_bomb.webp": {
 		"regions": [
 			[
 				16,
@@ -265,7 +265,7 @@
 		],
 		"text": "첫폭탄"
 	},
-	"first_bomb_other.png": {
+	"first_bomb_other.webp": {
 		"regions": [
 			[
 				16,
@@ -288,7 +288,7 @@
 		],
 		"text": "첫폭탄"
 	},
-	"first_ddadak.png": {
+	"first_ddadak.webp": {
 		"regions": [
 			[
 				16,
@@ -311,7 +311,7 @@
 		],
 		"text": "첫따닥"
 	},
-	"first_ddadak_other.png": {
+	"first_ddadak_other.webp": {
 		"regions": [
 			[
 				16,
@@ -334,7 +334,7 @@
 		],
 		"text": "첫따닥"
 	},
-	"first_jjok.png": {
+	"first_jjok.webp": {
 		"regions": [
 			[
 				16,
@@ -351,7 +351,7 @@
 		],
 		"text": "첫쪽"
 	},
-	"first_jjok_other.png": {
+	"first_jjok_other.webp": {
 		"regions": [
 			[
 				16,
@@ -368,7 +368,7 @@
 		],
 		"text": "첫쪽"
 	},
-	"godori.png": {
+	"godori.webp": {
 		"regions": [
 			[
 				16,
@@ -391,7 +391,7 @@
 		],
 		"text": "고도리"
 	},
-	"godori_other.png": {
+	"godori_other.webp": {
 		"regions": [
 			[
 				16,
@@ -414,7 +414,7 @@
 		],
 		"text": "고도리"
 	},
-	"gwang3.png": {
+	"gwang3.webp": {
 		"regions": [
 			[
 				16,
@@ -431,7 +431,7 @@
 		],
 		"text": "3광"
 	},
-	"gwang3_other.png": {
+	"gwang3_other.webp": {
 		"regions": [
 			[
 				16,
@@ -448,7 +448,7 @@
 		],
 		"text": "3광"
 	},
-	"gwang4.png": {
+	"gwang4.webp": {
 		"regions": [
 			[
 				16,
@@ -465,7 +465,7 @@
 		],
 		"text": "4광"
 	},
-	"gwang4_other.png": {
+	"gwang4_other.webp": {
 		"regions": [
 			[
 				16,
@@ -482,7 +482,7 @@
 		],
 		"text": "4광"
 	},
-	"gwang5.png": {
+	"gwang5.webp": {
 		"regions": [
 			[
 				16,
@@ -499,7 +499,7 @@
 		],
 		"text": "5광"
 	},
-	"gwang5_other.png": {
+	"gwang5_other.webp": {
 		"regions": [
 			[
 				16,
@@ -516,7 +516,7 @@
 		],
 		"text": "5광"
 	},
-	"gwangbe.png": {
+	"gwangbe.webp": {
 		"regions": [
 			[
 				16,
@@ -533,7 +533,7 @@
 		],
 		"text": "비광"
 	},
-	"gwangbe_other.png": {
+	"gwangbe_other.webp": {
 		"regions": [
 			[
 				16,
@@ -550,7 +550,7 @@
 		],
 		"text": "비광"
 	},
-	"jabbuk.png": {
+	"jabbuk.webp": {
 		"regions": [
 			[
 				16,
@@ -567,7 +567,7 @@
 		],
 		"text": "자뻑"
 	},
-	"jabbuk_other.png": {
+	"jabbuk_other.webp": {
 		"regions": [
 			[
 				16,
@@ -584,7 +584,7 @@
 		],
 		"text": "자뻑"
 	},
-	"jjok.png": {
+	"jjok.webp": {
 		"regions": [
 			[
 				16,
@@ -595,7 +595,7 @@
 		],
 		"text": "쪽"
 	},
-	"jjok_other.png": {
+	"jjok_other.webp": {
 		"regions": [
 			[
 				16,
@@ -606,7 +606,7 @@
 		],
 		"text": "쪽"
 	},
-	"mark_bak1.png": {
+	"mark_bak1.webp": {
 		"regions": [
 			[
 				16,
@@ -623,7 +623,7 @@
 		],
 		"text": "광박"
 	},
-	"mark_bak2.png": {
+	"mark_bak2.webp": {
 		"regions": [
 			[
 				16,
@@ -640,7 +640,7 @@
 		],
 		"text": "멍박"
 	},
-	"mark_bak3.png": {
+	"mark_bak3.webp": {
 		"regions": [
 			[
 				16,
@@ -657,7 +657,7 @@
 		],
 		"text": "고박"
 	},
-	"mark_bak4.png": {
+	"mark_bak4.webp": {
 		"regions": [
 			[
 				16,
@@ -674,7 +674,7 @@
 		],
 		"text": "피박"
 	},
-	"nagari.png": {
+	"nagari.webp": {
 		"regions": [
 			[
 				16,
@@ -697,7 +697,7 @@
 		],
 		"text": "나가리"
 	},
-	"second_bbuk.png": {
+	"second_bbuk.webp": {
 		"regions": [
 			[
 				16,
@@ -714,7 +714,7 @@
 		],
 		"text": "두뻑"
 	},
-	"second_bbuk_other.png": {
+	"second_bbuk_other.webp": {
 		"regions": [
 			[
 				16,
@@ -731,7 +731,7 @@
 		],
 		"text": "두뻑"
 	},
-	"ssakss.png": {
+	"ssakss.webp": {
 		"regions": [
 			[
 				16,
@@ -754,7 +754,7 @@
 		],
 		"text": "싹쓸이"
 	},
-	"ssakss_other.png": {
+	"ssakss_other.webp": {
 		"regions": [
 			[
 				16,
@@ -777,7 +777,7 @@
 		],
 		"text": "싹쓸이"
 	},
-	"third_bbuk.png": {
+	"third_bbuk.webp": {
 		"regions": [
 			[
 				16,
@@ -794,7 +794,7 @@
 		],
 		"text": "삼뻑"
 	},
-	"third_bbuk_other.png": {
+	"third_bbuk_other.webp": {
 		"regions": [
 			[
 				16,

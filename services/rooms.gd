@@ -31,8 +31,8 @@ static func all() -> Array:
 			r["signature_line"] = c["signature_line"]
 			r["win_lines"] = c.get("win_lines", [])
 			r["lose_lines"] = c.get("lose_lines", [])
-			r["avatar"] = UI_DIR + "%s_s.png" % c["id"]
-			r["portrait"] = UI_DIR + "%s.png" % c["id"]
+			r["avatar"] = UI_DIR + "%s_s.webp" % c["id"]
+			r["portrait"] = UI_DIR + "%s.webp" % c["id"]
 			_rooms.append(r)
 	return _rooms
 

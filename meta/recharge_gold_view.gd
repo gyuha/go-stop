@@ -3,7 +3,7 @@ extends Control
 const ROOT := "res://assets/recharge_dialog/resource_pack_v2/"
 const DESIGN := Vector2(1137,2048)
 const Portrait := preload("res://meta/recharge_portrait.gd")
-const REQUIRED := ["ui/panel_gold.png","ui/decor_left.png","ui/decor_right.png","ui/title_plaque_gold.png"]
+const REQUIRED := ["ui/panel_gold.webp","ui/decor_left.webp","ui/decor_right.webp","ui/title_plaque_gold.webp"]
 var stage: Control
 var portrait_data: Dictionary
 
@@ -46,8 +46,8 @@ func build(host: PopupBase, data: Dictionary) -> void:
 	host.panel.add_theme_stylebox_override("panel",StyleBoxEmpty.new())
 	host.panel.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	stage.add_child(host.panel)
-	_picture("ui/panel_gold.png",[0,0,1080,1040],host.panel)
-	_picture("ui/title_plaque_gold.png",[215,879,710,132],stage)
+	_picture("ui/panel_gold.webp",[0,0,1080,1040],host.panel)
+	_picture("ui/title_plaque_gold.webp",[215,879,710,132],stage)
 	var q: Dictionary = data["quote"]
 	var left := int(q["left"])
 	var copy := {"title":"충전","hint":"받을 금액",
@@ -118,7 +118,7 @@ func _button(host: PopupBase,copy: String,value: String,kind: String,bbox: Array
 	button.add_theme_font_size_override("font_size",53)
 	# Whole blank button artwork preserves round end caps and flower proportions.
 	var art := "button_primary" if kind == "green" else "button_secondary"
-	var texture: Texture2D = load("res://assets/recharge_dialog/resource_pack_v1/ui/%s.png" % art)
+	var texture: Texture2D = load("res://assets/recharge_dialog/resource_pack_v1/ui/%s.webp" % art)
 	for state in ["normal","hover","pressed","focus","disabled"]:
 		var style := StyleBoxTexture.new()
 		style.texture = texture

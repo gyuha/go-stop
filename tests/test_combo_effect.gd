@@ -179,7 +179,7 @@ func test_COMBO_assets_have_original_hash_true_alpha_and_safe_margins() -> void:
 		var used := image.get_used_rect()
 		assert_true(used.position.x > 0 and used.position.y > 0 and used.end.x < 1024 and used.end.y < 1024)
 		assert_eq(image.get_pixel(0, 0).a, 0.0)
-	assert_eq(FileAccess.get_sha256(ComboEffect.ASSET_DIR + "event_character_go.png"), FileAccess.get_sha256(GoEffect.ASSET_DIR + "go_character.png"))
+	assert_eq(FileAccess.get_sha256(ComboEffect.ASSET_DIR + "event_character_go.webp"), FileAccess.get_sha256(GoEffect.ASSET_DIR + "go_character.webp"))
 
 
 func test_COMBO_separate_letters_stagger_grow_land_hold_and_fade() -> void:

@@ -118,7 +118,7 @@ static func texture_style(file_name: String) -> StyleBoxTexture:
 ## 버튼 스타일. kind: "green" | "red" | "neutral". 생성 이미지가 있으면 그것을, 없으면 코드로 그린 광택 버튼을 쓴다.
 static func button_style(kind: String, pressed: bool = false) -> StyleBox:
 	if kind != "neutral":
-		var tex := texture_style("btn_%s.png" % kind)
+		var tex := texture_style("btn_%s.webp" % kind)
 		if tex != null:
 			if pressed:
 				tex.modulate_color = Color(0.85, 0.85, 0.85)
@@ -167,7 +167,7 @@ static var _dialog_button_textures: Dictionary = {}
 ## kind 계약은 유지한다: green=진행 홍색, red=대안 청록, neutral=추가 선택 호박.
 static func _dialog_texture(kind: String) -> ImageTexture:
 	if not _dialog_button_textures.has(kind):
-		var source: Texture2D = load("res://assets/stage_select/ui/action_button.png")
+		var source: Texture2D = load("res://assets/stage_select/ui/action_button.webp")
 		var image := source.get_image().get_region(Rect2i(10, 25, 760, 204))
 		image.resize(384, 112, Image.INTERPOLATE_LANCZOS)
 		if kind != "green":

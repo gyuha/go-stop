@@ -109,10 +109,10 @@ func test_STOP_nagari_exhausted_and_special_end_do_not_announce_and_use_no_old_s
 
 func test_STOP_old_go_and_stop_banner_images_are_removed() -> void:
 	for n in range(1, 10):
-		assert_false(ResourceLoader.exists("res://assets/banners/%dgo.png" % n), "%d고 옛 배너 제거" % n)
-		assert_false(ResourceLoader.exists("res://assets/banners/%dgo_other.png" % n), "%d고 옛 상대 배너 제거" % n)
-	assert_false(ResourceLoader.exists("res://assets/banners/stop.png"), "옛 스톱 배너 제거")
-	assert_false(ResourceLoader.exists("res://assets/banners/stop_other.png"), "옛 스톱 상대 배너 제거")
+		assert_false(ResourceLoader.exists("res://assets/banners/%dgo.webp" % n), "%d고 옛 배너 제거" % n)
+		assert_false(ResourceLoader.exists("res://assets/banners/%dgo_other.webp" % n), "%d고 옛 상대 배너 제거" % n)
+	assert_false(ResourceLoader.exists("res://assets/banners/stop.webp"), "옛 스톱 배너 제거")
+	assert_false(ResourceLoader.exists("res://assets/banners/stop_other.webp"), "옛 스톱 상대 배너 제거")
 	var screen := await _screen(_state())
 	screen.set_speed(1.0)
 	screen._on_go_announced(10, 1)
@@ -145,7 +145,7 @@ func test_STOP_duplicate_event_and_double_click_do_not_repeat_the_sound() -> voi
 
 func test_STOP_production_assets_are_alpha_and_keep_brush_tips() -> void:
 	for file in ["stop_character_seu", "stop_character_top"]:
-		var path: String = GoEffect.STOP_ASSET_DIR + file + ".png"
+		var path: String = GoEffect.STOP_ASSET_DIR + file + ".webp"
 		assert_true(ResourceLoader.exists(path), path)
 		if not ResourceLoader.exists(path):
 			continue
@@ -261,7 +261,7 @@ func test_STOP_reuses_go_nodes_without_stale_textures_and_fits_at_peak() -> void
 			assert_eq(glyph.mouse_filter, Control.MOUSE_FILTER_IGNORE)
 	assert_true(effect.play_count(1, 1.0))
 	assert_true(effect.number.texture is AtlasTexture)
-	assert_true((effect.number.texture as AtlasTexture).atlas.resource_path.ends_with("go_digit_1.png"))
+	assert_true((effect.number.texture as AtlasTexture).atlas.resource_path.ends_with("go_digit_1.webp"))
 	assert_false(effect.play_stop(0.0))
 	assert_false(effect.visible)
 	effect.free()

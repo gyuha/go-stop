@@ -15,7 +15,7 @@
 				436.39
 			],
 			"id": "wang_queen",
-			"image": "characters/wang_queen.png",
+			"image": "characters/wang_queen.webp",
 			"name": "왕언니",
 			"preview_position": [
 				83.8324890136719,
@@ -26,7 +26,7 @@
 				1254,
 				1254
 			],
-			"source": "res://assets/avatars/wang_queen.png"
+			"source": "res://assets/avatars/wang_queen.webp"
 		},
 		{
 			"alpha_bbox_xywh": [
@@ -43,7 +43,7 @@
 				351.12
 			],
 			"id": "park_boss",
-			"image": "characters/park_boss.png",
+			"image": "characters/park_boss.webp",
 			"name": "박 사장",
 			"preview_position": [
 				-186.050720214844,
@@ -54,7 +54,7 @@
 				1254,
 				1254
 			],
-			"source": "res://assets/avatars/park_boss.png"
+			"source": "res://assets/avatars/park_boss.webp"
 		},
 		{
 			"alpha_bbox_xywh": [
@@ -71,7 +71,7 @@
 				436.39
 			],
 			"id": "hong_player",
-			"image": "characters/hong_player.png",
+			"image": "characters/hong_player.webp",
 			"name": "홍 여사",
 			"preview_position": [
 				36.0548095703125,
@@ -82,7 +82,7 @@
 				1254,
 				1254
 			],
-			"source": "res://assets/avatars/hong_player.png"
+			"source": "res://assets/avatars/hong_player.webp"
 		},
 		{
 			"alpha_bbox_xywh": [
@@ -99,7 +99,7 @@
 				346.1
 			],
 			"id": "choi_master",
-			"image": "characters/choi_master.png",
+			"image": "characters/choi_master.webp",
 			"name": "최 도사",
 			"preview_position": [
 				-231.141296386719,
@@ -110,7 +110,7 @@
 				1254,
 				1254
 			],
-			"source": "res://assets/avatars/choi_master.png"
+			"source": "res://assets/avatars/choi_master.webp"
 		},
 		{
 			"alpha_bbox_xywh": [
@@ -127,7 +127,7 @@
 				401.28
 			],
 			"id": "bok_sun",
-			"image": "characters/bok_sun.png",
+			"image": "characters/bok_sun.webp",
 			"name": "복순 이모",
 			"preview_position": [
 				-60.75,
@@ -138,7 +138,7 @@
 				1254,
 				1254
 			],
-			"source": "res://assets/avatars/bok_sun.png"
+			"source": "res://assets/avatars/bok_sun.webp"
 		},
 		{
 			"alpha_bbox_xywh": [
@@ -155,7 +155,7 @@
 				366.17
 			],
 			"id": "kang_coach",
-			"image": "characters/kang_coach.png",
+			"image": "characters/kang_coach.webp",
 			"name": "강 코치",
 			"preview_position": [
 				-209.505432128906,
@@ -166,7 +166,7 @@
 				1254,
 				1254
 			],
-			"source": "res://assets/avatars/kang_coach.png"
+			"source": "res://assets/avatars/kang_coach.webp"
 		},
 		{
 			"alpha_bbox_xywh": [
@@ -183,7 +183,7 @@
 				295.94
 			],
 			"id": "yoon_madam",
-			"image": "characters/yoon_madam.png",
+			"image": "characters/yoon_madam.webp",
 			"name": "윤 마담",
 			"preview_position": [
 				-292.959411621094,
@@ -194,7 +194,7 @@
 				1254,
 				1254
 			],
-			"source": "res://assets/avatars/yoon_madam.png"
+			"source": "res://assets/avatars/yoon_madam.webp"
 		},
 		{
 			"alpha_bbox_xywh": [
@@ -211,7 +211,7 @@
 				361.15
 			],
 			"id": "min_jun",
-			"image": "characters/min_jun.png",
+			"image": "characters/min_jun.webp",
 			"name": "민준",
 			"preview_position": [
 				-123.5517578125,
@@ -222,7 +222,7 @@
 				1254,
 				1254
 			],
-			"source": "res://assets/avatars/min_jun.png"
+			"source": "res://assets/avatars/min_jun.webp"
 		},
 		{
 			"alpha_bbox_xywh": [
@@ -239,7 +239,7 @@
 				416.33
 			],
 			"id": "jang_detective",
-			"image": "characters/jang_detective.png",
+			"image": "characters/jang_detective.webp",
 			"name": "장 형사",
 			"preview_position": [
 				-19.0181579589844,
@@ -250,7 +250,7 @@
 				1254,
 				1254
 			],
-			"source": "res://assets/avatars/jang_detective.png"
+			"source": "res://assets/avatars/jang_detective.webp"
 		},
 		{
 			"alpha_bbox_xywh": [
@@ -267,7 +267,7 @@
 				416.33
 			],
 			"id": "sun_hee",
-			"image": "characters/sun_hee.png",
+			"image": "characters/sun_hee.webp",
 			"name": "선희",
 			"preview_position": [
 				-181.937622070312,
@@ -278,7 +278,7 @@
 				1254,
 				1254
 			],
-			"source": "res://assets/avatars/sun_hee.png"
+			"source": "res://assets/avatars/sun_hee.webp"
 		},
 		{
 			"alpha_bbox_xywh": [
@@ -295,7 +295,7 @@
 				451.44
 			],
 			"id": "oh_driver",
-			"image": "characters/oh_driver.png",
+			"image": "characters/oh_driver.webp",
 			"name": "오 기사",
 			"preview_position": [
 				-255.455627441406,
@@ -306,7 +306,7 @@
 				1254,
 				1254
 			],
-			"source": "res://assets/avatars/oh_driver.png"
+			"source": "res://assets/avatars/oh_driver.webp"
 		},
 		{
 			"alpha_bbox_xywh": [
@@ -323,7 +323,7 @@
 				381.22
 			],
 			"id": "jin_chef",
-			"image": "characters/jin_chef.png",
+			"image": "characters/jin_chef.webp",
 			"name": "진 셰프",
 			"preview_position": [
 				-223.91845703125,
@@ -334,7 +334,7 @@
 				1254,
 				1254
 			],
-			"source": "res://assets/avatars/jin_chef.png"
+			"source": "res://assets/avatars/jin_chef.webp"
 		},
 		{
 			"alpha_bbox_xywh": [
@@ -351,7 +351,7 @@
 				305.98
 			],
 			"id": "bae_gentleman",
-			"image": "characters/bae_gentleman.png",
+			"image": "characters/bae_gentleman.webp",
 			"name": "배 신사",
 			"preview_position": [
 				-130.570129394531,
@@ -362,7 +362,7 @@
 				1254,
 				1254
 			],
-			"source": "res://assets/avatars/bae_gentleman.png"
+			"source": "res://assets/avatars/bae_gentleman.webp"
 		},
 		{
 			"alpha_bbox_xywh": [
@@ -379,7 +379,7 @@
 				391.25
 			],
 			"id": "na_rocker",
-			"image": "characters/na_rocker.png",
+			"image": "characters/na_rocker.webp",
 			"name": "나 로커",
 			"preview_position": [
 				-105.472534179688,
@@ -390,7 +390,7 @@
 				1254,
 				1254
 			],
-			"source": "res://assets/avatars/na_rocker.png"
+			"source": "res://assets/avatars/na_rocker.webp"
 		},
 		{
 			"alpha_bbox_xywh": [
@@ -407,7 +407,7 @@
 				466.49
 			],
 			"id": "lee_professor",
-			"image": "characters/lee_professor.png",
+			"image": "characters/lee_professor.webp",
 			"name": "이 교수",
 			"preview_position": [
 				30.8467102050781,
@@ -418,7 +418,7 @@
 				1254,
 				1254
 			],
-			"source": "res://assets/avatars/lee_professor.png"
+			"source": "res://assets/avatars/lee_professor.webp"
 		}
 	]
 }

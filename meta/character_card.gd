@@ -5,7 +5,7 @@ extends Button
 ## 잠긴 카드도 탭해서 살펴볼 수 있다.
 
 const CARD_SIZE := Vector2(288, 350)
-const FRAME_PATH := "res://assets/stage_select/ui/card_frame.png"
+const FRAME_PATH := "res://assets/stage_select/ui/card_frame.webp"
 const LOCKED_ALPHA := 0.45
 const GOLD := Color("f8cc45")
 const SELECTION_SHADER := preload("res://game/shaders/character_card_selection.gdshader")

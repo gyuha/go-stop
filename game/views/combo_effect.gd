@@ -37,7 +37,7 @@ func _init() -> void:
 func _texture(letter: String) -> Texture2D:
 	if _textures.has(letter):
 		return _textures[letter]
-	var file := "event_character_%s.png" % letter
+	var file := "event_character_%s.webp" % letter
 	if not ResourceLoader.exists(ASSET_DIR + file):
 		return null
 	if _manifest.is_empty():

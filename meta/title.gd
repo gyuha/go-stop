@@ -183,7 +183,7 @@ func _rect(id: String, rect: Rect2) -> void:
 
 func _image(layer: Dictionary) -> TextureRect:
 	var tr := TextureRect.new()
-	tr.texture = load(IMAGE_DIR + "%s.png" % layer["id"])
+	tr.texture = load(IMAGE_DIR + "%s.webp" % layer["id"])
 	tr.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 	tr.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 	tr.mouse_filter = Control.MOUSE_FILTER_IGNORE

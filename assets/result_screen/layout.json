@@ -14,7 +14,7 @@
     {
       "id": "background",
       "type": "image",
-      "image": "background.png",
+      "image": "background.webp",
       "x": 0,
       "y": 0,
       "width": 1080,
@@ -48,7 +48,7 @@
     {
       "id": "opponent",
       "type": "image",
-      "image": "characters/wang_queen.png",
+      "image": "characters/wang_queen.webp",
       "x": 500,
       "y": 148,
       "width": 650,
@@ -145,7 +145,7 @@
     {
       "id": "settlement_panel",
       "type": "image",
-      "image": "settlement_panel.png",
+      "image": "settlement_panel.webp",
       "x": 50,
       "y": 750,
       "width": 980,
@@ -320,7 +320,7 @@
     {
       "id": "primary",
       "type": "image",
-      "image": "primary_button.png",
+      "image": "primary_button.webp",
       "x": 552,
       "y": 1540,
       "width": 504,
@@ -348,7 +348,7 @@
     {
       "id": "lobby_button",
       "type": "image",
-      "image": "lobby_button.png",
+      "image": "lobby_button.webp",
       "x": 24,
       "y": 1540,
       "width": 504,
@@ -495,11 +495,11 @@
   },
   "resource_contract": {
     "text": "All labels rendered separately at runtime; button PNGs contain no text",
-    "button_original": "stage_select/action_button.png, unmodified RGBA2172x724",
-    "primary_button": "primary_button.png",
-    "lobby_button": "lobby_button.png (byte-identical original copy)",
+    "button_original": "stage_select/action_button.webp, unmodified RGBA2172x724",
+    "primary_button": "primary_button.webp",
+    "lobby_button": "lobby_button.webp (byte-identical original copy)",
     "no_game_code_integration": true,
-    "bottom_buttons": "좌우 반반(화면 폭 가득): 왼쪽 그만하기(lobby_button.png, 초록) · 오른쪽 확인 · 다시하기(primary_button.png, 붉은색), 각 504×290(타이틀 시작 버튼과 같은 높이) · 간격 24 · 줄 y=1540. 그림은 버튼 크기와 같아 늘리지 않는다(tools/make_result_buttons.py)",
+    "bottom_buttons": "좌우 반반(화면 폭 가득): 왼쪽 그만하기(lobby_button.webp, 초록) · 오른쪽 확인 · 다시하기(primary_button.webp, 붉은색), 각 504×290(타이틀 시작 버튼과 같은 높이) · 간격 24 · 줄 y=1540. 그림은 버튼 크기와 같아 늘리지 않는다(tools/make_result_buttons.py)",
     "no_top_header": "위쪽 '로비로' 버튼과 '대결 결과' 제목은 없다",
     "panel_no_stretch": "정산 패널은 원래 크기 980×760 로 두고, 나인패치 고정 영역(좌우 82·위아래 96)이 코너 꽃 장식 전체를 덮어 장식이 늘어나지 않는다"
   }

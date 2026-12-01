@@ -84,7 +84,7 @@ func build_ui() -> void:
 						back_button = _button(layer)
 					"stats_panel":
 						panel = NinePatchRect.new()
-						panel.texture = load(IMAGE_DIR + "stats_panel.png")
+						panel.texture = load(IMAGE_DIR + "stats_panel.webp")
 						panel.patch_margin_left = PANEL_PATCH
 						panel.patch_margin_right = PANEL_PATCH
 						panel.patch_margin_top = PANEL_PATCH
@@ -139,7 +139,7 @@ func _fit() -> void:
 
 func _image(layer: Dictionary) -> TextureRect:
 	var tr := TextureRect.new()
-	tr.texture = load(IMAGE_DIR + "%s.png" % layer["id"])
+	tr.texture = load(IMAGE_DIR + "%s.webp" % layer["id"])
 	tr.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 	tr.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 	tr.mouse_filter = Control.MOUSE_FILTER_IGNORE

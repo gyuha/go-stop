@@ -11,7 +11,7 @@ func _banner() -> BrushBanner:
 
 func test_BANNER_staggers_letters_and_cancels_on_hide() -> void:
 	var b := _banner()
-	b.play("res://assets/banners/ssakss.png", 1.0)
+	b.play("res://assets/banners/ssakss.webp", 1.0)
 	assert_eq(b.glyphs.size(), 3)
 	assert_eq(b.self_modulate.a, 0.0, "합쳐진 PNG는 숨기고 글자만 재생")
 	await _tree().create_timer(0.07).timeout
@@ -24,13 +24,13 @@ func test_BANNER_staggers_letters_and_cancels_on_hide() -> void:
 
 func test_BANNER_replace_reset_and_zero_speed() -> void:
 	var b := _banner()
-	b.play("res://assets/banners/first_bbuk_other.png", 1.0)
+	b.play("res://assets/banners/first_bbuk_other.webp", 1.0)
 	assert_eq(b.glyphs.size(), 2)
 	assert_ne(b.modulate, Color.WHITE)
-	b.play("res://assets/banners/bbuk.png", 1.0)
+	b.play("res://assets/banners/bbuk.webp", 1.0)
 	assert_eq(b.glyphs.size(), 1, "이전 글자는 제거")
 	assert_eq(b.modulate, Color.WHITE)
-	b.play("res://assets/banners/ssakss.png", 0.0)
+	b.play("res://assets/banners/ssakss.webp", 0.0)
 	assert_false(b.visible)
 	assert_eq(b.glyphs.size(), 0)
 	b.queue_free()

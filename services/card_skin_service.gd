@@ -17,9 +17,9 @@ static func available(key: String) -> bool:
 	if not SKINS.has(key):
 		return false
 	for i in range(1, 52):
-		if not ResourceLoader.exists(path_for(key, "%02d.png" % i)):
+		if not ResourceLoader.exists(path_for(key, "%02d.webp" % i)):
 			return false
-	return ResourceLoader.exists(path_for(key, "back.png"))
+	return ResourceLoader.exists(path_for(key, "back.webp"))
 
 static func texture(key: String, filename: String) -> Texture2D:
 	var path := path_for(key, filename)
@@ -31,9 +31,9 @@ static func _prepare(key: String) -> bool:
 	if not available(key):
 		return false
 	for i in range(1, 52):
-		if texture(key, "%02d.png" % i) == null:
+		if texture(key, "%02d.webp" % i) == null:
 			return false
-	return texture(key, "back.png") != null
+	return texture(key, "back.webp") != null
 
 static func activate(value: Variant) -> String:
 	var key := normalize(value)
