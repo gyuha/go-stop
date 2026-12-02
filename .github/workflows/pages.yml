@@ -43,6 +43,7 @@ jobs:
           godot --headless --path . --import
           mkdir -p build/web
           godot --headless --path . --export-release "Web" build/web/index.html
+          cp web/manifest.webmanifest web/sw.js web/og-image.jpg web/icon-192.png web/icon-512.png build/web/
           touch build/web/.nojekyll
           du -sk build/web
 
