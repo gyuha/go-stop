@@ -1,14 +1,16 @@
 # 맞고 앱 분석 (GA4 / Firebase)
 
 - Google Analytics 계정: **우리동네 맞고** (`410607150`)
-- 실제 수집 속성: **우리동네 맞고 (앱)** (`557248497`), 한국 시간대, KRW, 게임 업종
+- 앱 수집 속성: **우리동네 맞고 (앱)** (`557248497`), 한국 시간대, KRW, 게임 업종
+- 웹 수집 속성: **우리동네 맞고** (`557266584`)
+  - 웹 스트림: `https://go-stop.gyuha.com`, 스트림 ID `16463779180`, 측정 ID `G-J8TB7LXTHH`
 - Firebase 프로젝트: **Matgo** (`matgo-fc171`, Spark 무료 요금제)
 - Android 앱: `com.gyuha.matgo`, 스트림 ID `16039500371`
-- 초기 생성 속성 `557266584`는 데이터 스트림이 없고 Firebase 연결 대상으로 비활성화되어 사용하지 않음. 삭제는 별도 확인 후 진행.
 
 ## 구현
 
-Godotx Firebase 3.1.0 (MIT)의 Core/Analytics Android 모듈만 사용한다. `services/analytics_service.gd`가 Firebase Core → Analytics 순서로 초기화하고 초기 이벤트를 버퍼링한다. 에디터/데스크톱 테스트에서는 싱글턴이 없어 no-op이다. `meta/app.gd`는 `screen_view`, `match_start`, `match_end`, `match_forfeit`, `reward_earned`를 기록한다. 개인 식별자, 카드 내용, 원시 잔액은 보내지 않는다.
+- **Web (`go-stop.gyuha.com`)**: `web/shell.html`에 Google 태그(`gtag.js`, `G-J8TB7LXTHH`)를 포함하고(로컬 `127.0.0.1`/`localhost` 테스트에서는 전송 비활성화), `services/analytics_service.gd`가 `OS.has_feature("web")` 환경에서 `JavaScriptBridge`로 `window.gtag('event', ...)`를 호출해 게임 내 이벤트(`screen_view`, `match_start`, `match_end`, `match_forfeit`, `reward_earned`)를 전송한다.
+- **Android**: Godotx Firebase 3.1.0 (MIT)의 Core/Analytics Android 모듈만 사용한다. `services/analytics_service.gd`가 Firebase Core → Analytics 순서로 초기화하고 초기 이벤트를 버퍼링한다. 에디터/데스크톱 테스트에서는 no-op이다. `meta/app.gd`는 `screen_view`, `match_start`, `match_end`, `match_forfeit`, `reward_earned`를 기록한다. 개인 식별자, 카드 내용, 원시 잔액은 보내지 않는다.
 
 `google-services.json`은 Firebase의 공개 앱 구성 파일로 프로젝트 루트에 두고, Android Gradle export 시 플러그인이 `android/build/`로 복사한다. API 키는 인증 비밀키가 아니다. 출시 전 Firebase API 키 제한 및 보안 규칙을 별도로 점검한다.
 
