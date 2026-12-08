@@ -154,7 +154,7 @@ tasks:
       - "{{.GODOT}} --headless --path . --import"
       - mkdir -p build/web
       - "{{.GODOT}} --headless --path . --export-release \"Web\" build/web/index.html"
-      - cp web/manifest.webmanifest web/sw.js web/og-image.jpg web/icon-192.png web/icon-512.png build/web/
+      - cp web/manifest.webmanifest web/sw.js web/og-image.jpg web/icon-192.png web/icon-512.png web/robots.txt web/sitemap.xml build/web/
 
   web-smoke:
     desc: "웹 빌드 스모크 — 브라우저로 부팅·매치 진입 확인 (먼저 task web-build; PYTHON=playwright 가 깔린 python)"
