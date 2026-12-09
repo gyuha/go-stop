@@ -667,7 +667,7 @@ func _on_side_payment(seat: int, score: int) -> void:
 	var point: int = int(room.get("point", 0))
 	var amount := "%s냥" % UI.money(score * point) if point > 0 else "%d점" % score
 	var mine := seat == my_seat
-	_payment_label.text = ("+%s 받았어요" if mine else "−%s 냈어요") % amount
+	_payment_label.text = ("+%s 받았어요" if mine else "-%s 냈어요") % amount
 	_payment_label.visible = true
 	await get_tree().create_timer(1.5 * board.speed).timeout
 	_payment_label.visible = false

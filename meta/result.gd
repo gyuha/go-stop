@@ -306,9 +306,9 @@ func setup(params: Dictionary) -> void:
 		app.show_bankrupt()
 
 
-## 실제 증감을 한 번만: +N냥(금색) / −N냥(분홍) / 0냥(크림). 길면 72px 까지 줄이고 그래도 길면 두 줄로 — 생략하지 않는다.
+## 실제 증감을 한 번만: +N냥(금색) / -N냥(분홍) / 0냥(크림). 길면 72px 까지 줄이고 그래도 길면 두 줄로 — 생략하지 않는다.
 func _show_delta(delta: int) -> void:
-	var sign_text := "+" if delta > 0 else ("−" if delta < 0 else "")
+	var sign_text := "+" if delta > 0 else ("-" if delta < 0 else "")
 	var text := "%s%s냥" % [sign_text, UI.money(absi(delta))]
 	delta_label.text = text
 	var color := GOLD if delta > 0 else (PINK if delta < 0 else CREAM)
@@ -423,4 +423,4 @@ func _portrait_path(room: Dictionary, winner: int) -> String:
 func _set_details(expanded: bool) -> void:
 	details_expanded = expanded
 	detail_area.visible = expanded
-	detail_toggle_label.text = "접기  ▴" if expanded else "내역  ▾"
+	detail_toggle_label.text = "접기  ▲" if expanded else "내역  ▼"

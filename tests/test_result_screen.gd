@@ -111,7 +111,7 @@ func test_RESULT_amount_is_actual_delta() -> void:
 	assert_eq(o[2].delta_label.get_theme_color("font_color"), Color("f7d970"))
 	await _close(o[0])
 	o = await _open(_p(_lose(), -1200, 28800))
-	assert_eq(o[2].delta_label.text, "−1,200냥", "U+2212 마이너스")
+	assert_eq(o[2].delta_label.text, "-1,200냥", "웹 폰트에 있는 ASCII 마이너스")
 	assert_eq(o[2].delta_label.get_theme_color("font_color"), Color("ff999c"))
 	await _close(o[0])
 	o = await _open(_p(_win(), 0, 30000))
@@ -119,7 +119,7 @@ func test_RESULT_amount_is_actual_delta() -> void:
 	assert_eq(o[2].delta_label.get_theme_color("font_color"), Color("fff3cc"))
 	await _close(o[0])
 	o = await _open(_p(_nagari(), -300, 29700))
-	assert_eq(o[2].delta_label.text, "−300냥", "나가리여도 실제 증감을 보여 준다")
+	assert_eq(o[2].delta_label.text, "-300냥", "나가리여도 실제 증감을 보여 준다")
 	await _close(o[0])
 
 
@@ -139,10 +139,10 @@ func test_RESULT_details_toggle_and_scroll() -> void:
 	var o := await _open(_p(_win(), 800, 30800))
 	var s: Control = o[2]
 	assert_true(s.details_expanded and s.detail_area.visible, "기본 펼침")
-	assert_eq(s.detail_toggle_label.text, "접기  ▴")
+	assert_eq(s.detail_toggle_label.text, "접기  ▲")
 	s.detail_toggle.pressed.emit()
 	assert_false(s.detail_area.visible)
-	assert_eq(s.detail_toggle_label.text, "내역  ▾")
+	assert_eq(s.detail_toggle_label.text, "내역  ▼")
 	s.detail_toggle.pressed.emit()
 	assert_true(s.detail_area.visible)
 	assert_true(s.detail_label.text.contains("광") or s.detail_label.text.contains("점"), "내역 문구: " + s.detail_label.text)

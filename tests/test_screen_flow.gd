@@ -121,7 +121,7 @@ func test_PRES_screen_first_ppuk_shows_amount() -> void:
 	screen._on_side_payment(0, 7)
 	assert_true(screen._payment_label.visible and screen._payment_label.text == "+210냥 받았어요", "내가 받으면 + 금액: %s" % screen._payment_label.text)
 	screen._on_side_payment(1, 7)
-	assert_eq(screen._payment_label.text, "−210냥 냈어요", "내가 내면 − 금액")
+	assert_eq(screen._payment_label.text, "-210냥 냈어요", "내가 내면 - 금액")
 	screen.board.speed = 0.0
 	await _finish(screen)
 

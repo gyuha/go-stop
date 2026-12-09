@@ -251,4 +251,4 @@ func _select_skin(value: String) -> void:
 		var selected: bool = keys[i] == value
 		button.set_pressed_no_signal(selected)
 		skin_preview_buttons[keys[i]].set_pressed_no_signal(selected)
-		button.text = ("✓ " if selected else "") + str(CardSkinService.SKINS[keys[i]]) + (" (준비 중)" if button.disabled else "")
+		button.text = ("√ " if selected else "") + str(CardSkinService.SKINS[keys[i]]) + (" (준비 중)" if button.disabled else "")

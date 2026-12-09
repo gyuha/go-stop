@@ -98,7 +98,7 @@
     {
       "id": "delta",
       "type": "text",
-      "text": "−180냥",
+      "text": "-180냥",
       "x": 90,
       "y": 430,
       "width": 540,
@@ -240,7 +240,7 @@
     {
       "id": "detail_toggle",
       "type": "text",
-      "text": "접기  ▴",
+      "text": "접기  ▲",
       "x": 715,
       "y": 1064,
       "width": 225,
@@ -408,7 +408,7 @@
       "color": "#F7D970"
     },
     "negative": {
-      "prefix": "−",
+      "prefix": "-",
       "color": "#FF999C"
     },
     "zero": {
@@ -420,8 +420,8 @@
   "details": {
     "default_expanded": true,
     "toggle_labels": [
-      "내역  ▾",
-      "접기  ▴"
+      "내역  ▼",
+      "접기  ▲"
     ],
     "content_source": "existing result_popup._detail_text(result)",
     "viewport": {
