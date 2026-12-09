@@ -155,7 +155,7 @@ func test_UI_popup_result_formula() -> void:
 	var r := Settlement.points(s, 0, "stop")
 	assert_eq(r["points"], 16, "전제: 8점 × 광박 2")
 	var p := _result(r)
-	assert_eq(p.formula_label.text, "점30냥 × 8점 × 2배")
+	assert_eq(p.formula_label.text, "점당 30냥 × 8점 × 2배")
 	# 곱이 정산 점수와 맞아야 한다.
 	var base: int = r["base"]
 	assert_eq(base * (r["points"] / base), r["points"])
@@ -168,7 +168,7 @@ func test_UI_popup_result_formula() -> void:
 	var p2 := _result(r2)
 	var mult: int = r2["points"] / r2["base"]
 	assert_eq(mult, 4)
-	assert_eq(p2.formula_label.text, "점30냥 × %d점 × 4배" % r2["base"])
+	assert_eq(p2.formula_label.text, "점당 30냥 × %d점 × 4배" % r2["base"])
 	p2.free()
 
 
@@ -176,7 +176,7 @@ func test_UI_popup_result_formula_matches_reference_example() -> void:
 	# 참고 구성의 예: 점30냥 × 7점 × 2배 = +420냥
 	var p := _result(_win(14, 7), {"delta": 420})
 	assert_eq(p.title_label.text, "이겼습니다!")
-	assert_eq(p.formula_label.text, "점30냥 × 7점 × 2배")
+	assert_eq(p.formula_label.text, "점당 30냥 × 7점 × 2배")
 	assert_eq(p.amount_label.text, "+420냥")
 	p.free()
 
@@ -195,7 +195,7 @@ func test_UI_popup_result_amount() -> void:
 	# 올인: 실제로 낸 금액(delta)이 보이고, 수식은 원래 점수를 보여 준다.
 	var allin := _result(lose_r, {"delta": -300})
 	assert_eq(allin.amount_label.text, "-300냥")
-	assert_eq(allin.formula_label.text, "점30냥 × 7점 × 2배")
+	assert_eq(allin.formula_label.text, "점당 30냥 × 7점 × 2배")
 	# delta 를 주지 않으면 점수 × 점당으로 계산한다.
 	var none := _result(_win(14, 7))
 	assert_eq(none.amount_label.text, "+420냥")

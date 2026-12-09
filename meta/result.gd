@@ -336,7 +336,7 @@ func _show_formula(result: Dictionary, room: Dictionary, winner: int) -> void:
 	if pv > 0:
 		var base: int = maxi(int(result.get("base", points)), 1)
 		var mult: int = maxi(points / base, 1)
-		formula_label.text = "점%s × %d점 × %d배" % [UiTheme.money_text(pv), base, mult]
+		formula_label.text = "점당 %s × %d점 × %d배" % [UiTheme.money_text(pv), base, mult]
 	else:
 		formula_label.text = "%d점" % points
 

@@ -35,7 +35,7 @@ func open(data: Variant) -> void:
 		var points: int = int(r.get("points", 0))
 		var base: int = maxi(int(r.get("base", points)), 1)
 		var mult: int = maxi(points / base, 1)
-		formula_label = add_text("점%s × %d점 × %d배" % [UiTheme.money_text(pv), base, mult], UiTheme.YELLOW, UiTheme.FONT_BIG)
+		formula_label = add_text("점당 %s × %d점 × %d배" % [UiTheme.money_text(pv), base, mult], UiTheme.YELLOW, UiTheme.FONT_BIG)
 		var delta: int = int(data.get("delta", points * pv * (1 if won else -1)))
 		amount_label = add_text("%s%s" % ["+" if delta > 0 else ("-" if delta < 0 else ""), UiTheme.money_text(absi(delta))],
 			UiTheme.GOLD if delta >= 0 else UiTheme.LOSS, 64)
